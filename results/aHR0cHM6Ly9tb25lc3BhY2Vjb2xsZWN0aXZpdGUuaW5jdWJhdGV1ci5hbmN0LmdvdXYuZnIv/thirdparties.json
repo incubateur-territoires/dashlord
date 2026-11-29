@@ -11,12 +11,12 @@
   ],
   "cookies": [
     {
-      "name": "_pk_ses.209.29ea",
-      "value": "1",
+      "name": "_pk_id.209.29ea",
+      "value": "072867e55c44c54f.1795926384.",
       "domain": "monespacecollectivite.incubateur.anct.gouv.fr",
       "path": "/",
-      "expires": 1794109914,
-      "size": 17,
+      "expires": 1829881584,
+      "size": 43,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -26,12 +26,12 @@
       "sameParty": false
     },
     {
-      "name": "_pk_id.209.29ea",
-      "value": "5b3cbe7c7ca1dfbb.1794108115.",
+      "name": "_pk_ses.209.29ea",
+      "value": "1",
       "domain": "monespacecollectivite.incubateur.anct.gouv.fr",
       "path": "/",
-      "expires": 1828063315,
-      "size": 43,
+      "expires": 1795928183,
+      "size": 17,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -42,11 +42,11 @@
     }
   ],
   "headers": {
-    "content-length": "24174",
-    "content-security-policy": "script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat; font-src 'self' https://client.crisp.chat/; frame-src 'self' https://www.google.com https://*.crisp.help; frame-ancestors 'self'; worker-src 'self' blob: https://*.crisp.chat; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; form-action 'self' https://auth.agentconnect.gouv.fr; default-src 'none'; style-src 'self' https://client.crisp.chat 'unsafe-inline'",
+    "content-length": "24380",
+    "content-security-policy": "frame-ancestors 'self'; worker-src 'self' blob: https://*.crisp.chat; frame-src 'self' https://www.google.com https://*.crisp.help; font-src 'self' https://client.crisp.chat/; form-action 'self' https://auth.agentconnect.gouv.fr; script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; style-src 'self' https://client.crisp.chat 'unsafe-inline'; default-src 'none'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat",
     "content-type": "text/html; charset=utf-8",
     "cross-origin-opener-policy": "same-origin",
-    "date": "Sun, 08 Nov 2026 03:21:53 GMT",
+    "date": "Sun, 29 Nov 2026 04:26:22 GMT",
     "referrer-policy": "same-origin",
     "strict-transport-security": "max-age=31536000; includeSubDomains",
     "vary": "Cookie",
