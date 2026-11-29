@@ -118,11 +118,11 @@
     },
     {
       "type": "unknown",
-      "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/media/maplibre-gl-worker.247mnn5i12bew.mjs"
+      "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/311onq_0ciiuq.js"
     },
     {
       "type": "unknown",
-      "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/311onq_0ciiuq.js"
+      "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/media/maplibre-gl-worker.247mnn5i12bew.mjs"
     },
     {
       "type": "unknown",
@@ -150,12 +150,12 @@
     "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
     "content-encoding": "gzip",
     "content-type": "text/html; charset=utf-8",
-    "date": "Sun, 15 Nov 2026 03:54:37 GMT",
+    "date": "Sun, 29 Nov 2026 04:37:21 GMT",
     "link": "<https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud>; rel=preconnect\n</images/app-logo.svg>; rel=preload; as=\"image\"",
     "server": "envoy",
     "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
     "x-cache-status": "STALE",
-    "x-envoy-upstream-service-time": "12",
+    "x-envoy-upstream-service-time": "9",
     "x-powered-by": "Next.js",
     "x-url": "http://0.0.0.0:3000/"
   },
@@ -260,7 +260,7 @@
     },
     {
       "hostname": "cartographie-prod-app-static-assets.s3.fr-par.scw.cloud",
-      "ip": "51.159.43.2",
+      "ip": "51.159.217.163",
       "geoip": {
         "city": {
           "geoname_id": 2988507,
