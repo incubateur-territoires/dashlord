@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://aides-territoires.beta.gouv.fr/",
-        "size": 2005.7,
+        "size": 2009.581,
         "nodes": 842,
         "requests": 70,
         "grade": "D",
@@ -11,7 +11,7 @@
         "ges": 2.16,
         "water": 3.24,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-08 04:16:10.030832",
+        "date": "2026-11-29 05:07:07.886945",
         "page_type": "website"
     }
 ]
