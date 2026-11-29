@@ -7021,7 +7021,7 @@
       "apdexGrade": "F",
       "uptime": 96.836,
       "uptimeGrade": "D",
-      "testsslExpireSoon": false,
+      "testsslExpireSoon": true,
       "testsslExpireDate": "2026-12-22T20:31:00.000Z",
       "testsslGrade": "A+",
       "cookiesGrade": "A",
@@ -7064,11 +7064,11 @@
         "testsPassed": 8,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 22 Nov 2026 03:50:22 GMT",
+          "date": "Sun, 29 Nov 2026 04:16:54 GMT",
           "content-type": "text/html",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "1b42e7fa-bd5a-4dda-a33d-e4d5102912f2",
+          "x-request-id": "fd7bfa0d-555c-47c3-9102-5c92c6349001",
           "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://stats.beta.gouv.fr https://*.contentsquare.net https://sentry.anct.cloud-ed.fr; connect-src 'self' https://api.collectivite.fr https://stats.beta.gouv.fr https://*.contentsquare.net https://sentry.anct.cloud-ed.fr https://quotient-familial.numerique.gouv.fr https://datanova.laposte.fr https://data-api.publication-actes.fr https://data-api.megalis.bretagne.bzh; worker-src 'self' blob:;; frame-src 'self' https://data.megalis.bretagne.bzh https://publication-actes.fr https://stats.beta.gouv.fr; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://annuaire-des-collectivites-production-storage.s3.fr-par.scw.cloud https://annuaire-des-collectivites-development-storage.s3.fr-par.scw.cloud https://*.contentsquare.net https://commons.wikimedia.org https://upload.wikimedia.org; font-src 'self' https:; object-src 'none'; upgrade-insecure-requests",
           "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
           "x-content-type-options": "nosniff",
@@ -7253,8 +7253,8 @@
       "recipients": [
         "slack_compatible:2630537450"
       ],
-      "last_check_at": "2026-11-22T03:57:32Z",
-      "next_check_at": "2026-11-22T03:58:31Z",
+      "last_check_at": "2026-11-29T04:16:06Z",
+      "next_check_at": "2026-11-29T04:17:06Z",
       "created_at": "2024-04-17T09:08:18Z",
       "mute_until": null,
       "last_status": 200,
@@ -7265,8 +7265,8 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-22T03:48:34Z",
-        "expires_at": "2027-01-24T17:41:41Z",
+        "tested_at": "2026-11-29T04:13:08Z",
+        "expires_at": "2027-02-23T17:42:44Z",
         "valid": true,
         "error": null,
         "cert": {
@@ -7275,26 +7275,26 @@
           "san": [],
           "issuer": "YR1",
           "issuer_org": "Let's Encrypt",
-          "from": "2026-10-26T17:41:42Z",
-          "to": "2027-01-24T17:41:41Z",
+          "from": "2026-11-25T17:42:45Z",
+          "to": "2027-02-23T17:42:44Z",
           "algorithm": "SHA-256 with RSA encryption"
         }
       },
       "domain": {
-        "tested_at": "2026-11-22T01:32:16Z",
+        "tested_at": "2026-11-28T23:24:21Z",
         "expires_at": "2035-06-20T09:30:09Z",
-        "remaining_days": 3132,
+        "remaining_days": 3125,
         "source": "RDAP"
       },
       "metrics": {
-        "apdex": 0.992,
+        "apdex": 1,
         "timings": {
           "redirect": 0,
-          "namelookup": 15,
-          "connection": 125,
-          "handshake": 130,
-          "response": 192,
-          "total": 462
+          "namelookup": 18,
+          "connection": 119,
+          "handshake": 124,
+          "response": 178,
+          "total": 439
         }
       },
       "uptimeGrade": "A",
@@ -11998,35 +11998,7 @@
         },
         {
           "type": "contentsquare",
-          "url": "https://t.contentsquare.net/settings/266388.json?r=1994798",
-          "details": {
-            "id": "contentsquare",
-            "message": "Replace with privacy-first solutions"
-          }
-        },
-        {
-          "type": "contentsquare",
-          "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=18&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fcollectivite.fr%2F&dr=&dw=800&dh=7491&ww=800&wh=600&sw=800&sh=600&uu=2ae0ec30-7418-aa57-b015-c9a12a468e42&sn=1&hd=1795318692&v=15.285.0&pid=266388&pn=1&ct=0",
-          "details": {
-            "id": "contentsquare",
-            "message": "Replace with privacy-first solutions"
-          }
-        },
-        {
-          "type": "contentsquare",
-          "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=266388&pn=1&sn=1&uu=2ae0ec30-7418-aa57-b015-c9a12a468e42&let=1795318692380&rst=1795318692378&ri=1&ct=2",
-          "details": {
-            "id": "contentsquare",
-            "message": "Replace with privacy-first solutions"
-          }
-        },
-        {
-          "type": "unknown",
-          "url": "https://sentry.anct.cloud-ed.fr/api/10/envelope/?sentry_version=7&sentry_key=1617453a3c8412511a677cb699a44f5c&sentry_client=sentry.javascript.astro%2F11.1.0"
-        },
-        {
-          "type": "contentsquare",
-          "url": "https://k.ba.contentsquare.net/v2/recording?rt=5&v=15.285.0&pid=266388&pn=1&sn=1&uu=2ae0ec30-7418-aa57-b015-c9a12a468e42&let=1795318692452&rst=1795318692378&hlm=true&ct=0",
+          "url": "https://t.contentsquare.net/settings/266388.json?r=1995472",
           "details": {
             "id": "contentsquare",
             "message": "Replace with privacy-first solutions"
@@ -12040,58 +12012,13 @@
       "cookies": [
         {
           "name": "_pk_id.118.88ba",
-          "value": "865c5a6e74fb6eb8.1795318693.",
+          "value": "8d1b5111cf1a9880.1795925038.",
           "domain": "collectivite.fr",
           "path": "/",
-          "expires": 1829273893,
+          "expires": 1829880238,
           "size": 43,
           "httpOnly": false,
           "secure": false,
-          "session": false,
-          "sameSite": "Lax",
-          "priority": "Medium",
-          "sourceScheme": "Secure",
-          "sameParty": false
-        },
-        {
-          "name": "_cs_s",
-          "value": "1.5.U.9.1795320492376",
-          "domain": "collectivite.fr",
-          "path": "/",
-          "expires": 1795320492,
-          "size": 26,
-          "httpOnly": false,
-          "secure": true,
-          "session": false,
-          "sameSite": "Lax",
-          "priority": "Medium",
-          "sourceScheme": "Secure",
-          "sameParty": false
-        },
-        {
-          "name": "_cs_c",
-          "value": "0",
-          "domain": "collectivite.fr",
-          "path": "/",
-          "expires": 1829482692,
-          "size": 6,
-          "httpOnly": false,
-          "secure": true,
-          "session": false,
-          "sameSite": "Lax",
-          "priority": "Medium",
-          "sourceScheme": "Secure",
-          "sameParty": false
-        },
-        {
-          "name": "_cs_id",
-          "value": "2ae0ec30-7418-aa57-b015-c9a12a468e42.1795318692.1.1795318692.1795318692.1.1828482692361.0.x",
-          "domain": "collectivite.fr",
-          "path": "/",
-          "expires": 1828482692,
-          "size": 97,
-          "httpOnly": false,
-          "secure": true,
           "session": false,
           "sameSite": "Lax",
           "priority": "Medium",
@@ -12103,7 +12030,7 @@
           "value": "1",
           "domain": "collectivite.fr",
           "path": "/",
-          "expires": 1795320493,
+          "expires": 1795926838,
           "size": 17,
           "httpOnly": false,
           "secure": false,
@@ -12118,13 +12045,13 @@
         "content-encoding": "gzip",
         "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://stats.beta.gouv.fr https://*.contentsquare.net https://sentry.anct.cloud-ed.fr; connect-src 'self' https://api.collectivite.fr https://stats.beta.gouv.fr https://*.contentsquare.net https://sentry.anct.cloud-ed.fr https://quotient-familial.numerique.gouv.fr https://datanova.laposte.fr https://data-api.publication-actes.fr https://data-api.megalis.bretagne.bzh; worker-src 'self' blob:;; frame-src 'self' https://data.megalis.bretagne.bzh https://publication-actes.fr https://stats.beta.gouv.fr; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://annuaire-des-collectivites-production-storage.s3.fr-par.scw.cloud https://annuaire-des-collectivites-development-storage.s3.fr-par.scw.cloud https://*.contentsquare.net https://commons.wikimedia.org https://upload.wikimedia.org; font-src 'self' https:; object-src 'none'; upgrade-insecure-requests",
         "content-type": "text/html",
-        "date": "Sun, 22 Nov 2026 03:38:11 GMT",
+        "date": "Sun, 29 Nov 2026 04:03:56 GMT",
         "permissions-policy": "geolocation=(), microphone=(), camera=()",
         "referrer-policy": "strict-origin-when-cross-origin",
         "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
         "x-content-type-options": "nosniff",
         "x-frame-options": "DENY",
-        "x-request-id": "ff46bd27-e886-4c94-b2a5-3cc699321caf",
+        "x-request-id": "b8da9190-bee1-4467-a0ff-15f3ce62948b",
         "x-xss-protection": "1; mode=block"
       },
       "endpoints": [
@@ -12186,7 +12113,7 @@
         },
         {
           "hostname": "annuaire-des-collectivites-production-storage.s3.fr-par.scw.cloud",
-          "ip": "51.159.42.146",
+          "ip": "51.159.42.133",
           "geoip": {
             "city": {
               "geoname_id": 2988507,
@@ -12284,7 +12211,7 @@
         },
         {
           "hostname": "static.hj.contentsquare.net",
-          "ip": "65.8.54.101",
+          "ip": "65.8.20.126",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -12338,7 +12265,7 @@
         },
         {
           "hostname": "t.contentsquare.net",
-          "ip": "18.173.121.56",
+          "ip": "52.85.132.57",
           "geoip": {
             "continent": {
               "code": "NA",
@@ -12388,180 +12315,6 @@
                 "zh-CN": "美国"
               }
             }
-          }
-        },
-        {
-          "hostname": "c.ba.contentsquare.net",
-          "ip": "34.253.163.93",
-          "geoip": {
-            "city": {
-              "geoname_id": 2964574,
-              "names": {
-                "de": "Dublin",
-                "en": "Dublin",
-                "es": "Dublín",
-                "fr": "Dublin",
-                "ja": "ダブリン",
-                "pt-BR": "Dublin",
-                "ru": "Дублин",
-                "zh-CN": "都柏林"
-              }
-            },
-            "continent": {
-              "code": "EU",
-              "geoname_id": 6255148,
-              "names": {
-                "de": "Europa",
-                "en": "Europe",
-                "es": "Europa",
-                "fr": "Europe",
-                "ja": "ヨーロッパ",
-                "pt-BR": "Europa",
-                "ru": "Европа",
-                "zh-CN": "欧洲"
-              }
-            },
-            "country": {
-              "geoname_id": 2963597,
-              "is_in_european_union": true,
-              "iso_code": "IE",
-              "names": {
-                "de": "Irland",
-                "en": "Ireland",
-                "es": "Irlanda",
-                "fr": "Irlande",
-                "ja": "アイルランド",
-                "pt-BR": "Irlanda",
-                "ru": "Ирландия",
-                "zh-CN": "爱尔兰"
-              }
-            },
-            "location": {
-              "accuracy_radius": 20,
-              "latitude": 53.3354,
-              "longitude": -6.252,
-              "time_zone": "Europe/Dublin"
-            },
-            "postal": {
-              "code": "D02"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "subdivisions": [
-              {
-                "geoname_id": 7521314,
-                "iso_code": "L",
-                "names": {
-                  "de": "Leinster",
-                  "en": "Leinster",
-                  "es": "Leinster",
-                  "fr": "Leinster",
-                  "ja": "レンスター",
-                  "pt-BR": "Leinster",
-                  "ru": "Ленстер",
-                  "zh-CN": "伦斯特省"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "hostname": "k.ba.contentsquare.net",
-          "ip": "63.34.172.74",
-          "geoip": {
-            "city": {
-              "geoname_id": 2964574,
-              "names": {
-                "de": "Dublin",
-                "en": "Dublin",
-                "es": "Dublín",
-                "fr": "Dublin",
-                "ja": "ダブリン",
-                "pt-BR": "Dublin",
-                "ru": "Дублин",
-                "zh-CN": "都柏林"
-              }
-            },
-            "continent": {
-              "code": "EU",
-              "geoname_id": 6255148,
-              "names": {
-                "de": "Europa",
-                "en": "Europe",
-                "es": "Europa",
-                "fr": "Europe",
-                "ja": "ヨーロッパ",
-                "pt-BR": "Europa",
-                "ru": "Европа",
-                "zh-CN": "欧洲"
-              }
-            },
-            "country": {
-              "geoname_id": 2963597,
-              "is_in_european_union": true,
-              "iso_code": "IE",
-              "names": {
-                "de": "Irland",
-                "en": "Ireland",
-                "es": "Irlanda",
-                "fr": "Irlande",
-                "ja": "アイルランド",
-                "pt-BR": "Irlanda",
-                "ru": "Ирландия",
-                "zh-CN": "爱尔兰"
-              }
-            },
-            "location": {
-              "accuracy_radius": 20,
-              "latitude": 53.3354,
-              "longitude": -6.252,
-              "time_zone": "Europe/Dublin"
-            },
-            "postal": {
-              "code": "D02"
-            },
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            },
-            "subdivisions": [
-              {
-                "geoname_id": 7521314,
-                "iso_code": "L",
-                "names": {
-                  "de": "Leinster",
-                  "en": "Leinster",
-                  "es": "Leinster",
-                  "fr": "Leinster",
-                  "ja": "レンスター",
-                  "pt-BR": "Leinster",
-                  "ru": "Ленстер",
-                  "zh-CN": "伦斯特省"
-                }
-              }
-            ]
           }
         },
         {
@@ -12674,7 +12427,7 @@
       {
         "requestedUrl": "https://collectivite.fr/",
         "finalUrl": "https://collectivite.fr/",
-        "fetchTime": "2026-11-22T03:49:51.488Z",
+        "fetchTime": "2026-11-29T04:16:28.451Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -12685,7 +12438,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.65
+            "score": 0.83
           },
           "accessibility": {
             "title": "Accessibility",
@@ -12737,53 +12490,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 7519,
+            "numericValue": 3268,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 2666,
-                  "firstMeaningfulPaint": 2666,
-                  "largestContentfulPaint": 5653,
-                  "interactive": 7519,
-                  "speedIndex": 5230,
-                  "totalBlockingTime": 101,
-                  "maxPotentialFID": 144,
-                  "cumulativeLayoutShift": 0.02032740063137478,
-                  "cumulativeLayoutShiftMainFrame": 0.02032740063137478,
-                  "totalCumulativeLayoutShift": 0.02032740063137478,
+                  "firstContentfulPaint": 2815,
+                  "firstMeaningfulPaint": 2815,
+                  "largestContentfulPaint": 3777,
+                  "interactive": 3268,
+                  "speedIndex": 3580,
+                  "totalBlockingTime": 19,
+                  "maxPotentialFID": 88,
+                  "cumulativeLayoutShift": 0.01316397942437066,
+                  "cumulativeLayoutShiftMainFrame": 0.01316397942437066,
+                  "totalCumulativeLayoutShift": 0.01316397942437066,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 807181895,
+                  "observedTimeOriginTs": 852165854,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 807181895,
-                  "observedFirstPaint": 1135,
-                  "observedFirstPaintTs": 808316850,
-                  "observedFirstContentfulPaint": 1135,
-                  "observedFirstContentfulPaintTs": 808316850,
-                  "observedFirstContentfulPaintAllFrames": 1135,
-                  "observedFirstContentfulPaintAllFramesTs": 808316850,
-                  "observedFirstMeaningfulPaint": 1135,
-                  "observedFirstMeaningfulPaintTs": 808316850,
-                  "observedLargestContentfulPaint": 1291,
-                  "observedLargestContentfulPaintTs": 808472909,
-                  "observedLargestContentfulPaintAllFrames": 1291,
-                  "observedLargestContentfulPaintAllFramesTs": 808472909,
-                  "observedTraceEnd": 4401,
-                  "observedTraceEndTs": 811582808,
-                  "observedLoad": 1945,
-                  "observedLoadTs": 809127151,
-                  "observedDomContentLoaded": 1,
-                  "observedDomContentLoadedTs": 807182755,
-                  "observedCumulativeLayoutShift": 0.02032740063137478,
-                  "observedCumulativeLayoutShiftMainFrame": 0.02032740063137478,
-                  "observedTotalCumulativeLayoutShift": 0.02032740063137478,
-                  "observedFirstVisualChange": 1135,
-                  "observedFirstVisualChangeTs": 808316895,
-                  "observedLastVisualChange": 1689,
-                  "observedLastVisualChangeTs": 808870895,
-                  "observedSpeedIndex": 1385,
-                  "observedSpeedIndexTs": 808567148
+                  "observedNavigationStartTs": 852165854,
+                  "observedFirstPaint": 1012,
+                  "observedFirstPaintTs": 853178210,
+                  "observedFirstContentfulPaint": 1012,
+                  "observedFirstContentfulPaintTs": 853178210,
+                  "observedFirstContentfulPaintAllFrames": 1012,
+                  "observedFirstContentfulPaintAllFramesTs": 853178210,
+                  "observedFirstMeaningfulPaint": 1012,
+                  "observedFirstMeaningfulPaintTs": 853178210,
+                  "observedLargestContentfulPaint": 1146,
+                  "observedLargestContentfulPaintTs": 853311636,
+                  "observedLargestContentfulPaintAllFrames": 1146,
+                  "observedLargestContentfulPaintAllFramesTs": 853311636,
+                  "observedTraceEnd": 6171,
+                  "observedTraceEndTs": 858336830,
+                  "observedLoad": 2233,
+                  "observedLoadTs": 854398426,
+                  "observedDomContentLoaded": 0,
+                  "observedDomContentLoadedTs": 852165998,
+                  "observedCumulativeLayoutShift": 0.01316397942437066,
+                  "observedCumulativeLayoutShiftMainFrame": 0.01316397942437066,
+                  "observedTotalCumulativeLayoutShift": 0.01316397942437066,
+                  "observedFirstVisualChange": 1012,
+                  "observedFirstVisualChangeTs": 853177854,
+                  "observedLastVisualChange": 1585,
+                  "observedLastVisualChangeTs": 853750854,
+                  "observedSpeedIndex": 1206,
+                  "observedSpeedIndexTs": 853371866
                 },
                 {
                   "lcpInvalidated": false
@@ -12801,23 +12554,23 @@
               "type": "debugdata",
               "items": [
                 {
-                  "numRequests": 55,
+                  "numRequests": 54,
                   "numScripts": 17,
                   "numStylesheets": 3,
                   "numFonts": 4,
-                  "numTasks": 1802,
-                  "numTasksOver10ms": 8,
-                  "numTasksOver25ms": 3,
+                  "numTasks": 2085,
+                  "numTasksOver10ms": 3,
+                  "numTasksOver25ms": 0,
                   "numTasksOver50ms": 0,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
                   "rtt": 0,
-                  "throughput": 9697136.689268755,
-                  "maxRtt": 159.61999999999998,
-                  "maxServerLatency": 280.479,
-                  "totalByteWeight": 1064605,
-                  "totalTaskTime": 465.3739999999976,
-                  "mainDocumentTransferSize": 10891
+                  "throughput": 10371927.328018049,
+                  "maxRtt": 142.063,
+                  "maxServerLatency": 270.2299999999999,
+                  "totalByteWeight": 1064139,
+                  "totalTaskTime": 322.2639999999959,
+                  "mainDocumentTransferSize": 10909
                 }
               ]
             }
@@ -12910,15 +12663,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://collectivite.fr/",
-        "size": 1155.998,
+        "size": 1155.388,
         "nodes": 385,
-        "requests": 55,
+        "requests": 53,
         "grade": "C",
-        "score": 65,
-        "ges": 1.7,
-        "water": 2.55,
+        "score": 66,
+        "ges": 1.68,
+        "water": 2.52,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 03:37:53.239440",
+        "date": "2026-11-29 04:03:42.921180",
         "page_type": null
       }
     ],
@@ -12928,19 +12681,19 @@
     },
     "summary": {
       "httpGrade": "C+",
-      "apdex": 0.992,
+      "apdex": 1,
       "apdexGrade": "A",
       "uptime": 100,
       "uptimeGrade": "A",
       "testsslExpireSoon": false,
       "testsslExpireDate": "2027-01-24T17:41:00.000Z",
       "testsslGrade": "A+",
-      "cookiesGrade": "C",
-      "cookiesCount": 5,
-      "trackersGrade": "F",
-      "trackersCount": 14,
-      "lighthouse_performance": 0.65,
-      "lighthouse_performanceGrade": "C",
+      "cookiesGrade": "B",
+      "cookiesCount": 2,
+      "trackersGrade": "C",
+      "trackersCount": 10,
+      "lighthouse_performance": 0.83,
+      "lighthouse_performanceGrade": "B",
       "lighthouse_accessibility": 0.86,
       "lighthouse_accessibilityGrade": "A",
       "lighthouse_best-practices": 1,
@@ -36815,9 +36568,9 @@
         "testsQuantity": 10,
         "responseHeaders": {
           "connection": "close",
-          "content-length": "24174",
+          "content-length": "24380",
           "content-type": "text/html; charset=utf-8",
-          "content-security-policy": "script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat; font-src 'self' https://client.crisp.chat/; frame-src 'self' https://www.google.com https://*.crisp.help; frame-ancestors 'self'; worker-src 'self' blob: https://*.crisp.chat; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; form-action 'self' https://auth.agentconnect.gouv.fr; default-src 'none'; style-src 'self' https://client.crisp.chat 'unsafe-inline'",
+          "content-security-policy": "frame-ancestors 'self'; worker-src 'self' blob: https://*.crisp.chat; frame-src 'self' https://www.google.com https://*.crisp.help; font-src 'self' https://client.crisp.chat/; form-action 'self' https://auth.agentconnect.gouv.fr; script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; style-src 'self' https://client.crisp.chat 'unsafe-inline'; default-src 'none'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat",
           "x-frame-options": "SAMEORIGIN",
           "vary": "Cookie",
           "strict-transport-security": "max-age=31536000; includeSubDomains",
@@ -36825,7 +36578,7 @@
           "referrer-policy": "same-origin",
           "cross-origin-opener-policy": "same-origin",
           "via": "1.1 alproxy",
-          "date": "Sun, 08 Nov 2026 03:27:11 GMT"
+          "date": "Sun, 29 Nov 2026 04:35:32 GMT"
         }
       },
       "tests": {
@@ -36835,6 +36588,27 @@
           "result": "csp-implemented-with-unsafe-inline",
           "scoreModifier": -20,
           "data": {
+            "frame-ancestors": [
+              "'self'"
+            ],
+            "worker-src": [
+              "'self'",
+              "blob:",
+              "https://*.crisp.chat"
+            ],
+            "frame-src": [
+              "'self'",
+              "https://*.crisp.help",
+              "https://www.google.com"
+            ],
+            "font-src": [
+              "'self'",
+              "https://client.crisp.chat/"
+            ],
+            "form-action": [
+              "'self'",
+              "https://auth.agentconnect.gouv.fr"
+            ],
             "script-src": [
               "'self'",
               "'unsafe-eval'",
@@ -36843,34 +36617,6 @@
               "https://stats.beta.gouv.fr/",
               "https://www.google.com",
               "https://www.gstatic.com/"
-            ],
-            "img-src": [
-              "'self'",
-              "data:",
-              "https://*.tile.openstreetmap.fr",
-              "https://client.crisp.chat",
-              "https://data.geopf.fr",
-              "https://image.crisp.chat",
-              "https://secure.gravatar.com",
-              "https://storage.crisp.chat",
-              "https://www.gravatar.com"
-            ],
-            "font-src": [
-              "'self'",
-              "https://client.crisp.chat/"
-            ],
-            "frame-src": [
-              "'self'",
-              "https://*.crisp.help",
-              "https://www.google.com"
-            ],
-            "frame-ancestors": [
-              "'self'"
-            ],
-            "worker-src": [
-              "'self'",
-              "blob:",
-              "https://*.crisp.chat"
             ],
             "connect-src": [
               "'self'",
@@ -36884,17 +36630,24 @@
               "wss://client.relay.crisp.chat/",
               "wss://client.relay.rescue.crisp.chat"
             ],
-            "form-action": [
-              "'self'",
-              "https://auth.agentconnect.gouv.fr"
-            ],
-            "default-src": [
-              "'none'"
-            ],
             "style-src": [
               "'self'",
               "'unsafe-inline'",
               "https://client.crisp.chat"
+            ],
+            "default-src": [
+              "'none'"
+            ],
+            "img-src": [
+              "'self'",
+              "data:",
+              "https://*.tile.openstreetmap.fr",
+              "https://client.crisp.chat",
+              "https://data.geopf.fr",
+              "https://image.crisp.chat",
+              "https://secure.gravatar.com",
+              "https://storage.crisp.chat",
+              "https://www.gravatar.com"
             ]
           },
           "http": true,
@@ -38184,12 +37937,12 @@
       ],
       "cookies": [
         {
-          "name": "_pk_ses.209.29ea",
-          "value": "1",
+          "name": "_pk_id.209.29ea",
+          "value": "072867e55c44c54f.1795926384.",
           "domain": "monespacecollectivite.incubateur.anct.gouv.fr",
           "path": "/",
-          "expires": 1794109914,
-          "size": 17,
+          "expires": 1829881584,
+          "size": 43,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -38199,12 +37952,12 @@
           "sameParty": false
         },
         {
-          "name": "_pk_id.209.29ea",
-          "value": "5b3cbe7c7ca1dfbb.1794108115.",
+          "name": "_pk_ses.209.29ea",
+          "value": "1",
           "domain": "monespacecollectivite.incubateur.anct.gouv.fr",
           "path": "/",
-          "expires": 1828063315,
-          "size": 43,
+          "expires": 1795928183,
+          "size": 17,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -38215,11 +37968,11 @@
         }
       ],
       "headers": {
-        "content-length": "24174",
-        "content-security-policy": "script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat; font-src 'self' https://client.crisp.chat/; frame-src 'self' https://www.google.com https://*.crisp.help; frame-ancestors 'self'; worker-src 'self' blob: https://*.crisp.chat; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; form-action 'self' https://auth.agentconnect.gouv.fr; default-src 'none'; style-src 'self' https://client.crisp.chat 'unsafe-inline'",
+        "content-length": "24380",
+        "content-security-policy": "frame-ancestors 'self'; worker-src 'self' blob: https://*.crisp.chat; frame-src 'self' https://www.google.com https://*.crisp.help; font-src 'self' https://client.crisp.chat/; form-action 'self' https://auth.agentconnect.gouv.fr; script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; style-src 'self' https://client.crisp.chat 'unsafe-inline'; default-src 'none'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat",
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
-        "date": "Sun, 08 Nov 2026 03:21:53 GMT",
+        "date": "Sun, 29 Nov 2026 04:26:22 GMT",
         "referrer-policy": "same-origin",
         "strict-transport-security": "max-age=31536000; includeSubDomains",
         "vary": "Cookie",
@@ -38355,7 +38108,7 @@
       {
         "requestedUrl": "https://monespacecollectivite.incubateur.anct.gouv.fr/",
         "finalUrl": "https://monespacecollectivite.incubateur.anct.gouv.fr/",
-        "fetchTime": "2026-11-08T03:26:43.830Z",
+        "fetchTime": "2026-11-29T04:35:03.864Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -38418,53 +38171,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 19842,
+            "numericValue": 19426,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 19842,
-                  "firstMeaningfulPaint": 19842,
-                  "largestContentfulPaint": 23272,
-                  "interactive": 19842,
-                  "speedIndex": 19842,
+                  "firstContentfulPaint": 19426,
+                  "firstMeaningfulPaint": 19426,
+                  "largestContentfulPaint": 22780,
+                  "interactive": 19426,
+                  "speedIndex": 19426,
                   "totalBlockingTime": 0,
                   "maxPotentialFID": 16,
                   "cumulativeLayoutShift": 0.07926566844516329,
                   "cumulativeLayoutShiftMainFrame": 0.07926566844516329,
                   "totalCumulativeLayoutShift": 0.07926566844516329,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 415383437,
+                  "observedTimeOriginTs": 800156776,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 415383437,
-                  "observedFirstPaint": 1171,
-                  "observedFirstPaintTs": 416554472,
-                  "observedFirstContentfulPaint": 1171,
-                  "observedFirstContentfulPaintTs": 416554472,
-                  "observedFirstContentfulPaintAllFrames": 1171,
-                  "observedFirstContentfulPaintAllFramesTs": 416554472,
-                  "observedFirstMeaningfulPaint": 1171,
-                  "observedFirstMeaningfulPaintTs": 416554472,
-                  "observedLargestContentfulPaint": 1264,
-                  "observedLargestContentfulPaintTs": 416647565,
-                  "observedLargestContentfulPaintAllFrames": 1264,
-                  "observedLargestContentfulPaintAllFramesTs": 416647565,
-                  "observedTraceEnd": 4063,
-                  "observedTraceEndTs": 419446463,
-                  "observedLoad": 1578,
-                  "observedLoadTs": 416961159,
+                  "observedNavigationStartTs": 800156776,
+                  "observedFirstPaint": 1815,
+                  "observedFirstPaintTs": 801971657,
+                  "observedFirstContentfulPaint": 1815,
+                  "observedFirstContentfulPaintTs": 801971657,
+                  "observedFirstContentfulPaintAllFrames": 1815,
+                  "observedFirstContentfulPaintAllFramesTs": 801971657,
+                  "observedFirstMeaningfulPaint": 1815,
+                  "observedFirstMeaningfulPaintTs": 801971657,
+                  "observedLargestContentfulPaint": 1906,
+                  "observedLargestContentfulPaintTs": 802062289,
+                  "observedLargestContentfulPaintAllFrames": 1906,
+                  "observedLargestContentfulPaintAllFramesTs": 802062289,
+                  "observedTraceEnd": 5268,
+                  "observedTraceEndTs": 805424402,
+                  "observedLoad": 2793,
+                  "observedLoadTs": 802949459,
                   "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 415383869,
+                  "observedDomContentLoadedTs": 800157164,
                   "observedCumulativeLayoutShift": 0.07926566844516329,
                   "observedCumulativeLayoutShiftMainFrame": 0.07926566844516329,
                   "observedTotalCumulativeLayoutShift": 0.07926566844516329,
-                  "observedFirstVisualChange": 1171,
-                  "observedFirstVisualChangeTs": 416554437,
-                  "observedLastVisualChange": 1344,
-                  "observedLastVisualChangeTs": 416727437,
-                  "observedSpeedIndex": 1240,
-                  "observedSpeedIndexTs": 416623014
+                  "observedFirstVisualChange": 1815,
+                  "observedFirstVisualChangeTs": 801971776,
+                  "observedLastVisualChange": 1971,
+                  "observedLastVisualChangeTs": 802127776,
+                  "observedSpeedIndex": 1882,
+                  "observedSpeedIndexTs": 802038566
                 },
                 {
                   "lcpInvalidated": false
@@ -38482,23 +38235,23 @@
               "type": "debugdata",
               "items": [
                 {
-                  "numRequests": 52,
-                  "numScripts": 28,
+                  "numRequests": 53,
+                  "numScripts": 29,
                   "numStylesheets": 7,
                   "numFonts": 3,
-                  "numTasks": 81,
-                  "numTasksOver10ms": 1,
-                  "numTasksOver25ms": 1,
+                  "numTasks": 74,
+                  "numTasksOver10ms": 0,
+                  "numTasksOver25ms": 0,
                   "numTasksOver50ms": 0,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
                   "rtt": 0,
-                  "throughput": 37801825.013416894,
-                  "maxRtt": 87.572,
-                  "maxServerLatency": 145.964,
-                  "totalByteWeight": 4489581,
-                  "totalTaskTime": 39.499,
-                  "mainDocumentTransferSize": 25124
+                  "throughput": 36859035.99017756,
+                  "maxRtt": 100.332,
+                  "maxServerLatency": 162.563,
+                  "totalByteWeight": 4494061,
+                  "totalTaskTime": 6.918999999999998,
+                  "mainDocumentTransferSize": 25330
                 }
               ]
             }
@@ -38540,15 +38293,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://monespacecollectivite.incubateur.anct.gouv.fr/",
-        "size": 4649.584,
-        "nodes": 221,
-        "requests": 50,
+        "size": 4654.916,
+        "nodes": 222,
+        "requests": 51,
         "grade": "C",
-        "score": 66,
-        "ges": 1.68,
-        "water": 2.52,
+        "score": 65,
+        "ges": 1.7,
+        "water": 2.55,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-08 03:21:33.463908",
+        "date": "2026-11-29 04:26:04.896431",
         "page_type": null
       }
     ],
@@ -48021,14 +47774,14 @@
         "responseHeaders": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "content-type": "text/html; charset=utf-8",
-          "date": "Sun, 15 Nov 2026 03:57:43 GMT",
+          "date": "Sun, 29 Nov 2026 04:40:42 GMT",
           "link": "<https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud>; rel=preconnect, </images/app-logo.svg>; rel=preload; as=\"image\"",
           "server": "envoy",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
           "x-cache-status": "HIT",
           "x-powered-by": "Next.js",
           "x-url": "http://0.0.0.0:3000/",
-          "x-envoy-upstream-service-time": "8",
+          "x-envoy-upstream-service-time": "10",
           "connection": "close",
           "transfer-encoding": "chunked"
         }
@@ -49489,11 +49242,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/media/maplibre-gl-worker.247mnn5i12bew.mjs"
+          "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/311onq_0ciiuq.js"
         },
         {
           "type": "unknown",
-          "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/311onq_0ciiuq.js"
+          "url": "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/media/maplibre-gl-worker.247mnn5i12bew.mjs"
         },
         {
           "type": "unknown",
@@ -49521,12 +49274,12 @@
         "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
         "content-encoding": "gzip",
         "content-type": "text/html; charset=utf-8",
-        "date": "Sun, 15 Nov 2026 03:54:37 GMT",
+        "date": "Sun, 29 Nov 2026 04:37:21 GMT",
         "link": "<https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud>; rel=preconnect\n</images/app-logo.svg>; rel=preload; as=\"image\"",
         "server": "envoy",
         "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
         "x-cache-status": "STALE",
-        "x-envoy-upstream-service-time": "12",
+        "x-envoy-upstream-service-time": "9",
         "x-powered-by": "Next.js",
         "x-url": "http://0.0.0.0:3000/"
       },
@@ -49631,7 +49384,7 @@
         },
         {
           "hostname": "cartographie-prod-app-static-assets.s3.fr-par.scw.cloud",
-          "ip": "51.159.43.2",
+          "ip": "51.159.217.163",
           "geoip": {
             "city": {
               "geoname_id": 2988507,
@@ -49792,7 +49545,7 @@
       {
         "requestedUrl": "https://cartographie.societenumerique.gouv.fr/orientation",
         "finalUrl": "https://cartographie.societenumerique.gouv.fr/",
-        "fetchTime": "2026-11-15T03:57:06.604Z",
+        "fetchTime": "2026-11-29T04:40:10.442Z",
         "runWarnings": [
           "The page may not be loading as expected because your test URL (https://cartographie.societenumerique.gouv.fr/orientation) was redirected to https://cartographie.societenumerique.gouv.fr/. Try testing the second URL directly."
         ],
@@ -49805,7 +49558,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.34
+            "score": 0.41
           },
           "accessibility": {
             "title": "Accessibility",
@@ -49857,53 +49610,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 26716,
+            "numericValue": 26591,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 3669,
-                  "firstMeaningfulPaint": 7913,
-                  "largestContentfulPaint": 23911,
-                  "interactive": 26716,
-                  "speedIndex": 12429,
-                  "totalBlockingTime": 573,
-                  "maxPotentialFID": 287,
+                  "firstContentfulPaint": 3444,
+                  "firstMeaningfulPaint": 7214,
+                  "largestContentfulPaint": 23517,
+                  "interactive": 26591,
+                  "speedIndex": 12402,
+                  "totalBlockingTime": 354,
+                  "maxPotentialFID": 196,
                   "cumulativeLayoutShift": 0,
                   "cumulativeLayoutShiftMainFrame": 0,
                   "totalCumulativeLayoutShift": 0,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 393050378,
+                  "observedTimeOriginTs": 471849568,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 393050378,
-                  "observedFirstPaint": 2065,
-                  "observedFirstPaintTs": 395115577,
-                  "observedFirstContentfulPaint": 2094,
-                  "observedFirstContentfulPaintTs": 395144044,
-                  "observedFirstContentfulPaintAllFrames": 2094,
-                  "observedFirstContentfulPaintAllFramesTs": 395144044,
-                  "observedFirstMeaningfulPaint": 3882,
-                  "observedFirstMeaningfulPaintTs": 396932714,
-                  "observedLargestContentfulPaint": 3755,
-                  "observedLargestContentfulPaintTs": 396805202,
-                  "observedLargestContentfulPaintAllFrames": 3755,
-                  "observedLargestContentfulPaintAllFramesTs": 396805202,
-                  "observedTraceEnd": 6040,
-                  "observedTraceEndTs": 399090282,
-                  "observedLoad": 3730,
-                  "observedLoadTs": 396780667,
+                  "observedNavigationStartTs": 471849568,
+                  "observedFirstPaint": 2356,
+                  "observedFirstPaintTs": 474205303,
+                  "observedFirstContentfulPaint": 2356,
+                  "observedFirstContentfulPaintTs": 474205303,
+                  "observedFirstContentfulPaintAllFrames": 2356,
+                  "observedFirstContentfulPaintAllFramesTs": 474205303,
+                  "observedFirstMeaningfulPaint": 4070,
+                  "observedFirstMeaningfulPaintTs": 475919924,
+                  "observedLargestContentfulPaint": 3955,
+                  "observedLargestContentfulPaintTs": 475804323,
+                  "observedLargestContentfulPaintAllFrames": 3955,
+                  "observedLargestContentfulPaintAllFramesTs": 475804323,
+                  "observedTraceEnd": 6250,
+                  "observedTraceEndTs": 478099337,
+                  "observedLoad": 3938,
+                  "observedLoadTs": 475787434,
                   "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 393050608,
+                  "observedDomContentLoadedTs": 471849810,
                   "observedCumulativeLayoutShift": 0,
                   "observedCumulativeLayoutShiftMainFrame": 0,
                   "observedTotalCumulativeLayoutShift": 0,
-                  "observedFirstVisualChange": 2094,
-                  "observedFirstVisualChangeTs": 395144378,
-                  "observedLastVisualChange": 3755,
-                  "observedLastVisualChangeTs": 396805378,
-                  "observedSpeedIndex": 2472,
-                  "observedSpeedIndexTs": 395522543
+                  "observedFirstVisualChange": 2356,
+                  "observedFirstVisualChangeTs": 474205568,
+                  "observedLastVisualChange": 3954,
+                  "observedLastVisualChangeTs": 475803568,
+                  "observedSpeedIndex": 2720,
+                  "observedSpeedIndexTs": 474569226
                 },
                 {
                   "lcpInvalidated": false
@@ -49925,19 +49678,19 @@
                   "numScripts": 29,
                   "numStylesheets": 2,
                   "numFonts": 0,
-                  "numTasks": 4027,
-                  "numTasksOver10ms": 12,
+                  "numTasks": 4442,
+                  "numTasksOver10ms": 11,
                   "numTasksOver25ms": 6,
-                  "numTasksOver50ms": 2,
+                  "numTasksOver50ms": 0,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 119.998,
-                  "throughput": 21352468.435351253,
-                  "maxRtt": 131.292,
-                  "maxServerLatency": 370.83,
-                  "totalByteWeight": 4455062,
-                  "totalTaskTime": 1710.3260000000012,
-                  "mainDocumentTransferSize": 67094
+                  "rtt": 131.22900000000004,
+                  "throughput": 20481365.076462276,
+                  "maxRtt": 138.348,
+                  "maxServerLatency": 259.01899999999995,
+                  "totalByteWeight": 4455053,
+                  "totalTaskTime": 1527.9570000000015,
+                  "mainDocumentTransferSize": 67096
                 }
               ]
             }
@@ -49981,7 +49734,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://cartographie.societenumerique.gouv.fr/orientation",
-        "size": 4757.646,
+        "size": 4757.61,
         "nodes": 237,
         "requests": 46,
         "grade": "C",
@@ -49989,7 +49742,7 @@
         "ges": 1.68,
         "water": 2.52,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-15 03:54:16.633072",
+        "date": "2026-11-29 04:37:02.465283",
         "page_type": null
       }
     ],
@@ -50000,14 +49753,14 @@
     "summary": {
       "404": "A+",
       "httpGrade": "F",
-      "testsslExpireSoon": false,
+      "testsslExpireSoon": true,
       "testsslExpireDate": "2026-12-25T09:39:00.000Z",
       "testsslGrade": "A+",
       "cookiesGrade": "A",
       "cookiesCount": 0,
       "trackersGrade": "F",
       "trackersCount": 36,
-      "lighthouse_performance": 0.34,
+      "lighthouse_performance": 0.41,
       "lighthouse_performanceGrade": "D",
       "lighthouse_accessibility": null,
       "lighthouse_accessibilityGrade": "F",
@@ -58676,11 +58429,11 @@
         "testsPassed": 9,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 08 Nov 2026 03:47:08 GMT",
+          "date": "Sun, 29 Nov 2026 04:48:32 GMT",
           "content-type": "text/html; charset=utf-8",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "61f6824f-c205-4517-95f5-a78ac2236ea5",
+          "x-request-id": "4cf8c8e9-ab4d-4c47-b475-daea0d12a5e1",
           "vary": "Accept-Encoding, Sec-Fetch-Dest, Accept-Language, Cookie",
           "x-frame-options": "SAMEORIGIN",
           "content-security-policy": "frame-ancestors 'self'",
@@ -63430,68 +63183,68 @@
       "trackers": [
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/logo-MSS_7l75aYR.original.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=cdd99ca01f8a8b0adac49e55e63aa8aa7b135326be645f198fe1cef688423997"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/logo-MSS_7l75aYR.original.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=a9b39001ab4834b36e5e0660a3a0a337cbebf5e44b6565513e6899ff778c78cb"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/mockup-budget_Hpk0iJY.original.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=76ae74940033784bca25eddca980b476a645a8921e2ffb6f415cb27daab29a5e"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/mockup-budget_Hpk0iJY.original.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=8a1979359f40146e44b9e6a59832e151305744a77bfff73b6892cf8b3de48e26"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/mock-up-historique_44kCK7I.original.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=cf7c8df3aafa447988c8e51ba8512dae3776ca57a8a244b0b3c34a0ae7e22db7"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/mock-up-historique_44kCK7I.original.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=8062bad27c5929c1c6e19d512773141703aa154aa181d993d3cd05a13288d054"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/mockup-stats_zOgaEL3_ky1eCf9.original.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=7de15c9c05fed247ea9345374b2d93be45b9af6987d3fd7c7055dffdae868663"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/mockup-stats_zOgaEL3_ky1eCf9.original.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=4178b8e1bdfd406b7036ea1aa054209579f043872cd28e6371d4572fb618ec12"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/undraw_questions_re_1fy7_CNu7J5Y.original.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=ed21a6d96981cbdacb2dbad641d420f658e475db6b88f28a9035e47a1dc1bb97"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/undraw_questions_re_1fy7_CNu7J5Y.original.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=df1c64516f7442331c7815dc6c05d47f3bbf7255e91b18952c532425a88c8660"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__System__Success_TzOXta2.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=0ed59833f54f6a6948219be320a43322e8733bc27ff93fae279d68cc9ec9a14a"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__System__Success_TzOXta2.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=db22e662127cdaa593ee2d439c5e300a4394fa5fba9dde4018ecfea32803da8b"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__Leisure__Paint_xhWcULD.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=a04192a3189cf367e27d05935f7edd2070985cf6e499aa97ad9b083ed3381a22"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__Leisure__Paint_xhWcULD.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=5c0f9c68c3bc4dfc29ee0109e2125e2b69acd10c6b4be4b2bfd828577f5c4e3d"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__Buildings__City_Hall_5Tw8pZq.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=7f16889b45ff92ccf88449e73c1a5318fa68a94d149732c24724c38a94926706"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__Buildings__City_Hall_5Tw8pZq.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=7ea9180e8d2a0ebd15c75929ea18dfacb33d3587e5ac69d140e1d77723347dbd"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__System__Padlock_geO2GXD.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=5805db911098909172f12a8c1477caec4370302c04baf6dde22ebbe7a58002c9"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Pictogrammes_DSFR__System__Padlock_geO2GXD.width-80.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=027af2c4a8be75f16b2dea3b9acb7ee147173b4803ba039c76263a646c9992a8"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/citation_yZ26uNx_W9ieSJX.width-500.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=98c2cfdda8f43f5b6129f4c595fa780d1fa4e2d47288c47da58b4e5f19145b52"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/citation_yZ26uNx_W9ieSJX.width-500.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=3807157019c4d0131e7317c0a7510da3f6c81a1754bb02c1b849f96c7954a3d9"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/logo-unccas-_cJ7MeYt_VO845KW.width-500.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=728e02738525ba567893cb48fc1602eda888e561c09c9ccb68a469d2922bc643"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/logo-unccas-_cJ7MeYt_VO845KW.width-500.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=c3307defb807f5d32bbc639e4124fdd0e4f91adf55e64e3a3029b352ebaecf7e"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/logo_AMFfrance_8N6WXtC_vwvIlZE.width-500.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=af40c0871d19f008a967eeeae28848838e8286f50940c13f55fd591d598c51c0"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/logo_AMFfrance_8N6WXtC_vwvIlZE.width-500.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=ab9862cb41a4b3c296450265793ce876f778380f1f71caf338d1bdd292e3750e"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/illustration-contact_05xfoEU.original.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=9c4cc5ce2d3040ef0c2c40e47ef9e5bb04ec4c67d6d0c0a485962242901a0c1d"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/illustration-contact_05xfoEU.original.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=1410158ddd3abc6e2d0dbb9d873759f14a7e0e564fedeff0327c2589e808d572"
         },
         {
           "type": "unknown",
-          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Plan_de_travail_2_0hoRgFK.7c97540e.fill-1200x350.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261108%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261108T034334Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=04b8e277aaf33aa8ac1efdaca914ca1f3ceb6bcbf7d2decaf86086be7bf35ed8"
+          "url": "https://mon-suivi-social-website-prod.s3.fr-par.scw.cloud/mon-suivi-social-website-prod/mon-suivi-social-website-prod/images/Plan_de_travail_2_0hoRgFK.7c97540e.fill-1200x350.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=SCW3XGG39XV8SWJ66KDP%2F20261129%2FPAR%2Fs3%2Faws4_request&X-Amz-Date=20261129T044324Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=805fb77320b588f861d843ae3d0864cdce4843ddf9b4f19d67b62460c32989c2"
         }
       ],
       "cookies": [
         {
           "name": "_pk_id.26.7a07",
-          "value": "e1086c03acaa9487.1794109416.",
+          "value": "bf48436ab581295b.1795927406.",
           "domain": "monsuivisocial.incubateur.anct.gouv.fr",
           "path": "/",
-          "expires": 1828064616,
+          "expires": 1829882606,
           "size": 42,
           "httpOnly": false,
           "secure": false,
@@ -63506,7 +63259,7 @@
           "value": "1",
           "domain": "monsuivisocial.incubateur.anct.gouv.fr",
           "path": "/",
-          "expires": 1794111215,
+          "expires": 1795929206,
           "size": 16,
           "httpOnly": false,
           "secure": false,
@@ -63523,13 +63276,13 @@
         "content-security-policy": "frame-ancestors 'self'",
         "content-type": "text/html; charset=utf-8",
         "cross-origin-opener-policy": "same-origin",
-        "date": "Sun, 08 Nov 2026 03:43:34 GMT",
+        "date": "Sun, 29 Nov 2026 04:43:24 GMT",
         "referrer-policy": "strict-origin-when-cross-origin",
         "strict-transport-security": "max-age=31536000",
         "vary": "Accept-Encoding\nSec-Fetch-Dest, Accept-Language, Cookie",
         "x-content-type-options": "nosniff",
         "x-frame-options": "SAMEORIGIN",
-        "x-request-id": "d0eda39e-4eef-4de8-8342-2c7521809c51"
+        "x-request-id": "d483d776-9e7c-4e25-a5a7-0170d24035fc"
       },
       "endpoints": [
         {
@@ -63590,7 +63343,7 @@
         },
         {
           "hostname": "mon-suivi-social-website-prod.s3.fr-par.scw.cloud",
-          "ip": "51.159.42.138",
+          "ip": "51.159.44.245",
           "geoip": {
             "city": {
               "geoname_id": 2988507,
@@ -63695,7 +63448,7 @@
       {
         "requestedUrl": "https://monsuivisocial.incubateur.anct.gouv.fr/",
         "finalUrl": "https://monsuivisocial.incubateur.anct.gouv.fr/",
-        "fetchTime": "2026-11-08T03:46:40.106Z",
+        "fetchTime": "2026-11-29T04:48:07.439Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -63706,7 +63459,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.87
+            "score": 0.89
           },
           "accessibility": {
             "title": "Accessibility",
@@ -63758,53 +63511,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 1501,
+            "numericValue": 1502,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 1501,
-                  "firstMeaningfulPaint": 1501,
-                  "largestContentfulPaint": 3901,
-                  "interactive": 1501,
-                  "speedIndex": 2415,
+                  "firstContentfulPaint": 1502,
+                  "firstMeaningfulPaint": 1502,
+                  "largestContentfulPaint": 3677,
+                  "interactive": 1502,
+                  "speedIndex": 2893,
                   "totalBlockingTime": 0,
                   "maxPotentialFID": 16,
                   "cumulativeLayoutShift": 0.021321994357638895,
                   "cumulativeLayoutShiftMainFrame": 0.021321994357638895,
                   "totalCumulativeLayoutShift": 0.021321994357638895,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 298202808,
+                  "observedTimeOriginTs": 404258139,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 298202808,
-                  "observedFirstPaint": 773,
-                  "observedFirstPaintTs": 298975465,
-                  "observedFirstContentfulPaint": 773,
-                  "observedFirstContentfulPaintTs": 298975465,
-                  "observedFirstContentfulPaintAllFrames": 773,
-                  "observedFirstContentfulPaintAllFramesTs": 298975465,
-                  "observedFirstMeaningfulPaint": 773,
-                  "observedFirstMeaningfulPaintTs": 298975465,
-                  "observedLargestContentfulPaint": 1390,
-                  "observedLargestContentfulPaintTs": 299593159,
-                  "observedLargestContentfulPaintAllFrames": 1390,
-                  "observedLargestContentfulPaintAllFramesTs": 299593159,
-                  "observedTraceEnd": 3924,
-                  "observedTraceEndTs": 302126832,
-                  "observedLoad": 1522,
-                  "observedLoadTs": 299725034,
+                  "observedNavigationStartTs": 404258139,
+                  "observedFirstPaint": 1009,
+                  "observedFirstPaintTs": 405267138,
+                  "observedFirstContentfulPaint": 1009,
+                  "observedFirstContentfulPaintTs": 405267138,
+                  "observedFirstContentfulPaintAllFrames": 1009,
+                  "observedFirstContentfulPaintAllFramesTs": 405267138,
+                  "observedFirstMeaningfulPaint": 1009,
+                  "observedFirstMeaningfulPaintTs": 405267138,
+                  "observedLargestContentfulPaint": 1781,
+                  "observedLargestContentfulPaintTs": 406039241,
+                  "observedLargestContentfulPaintAllFrames": 1781,
+                  "observedLargestContentfulPaintAllFramesTs": 406039241,
+                  "observedTraceEnd": 4522,
+                  "observedTraceEndTs": 408779662,
+                  "observedLoad": 2065,
+                  "observedLoadTs": 406323541,
                   "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 298203272,
+                  "observedDomContentLoadedTs": 404258439,
                   "observedCumulativeLayoutShift": 0.021321994357638895,
                   "observedCumulativeLayoutShiftMainFrame": 0.021321994357638895,
                   "observedTotalCumulativeLayoutShift": 0.021321994357638895,
-                  "observedFirstVisualChange": 773,
-                  "observedFirstVisualChangeTs": 298975808,
-                  "observedLastVisualChange": 1450,
-                  "observedLastVisualChangeTs": 299652808,
-                  "observedSpeedIndex": 1207,
-                  "observedSpeedIndexTs": 299409331
+                  "observedFirstVisualChange": 1009,
+                  "observedFirstVisualChangeTs": 405267139,
+                  "observedLastVisualChange": 1781,
+                  "observedLastVisualChangeTs": 406039139,
+                  "observedSpeedIndex": 1548,
+                  "observedSpeedIndexTs": 405806156
                 },
                 {
                   "lcpInvalidated": false
@@ -63826,19 +63579,19 @@
                   "numScripts": 2,
                   "numStylesheets": 4,
                   "numFonts": 3,
-                  "numTasks": 81,
-                  "numTasksOver10ms": 2,
-                  "numTasksOver25ms": 1,
-                  "numTasksOver50ms": 1,
-                  "numTasksOver100ms": 1,
-                  "numTasksOver500ms": 1,
-                  "rtt": 84.988,
-                  "throughput": 7907303.069682068,
-                  "maxRtt": 86.53899999999999,
-                  "maxServerLatency": 276.961,
-                  "totalByteWeight": 673124,
-                  "totalTaskTime": 3521.627,
-                  "mainDocumentTransferSize": 9105
+                  "numTasks": 60,
+                  "numTasksOver10ms": 0,
+                  "numTasksOver25ms": 0,
+                  "numTasksOver50ms": 0,
+                  "numTasksOver100ms": 0,
+                  "numTasksOver500ms": 0,
+                  "rtt": 140.067,
+                  "throughput": 5029955.173391228,
+                  "maxRtt": 153.641,
+                  "maxServerLatency": 441.94500000000005,
+                  "totalByteWeight": 672273,
+                  "totalTaskTime": 11.076999999999998,
+                  "mainDocumentTransferSize": 9115
                 }
               ]
             }
@@ -63879,7 +63632,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://monsuivisocial.incubateur.anct.gouv.fr/",
-        "size": 752.651,
+        "size": 752.85,
         "nodes": 362,
         "requests": 30,
         "grade": "B",
@@ -63887,7 +63640,7 @@
         "ges": 1.52,
         "water": 2.28,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-08 03:43:15.657972",
+        "date": "2026-11-29 04:43:11.981869",
         "page_type": "article"
       }
     ],
@@ -63905,7 +63658,7 @@
       "cookiesCount": 2,
       "trackersGrade": "F",
       "trackersCount": 14,
-      "lighthouse_performance": 0.87,
+      "lighthouse_performance": 0.89,
       "lighthouse_performanceGrade": "A",
       "lighthouse_accessibility": 1,
       "lighthouse_accessibilityGrade": "A",
@@ -89388,8 +89141,8 @@
           "cache-control": "max-age=0, must-revalidate, private",
           "content-security-policy": "default-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/; base-uri 'self'; connect-src 'self' https://data.geopf.fr/ *.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ *.sentry.io https://recherche-entreprises.api.gouv.fr/ https://nominatim.openstreetmap.org; font-src 'self' data:; frame-src 'self' https://metabase.agentsenintervention.anct.gouv.fr/ https://cdn.by.wonderpush.com; img-src 'self' https://cdn.by.wonderpush.com https://agents-intervention-prod-uploads.s3.fr-par.scw.cloud/ https://agents-intervention-preprod-uploads.s3.fr-par.scw.cloud https://agents-intervention-dev-uploads.s3.fr-par.scw.cloud/ *.jawg.io data: blob:; media-src 'self'; script-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ https://browser.sentry-cdn.com https://sentry.anct.cloud-ed.fr https://cdn.jsdelivr.net 'unsafe-inline' 'sha512-PCzxJx41FYPbeoSjBNxfsI0z3aCKkJM8hSTc7uq/Eu+CbjVItgz1fu2P/j9cK8RqUWti11F0gvf3n1W2icGUxA==' 'sha512-z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==' 'sha512-eSaY/d7tBOXiZ4weMYnwJMqdKygoI3iLOtyWxG9jo7N68XJRneVpJKwMw3GpqB7EUOKHL0vabjUKkFp9R4Jtag==' 'sha512-tX6w/3a9vDq9VhLZ4V7mb4hoy0hmMoBaSoCRpOSAzjZS7EbDBCgV90r+QwUgJ6hMugP2O5n/57RYxWwCrI4XIw=='; style-src 'self' https://cdn.by.wonderpush.com data:; upgrade-insecure-requests; worker-src 'self' *.wonderpush.com blob:",
           "content-type": "text/html; charset=UTF-8",
-          "date": "Sun, 15 Nov 2026 04:26:01 GMT",
-          "expires": "Sun, 15 Nov 2026 04:26:01 GMT",
+          "date": "Sun, 29 Nov 2026 05:05:53 GMT",
+          "expires": "Sun, 29 Nov 2026 05:05:53 GMT",
           "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
           "server": "envoy",
           "strict-transport-security": "max-age=31536000; preload",
@@ -89397,7 +89150,7 @@
           "x-content-security-policy": "default-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/; base-uri 'self'; connect-src 'self' https://data.geopf.fr/ *.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ *.sentry.io https://recherche-entreprises.api.gouv.fr/ https://nominatim.openstreetmap.org; font-src 'self' data:; frame-src 'self' https://metabase.agentsenintervention.anct.gouv.fr/ https://cdn.by.wonderpush.com; img-src 'self' https://cdn.by.wonderpush.com https://agents-intervention-prod-uploads.s3.fr-par.scw.cloud/ https://agents-intervention-preprod-uploads.s3.fr-par.scw.cloud https://agents-intervention-dev-uploads.s3.fr-par.scw.cloud/ *.jawg.io data: blob:; media-src 'self'; script-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ https://browser.sentry-cdn.com https://sentry.anct.cloud-ed.fr https://cdn.jsdelivr.net 'unsafe-inline' 'sha512-PCzxJx41FYPbeoSjBNxfsI0z3aCKkJM8hSTc7uq/Eu+CbjVItgz1fu2P/j9cK8RqUWti11F0gvf3n1W2icGUxA==' 'sha512-z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==' 'sha512-eSaY/d7tBOXiZ4weMYnwJMqdKygoI3iLOtyWxG9jo7N68XJRneVpJKwMw3GpqB7EUOKHL0vabjUKkFp9R4Jtag==' 'sha512-tX6w/3a9vDq9VhLZ4V7mb4hoy0hmMoBaSoCRpOSAzjZS7EbDBCgV90r+QwUgJ6hMugP2O5n/57RYxWwCrI4XIw=='; style-src 'self' https://cdn.by.wonderpush.com data:; upgrade-insecure-requests; worker-src 'self' *.wonderpush.com blob:",
           "x-content-type-options": "nosniff",
           "x-frame-options": "DENY",
-          "x-envoy-upstream-service-time": "216",
+          "x-envoy-upstream-service-time": "235",
           "connection": "close",
           "transfer-encoding": "chunked"
         }
@@ -89581,10 +89334,10 @@
       "url": "https://agentsenintervention.anct.gouv.fr/",
       "type": "https",
       "alias": "",
-      "uptime": 98.313,
+      "uptime": 99.995,
       "down": false,
       "down_since": null,
-      "up_since": "2026-11-12T23:42:09Z",
+      "up_since": "2026-11-27T17:54:38Z",
       "error": null,
       "period": 60,
       "string_match": "",
@@ -89593,8 +89346,8 @@
       "recipients": [
         "slack_compatible:439874633"
       ],
-      "last_check_at": "2026-11-15T04:26:20Z",
-      "next_check_at": "2026-11-15T04:27:20Z",
+      "last_check_at": "2026-11-29T05:05:15Z",
+      "next_check_at": "2026-11-29T05:06:14Z",
       "created_at": "2024-04-16T15:13:35Z",
       "mute_until": null,
       "last_status": 200,
@@ -89613,7 +89366,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-15T04:25:21Z",
+        "tested_at": "2026-11-29T04:57:17Z",
         "expires_at": "2027-01-16T21:33:34Z",
         "valid": true,
         "error": null,
@@ -89629,23 +89382,23 @@
         }
       },
       "domain": {
-        "tested_at": "2026-11-14T09:13:59Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26344,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
-        "apdex": 0.998,
+        "apdex": 0.996,
         "timings": {
           "redirect": 0,
-          "namelookup": 32,
-          "connection": 22,
-          "handshake": 25,
-          "response": 261,
-          "total": 339
+          "namelookup": 28,
+          "connection": 21,
+          "handshake": 29,
+          "response": 271,
+          "total": 350
         }
       },
-      "uptimeGrade": "B",
+      "uptimeGrade": "A",
       "apdexGrade": "A"
     },
     "nmap": null,
@@ -90843,11 +90596,11 @@
         },
         {
           "type": "unknown",
-          "url": "https://cdn.by.wonderpush.com/sdk/1.1.47.0/wonderpush.min.js"
+          "url": "https://cdn.by.wonderpush.com/sdk/1.1.48.0/wonderpush.min.js"
         },
         {
           "type": "unknown",
-          "url": "https://cdn.by.wonderpush.com/config/webkeys/4309edb33d4adbe7da4d89ecdd80f30786f87602b15541bb88b4fce933286ea1?_=1794716470844"
+          "url": "https://cdn.by.wonderpush.com/config/webkeys/4309edb33d4adbe7da4d89ecdd80f30786f87602b15541bb88b4fce933286ea1?_=1795928437870"
         },
         {
           "type": "unknown",
@@ -90856,12 +90609,12 @@
       ],
       "cookies": [
         {
-          "name": "_pk_ses.16.a926",
-          "value": "1",
+          "name": "_pk_id.16.a926",
+          "value": "9dbaa0d4f5f654dc.1795928436.",
           "domain": "agentsenintervention.anct.gouv.fr",
           "path": "/",
-          "expires": 1794718268,
-          "size": 16,
+          "expires": 1829883636,
+          "size": 42,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -90871,12 +90624,12 @@
           "sameParty": false
         },
         {
-          "name": "_pk_id.16.a926",
-          "value": "ad06f5064537167c.1794716468.",
+          "name": "_pk_ses.16.a926",
+          "value": "1",
           "domain": "agentsenintervention.anct.gouv.fr",
           "path": "/",
-          "expires": 1828671668,
-          "size": 42,
+          "expires": 1795930235,
+          "size": 16,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -90891,15 +90644,15 @@
         "content-encoding": "gzip",
         "content-security-policy": "default-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/; base-uri 'self'; connect-src 'self' https://data.geopf.fr/ *.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ *.sentry.io https://recherche-entreprises.api.gouv.fr/ https://nominatim.openstreetmap.org; font-src 'self' data:; frame-src 'self' https://metabase.agentsenintervention.anct.gouv.fr/ https://cdn.by.wonderpush.com; img-src 'self' https://cdn.by.wonderpush.com https://agents-intervention-prod-uploads.s3.fr-par.scw.cloud/ https://agents-intervention-preprod-uploads.s3.fr-par.scw.cloud https://agents-intervention-dev-uploads.s3.fr-par.scw.cloud/ *.jawg.io data: blob:; media-src 'self'; script-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ https://browser.sentry-cdn.com https://sentry.anct.cloud-ed.fr https://cdn.jsdelivr.net 'unsafe-inline' 'sha512-PCzxJx41FYPbeoSjBNxfsI0z3aCKkJM8hSTc7uq/Eu+CbjVItgz1fu2P/j9cK8RqUWti11F0gvf3n1W2icGUxA==' 'sha512-z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==' 'sha512-eSaY/d7tBOXiZ4weMYnwJMqdKygoI3iLOtyWxG9jo7N68XJRneVpJKwMw3GpqB7EUOKHL0vabjUKkFp9R4Jtag==' 'sha512-tX6w/3a9vDq9VhLZ4V7mb4hoy0hmMoBaSoCRpOSAzjZS7EbDBCgV90r+QwUgJ6hMugP2O5n/57RYxWwCrI4XIw=='; style-src 'self' https://cdn.by.wonderpush.com data:; upgrade-insecure-requests; worker-src 'self' *.wonderpush.com blob:",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 15 Nov 2026 04:21:06 GMT",
-        "expires": "Sun, 15 Nov 2026 04:21:06 GMT",
+        "date": "Sun, 29 Nov 2026 05:00:31 GMT",
+        "expires": "Sun, 29 Nov 2026 05:00:31 GMT",
         "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
         "server": "envoy",
         "strict-transport-security": "max-age=31536000; preload",
         "vary": "Accept-Encoding",
         "x-content-security-policy": "default-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/; base-uri 'self'; connect-src 'self' https://data.geopf.fr/ *.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ *.sentry.io https://recherche-entreprises.api.gouv.fr/ https://nominatim.openstreetmap.org; font-src 'self' data:; frame-src 'self' https://metabase.agentsenintervention.anct.gouv.fr/ https://cdn.by.wonderpush.com; img-src 'self' https://cdn.by.wonderpush.com https://agents-intervention-prod-uploads.s3.fr-par.scw.cloud/ https://agents-intervention-preprod-uploads.s3.fr-par.scw.cloud https://agents-intervention-dev-uploads.s3.fr-par.scw.cloud/ *.jawg.io data: blob:; media-src 'self'; script-src 'self' https://cdn.by.wonderpush.com https://matomo.incubateur.anct.gouv.fr/ https://browser.sentry-cdn.com https://sentry.anct.cloud-ed.fr https://cdn.jsdelivr.net 'unsafe-inline' 'sha512-PCzxJx41FYPbeoSjBNxfsI0z3aCKkJM8hSTc7uq/Eu+CbjVItgz1fu2P/j9cK8RqUWti11F0gvf3n1W2icGUxA==' 'sha512-z4PhNX7vuL3xVChQ1m2AB9Yg5AULVxXcg/SpIdNs6c5H0NE8XYXysP+DGNKHfuwvY7kxvUdBeoGlODJ6+SfaPg==' 'sha512-eSaY/d7tBOXiZ4weMYnwJMqdKygoI3iLOtyWxG9jo7N68XJRneVpJKwMw3GpqB7EUOKHL0vabjUKkFp9R4Jtag==' 'sha512-tX6w/3a9vDq9VhLZ4V7mb4hoy0hmMoBaSoCRpOSAzjZS7EbDBCgV90r+QwUgJ6hMugP2O5n/57RYxWwCrI4XIw=='; style-src 'self' https://cdn.by.wonderpush.com data:; upgrade-insecure-requests; worker-src 'self' *.wonderpush.com blob:",
         "x-content-type-options": "nosniff",
-        "x-envoy-upstream-service-time": "226",
+        "x-envoy-upstream-service-time": "275",
         "x-frame-options": "DENY"
       },
       "endpoints": [
@@ -91104,7 +90857,7 @@
         },
         {
           "hostname": "cdn.by.wonderpush.com",
-          "ip": "104.18.18.183",
+          "ip": "104.18.19.183",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -91218,7 +90971,7 @@
       {
         "requestedUrl": "https://agentsenintervention.anct.gouv.fr/",
         "finalUrl": "https://agentsenintervention.anct.gouv.fr/",
-        "fetchTime": "2026-11-15T04:25:33.746Z",
+        "fetchTime": "2026-11-29T05:05:28.196Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -91229,7 +90982,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.66
+            "score": 0.69
           },
           "accessibility": {
             "title": "Accessibility",
@@ -91281,53 +91034,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 8781,
+            "numericValue": 8374,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 2506,
-                  "firstMeaningfulPaint": 2506,
-                  "largestContentfulPaint": 5130,
-                  "interactive": 8781,
-                  "speedIndex": 5951,
-                  "totalBlockingTime": 71,
-                  "maxPotentialFID": 192,
-                  "cumulativeLayoutShift": 0.01830227046542698,
-                  "cumulativeLayoutShiftMainFrame": 0.01830227046542698,
-                  "totalCumulativeLayoutShift": 0.01830227046542698,
+                  "firstContentfulPaint": 2672,
+                  "firstMeaningfulPaint": 2672,
+                  "largestContentfulPaint": 5138,
+                  "interactive": 8374,
+                  "speedIndex": 3520,
+                  "totalBlockingTime": 101,
+                  "maxPotentialFID": 252,
+                  "cumulativeLayoutShift": 0.017408561282687723,
+                  "cumulativeLayoutShiftMainFrame": 0.017408561282687723,
+                  "totalCumulativeLayoutShift": 0.017408561282687723,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 363405640,
+                  "observedTimeOriginTs": 765071573,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 363405640,
-                  "observedFirstPaint": 1217,
-                  "observedFirstPaintTs": 364622383,
-                  "observedFirstContentfulPaint": 1217,
-                  "observedFirstContentfulPaintTs": 364622383,
-                  "observedFirstContentfulPaintAllFrames": 1217,
-                  "observedFirstContentfulPaintAllFramesTs": 364622383,
-                  "observedFirstMeaningfulPaint": 1217,
-                  "observedFirstMeaningfulPaintTs": 364622383,
-                  "observedLargestContentfulPaint": 1217,
-                  "observedLargestContentfulPaintTs": 364622383,
-                  "observedLargestContentfulPaintAllFrames": 1217,
-                  "observedLargestContentfulPaintAllFramesTs": 364622383,
-                  "observedTraceEnd": 3940,
-                  "observedTraceEndTs": 367345200,
-                  "observedLoad": 1528,
-                  "observedLoadTs": 364933347,
+                  "observedNavigationStartTs": 765071573,
+                  "observedFirstPaint": 1428,
+                  "observedFirstPaintTs": 766499234,
+                  "observedFirstContentfulPaint": 1428,
+                  "observedFirstContentfulPaintTs": 766499234,
+                  "observedFirstContentfulPaintAllFrames": 1428,
+                  "observedFirstContentfulPaintAllFramesTs": 766499234,
+                  "observedFirstMeaningfulPaint": 1428,
+                  "observedFirstMeaningfulPaintTs": 766499234,
+                  "observedLargestContentfulPaint": 1428,
+                  "observedLargestContentfulPaintTs": 766499234,
+                  "observedLargestContentfulPaintAllFrames": 1428,
+                  "observedLargestContentfulPaintAllFramesTs": 766499234,
+                  "observedTraceEnd": 4278,
+                  "observedTraceEndTs": 769349432,
+                  "observedLoad": 1838,
+                  "observedLoadTs": 766910025,
                   "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 363405708,
-                  "observedCumulativeLayoutShift": 0.01830227046542698,
-                  "observedCumulativeLayoutShiftMainFrame": 0.01830227046542698,
-                  "observedTotalCumulativeLayoutShift": 0.01830227046542698,
-                  "observedFirstVisualChange": 1217,
-                  "observedFirstVisualChangeTs": 364622640,
-                  "observedLastVisualChange": 2101,
-                  "observedLastVisualChangeTs": 365506640,
-                  "observedSpeedIndex": 1236,
-                  "observedSpeedIndexTs": 364641913
+                  "observedDomContentLoadedTs": 765071825,
+                  "observedCumulativeLayoutShift": 0.017408561282687723,
+                  "observedCumulativeLayoutShiftMainFrame": 0.017408561282687723,
+                  "observedTotalCumulativeLayoutShift": 0.017408561282687723,
+                  "observedFirstVisualChange": 1427,
+                  "observedFirstVisualChangeTs": 766498573,
+                  "observedLastVisualChange": 2334,
+                  "observedLastVisualChangeTs": 767405573,
+                  "observedSpeedIndex": 1452,
+                  "observedSpeedIndexTs": 766523908
                 },
                 {
                   "lcpInvalidated": false
@@ -91345,23 +91098,23 @@
               "type": "debugdata",
               "items": [
                 {
-                  "numRequests": 40,
+                  "numRequests": 41,
                   "numScripts": 11,
                   "numStylesheets": 5,
                   "numFonts": 5,
-                  "numTasks": 1171,
-                  "numTasksOver10ms": 3,
-                  "numTasksOver25ms": 2,
+                  "numTasks": 1296,
+                  "numTasksOver10ms": 4,
+                  "numTasksOver25ms": 3,
                   "numTasksOver50ms": 1,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
                   "rtt": 0,
-                  "throughput": 34602154.274902776,
-                  "maxRtt": 88.568,
-                  "maxServerLatency": 117.632,
-                  "totalByteWeight": 2737783,
-                  "totalTaskTime": 316.62199999999876,
-                  "mainDocumentTransferSize": 7606
+                  "throughput": 28250238.888310958,
+                  "maxRtt": 120.483,
+                  "maxServerLatency": 36.79700000000001,
+                  "totalByteWeight": 2738391,
+                  "totalTaskTime": 261.5049999999985,
+                  "mainDocumentTransferSize": 8121
                 }
               ]
             }
@@ -91460,15 +91213,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://agentsenintervention.anct.gouv.fr/",
-        "size": 2802.431,
-        "nodes": 190,
-        "requests": 36,
+        "size": 2806.983,
+        "nodes": 207,
+        "requests": 37,
         "grade": "B",
-        "score": 72,
-        "ges": 1.56,
-        "water": 2.34,
+        "score": 71,
+        "ges": 1.58,
+        "water": 2.37,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-15 04:20:49.472623",
+        "date": "2026-11-29 05:00:18.088658",
         "page_type": null
       }
     ],
@@ -91479,10 +91232,10 @@
     "summary": {
       "404": "A+",
       "httpGrade": "A+",
-      "apdex": 0.998,
+      "apdex": 0.996,
       "apdexGrade": "A",
-      "uptime": 98.313,
-      "uptimeGrade": "B",
+      "uptime": 99.995,
+      "uptimeGrade": "A",
       "testsslExpireSoon": false,
       "testsslExpireDate": "2027-01-16T21:33:00.000Z",
       "testsslGrade": "A+",
@@ -91490,8 +91243,8 @@
       "cookiesCount": 2,
       "trackersGrade": "C",
       "trackersCount": 5,
-      "lighthouse_performance": 0.66,
-      "lighthouse_performanceGrade": "C",
+      "lighthouse_performance": 0.69,
+      "lighthouse_performanceGrade": "B",
       "lighthouse_accessibility": 1,
       "lighthouse_accessibilityGrade": "A",
       "lighthouse_best-practices": 0.83,
@@ -102055,22 +101808,23 @@
         "testsPassed": 9,
         "testsQuantity": 10,
         "responseHeaders": {
-          "date": "Sun, 08 Nov 2026 04:18:53 GMT",
+          "date": "Sun, 29 Nov 2026 05:09:25 GMT",
           "content-type": "text/html; charset=UTF-8",
           "transfer-encoding": "chunked",
           "connection": "close",
-          "x-request-id": "e446039c-ea0e-4207-a2be-2674fb091c0a",
+          "x-request-id": "d61d409e-e659-40c6-889a-1055370687d8",
           "vary": "Accept-Encoding",
           "cache-control": "max-age=0, must-revalidate, private",
           "x-content-type-options": "nosniff",
           "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
           "link": "</build/runtime.373a9098.js>; rel=\"preload\"; as=\"script\"; defer,</build/6027.32d9506c.js>; rel=\"preload\"; as=\"script\"; defer,</build/6518.acf30444.js>; rel=\"preload\"; as=\"script\"; defer,</build/6277.2eab67f4.js>; rel=\"preload\"; as=\"script\"; defer,</build/2667.783da8d4.js>; rel=\"preload\"; as=\"script\"; defer,</build/9145.bf60f0dc.js>; rel=\"preload\"; as=\"script\"; defer,</build/5608.e8a837e1.js>; rel=\"preload\"; as=\"script\"; defer,</build/9144.9f7a0c38.js>; rel=\"preload\"; as=\"script\"; defer,</build/8408.e0df969b.js>; rel=\"preload\"; as=\"script\"; defer,</build/2156.9c2df25c.js>; rel=\"preload\"; as=\"script\"; defer,</build/116.f2cbbf59.js>; rel=\"preload\"; as=\"script\"; defer,</build/7518.0e4f00ca.js>; rel=\"preload\"; as=\"script\"; defer,</build/7291.bef53cf8.js>; rel=\"preload\"; as=\"script\"; defer,</build/6874.01bcae21.js>; rel=\"preload\"; as=\"script\"; defer,</build/9434.52a93e99.js>; rel=\"preload\"; as=\"script\"; defer,</build/app.c1b866c4.js>; rel=\"preload\"; as=\"script\"; defer,</build/6675.dda8365e.js>; rel=\"preload\"; as=\"script\"; defer,</build/2368.a5cd7333.js>; rel=\"preload\"; as=\"script\"; defer,</build/front/home.2d35a18c.js>; rel=\"preload\"; as=\"script\"; defer,</build/6874.75e62e5c.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\",</build/app.743fea8a.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\",</build/import-scss/home.bd4646b7.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\"",
           "x-frame-options": "DENY, deny",
-          "content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-5G18c0+FA7/GLkLXistq1MrZfZbkpkTmF5LdEs21QnA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
-          "x-content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-5G18c0+FA7/GLkLXistq1MrZfZbkpkTmF5LdEs21QnA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
-          "expires": "Sun, 08 Nov 2026 04:18:53 GMT",
+          "content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-1wgfkYyrRVGi5mUBFboUlPc6L3CyUPkE4cr1v69CnlY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
+          "x-content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-1wgfkYyrRVGi5mUBFboUlPc6L3CyUPkE4cr1v69CnlY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
+          "expires": "Sun, 29 Nov 2026 05:09:25 GMT",
           "set-cookie": [
-            "PHPSESSID=bb9e812f87e9d669993d3854b5c5470a; expires=Sun, 08 Nov 2026 08:18:53 GMT; Max-Age=14400; path=/; secure; httponly; samesite=lax"
+            "homepage_redirect_bucket=2; path=/; secure; httponly; samesite=lax",
+            "PHPSESSID=e501fd232ce08edd33c3647f69252759; expires=Sun, 29 Nov 2026 09:09:25 GMT; Max-Age=14400; path=/; secure; httponly; samesite=lax"
           ],
           "permissions-policy": "geolocation=(self), microphone=(self), sync-xhr=(self), fullscreen=(self)",
           "strict-transport-security": "max-age=31536000"
@@ -102140,8 +101894,8 @@
             ],
             "script-src": [
               "'self'",
+              "'sha256-1wgfkyyrrvgi5mubfboulpc6l3cyupke4cr1v69cnly='",
               "'sha256-47deqpj8hbsa+/timw+5jceuqerkm5nmpjwzg3hsufu='",
-              "'sha256-5g18c0+fa7/glklxistq1mrzfzbkpktmf5ldes21qna='",
               "'sha256-lgq+8wk5s+unoc5tf2ivu2p+d10hncw6e1agkou9nkk='",
               "'sha256-mzcfktjtkqq7mic84zrz99wzxcduoi9ihvqndr2emai='",
               "'sha256-t0exht6cza31zvcpqdij6w1j9py7p3jatg5otov7yzc='",
@@ -102180,9 +101934,17 @@
           "result": "cookies-secure-with-httponly-sessions-and-samesite",
           "scoreModifier": 5,
           "data": {
+            "homepage_redirect_bucket": {
+              "domain": "aides-territoires.beta.gouv.fr",
+              "httponly": true,
+              "path": "/",
+              "port": null,
+              "samesite": "lax",
+              "secure": true
+            },
             "PHPSESSID": {
               "domain": "aides-territoires.beta.gouv.fr",
-              "expires": "2026-11-08T08:18:53.000Z",
+              "expires": "2026-11-29T09:09:25.000Z",
               "httponly": true,
               "max-age": 14400,
               "path": "/",
@@ -102275,10 +102037,10 @@
       "url": "https://aides-territoires.beta.gouv.fr/",
       "type": "https",
       "alias": "",
-      "uptime": 99.001,
+      "uptime": 99.459,
       "down": false,
       "down_since": null,
-      "up_since": "2026-10-31T04:47:19Z",
+      "up_since": "2026-11-26T16:09:21Z",
       "error": null,
       "period": 60,
       "string_match": "",
@@ -102287,8 +102049,8 @@
       "recipients": [
         "slack_compatible:2630537450"
       ],
-      "last_check_at": "2026-11-08T04:26:10Z",
-      "next_check_at": "2026-11-08T04:27:09Z",
+      "last_check_at": "2026-11-29T05:08:29Z",
+      "next_check_at": "2026-11-29T05:09:29Z",
       "created_at": "2025-11-03T15:56:22Z",
       "mute_until": null,
       "last_status": 200,
@@ -102307,8 +102069,8 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-11-08T04:21:12Z",
-        "expires_at": "2027-01-19T06:42:42Z",
+        "tested_at": "2026-11-29T05:04:31Z",
+        "expires_at": "2027-02-18T06:43:40Z",
         "valid": true,
         "error": null,
         "cert": {
@@ -102317,30 +102079,30 @@
           "san": [],
           "issuer": "YR2",
           "issuer_org": "Let's Encrypt",
-          "from": "2026-10-21T06:42:43Z",
-          "to": "2027-01-19T06:42:42Z",
+          "from": "2026-11-20T06:43:41Z",
+          "to": "2027-02-18T06:43:40Z",
           "algorithm": "SHA-256 with RSA encryption"
         }
       },
       "domain": {
-        "tested_at": "2026-11-07T07:43:17Z",
+        "tested_at": "2026-11-28T13:35:28Z",
         "expires_at": "2098-12-31T23:00:00Z",
-        "remaining_days": 26351,
+        "remaining_days": 26330,
         "source": "RDAP"
       },
       "metrics": {
-        "apdex": 0.901,
+        "apdex": 0.967,
         "timings": {
           "redirect": 0,
-          "namelookup": 53,
-          "connection": 21,
-          "handshake": 25,
-          "response": 824,
-          "total": 924
+          "namelookup": 49,
+          "connection": 23,
+          "handshake": 26,
+          "response": 220,
+          "total": 319
         }
       },
       "uptimeGrade": "A",
-      "apdexGrade": "F"
+      "apdexGrade": "D"
     },
     "nmap": null,
     "dependabot": null,
@@ -107111,10 +106873,6 @@
     "thirdparties": {
       "trackers": [
         {
-          "type": "unknown",
-          "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/program_thumb_desktop/programs/fonds-vert_logo.png.webp"
-        },
-        {
           "type": "brevo",
           "url": "https://cdn.brevo.com/js/sdk-loader.js",
           "details": {
@@ -107124,7 +106882,7 @@
         },
         {
           "type": "unknown",
-          "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/blog_thumb_desktop/blog/logo-collectif-habitat-1782743227.png.webp"
+          "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/program_thumb_desktop/programs/fonds-vert_logo.png.webp"
         },
         {
           "type": "unknown",
@@ -107132,11 +106890,15 @@
         },
         {
           "type": "unknown",
+          "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/blog_thumb_desktop/blog/logo-collectif-habitat-1782743227.png.webp"
+        },
+        {
+          "type": "unknown",
           "url": "https://sibautomation.com/sa.js?key=bplip3bpikf8s8hgqk0h5u8z"
         },
         {
           "type": "brevo",
-          "url": "https://in-automate.brevo.com/p?key=bplip3bpikf8s8hgqk0h5u8z&cuid=efe72600-bc6c-4f0d-a189-b611aa1a646d&ma_url=https%3A%2F%2Faides-territoires.beta.gouv.fr%2F&sib_type=page&ma_title=Aides%20Territoires&sib_name=Aides%20Territoires&ma_referrer=&ma_path=%2F",
+          "url": "https://in-automate.brevo.com/p?key=bplip3bpikf8s8hgqk0h5u8z&cuid=3617d2a7-b04f-4e29-bf89-1db90b2626ca&ma_url=https%3A%2F%2Faides-territoires.beta.gouv.fr%2F&sib_type=page&ma_title=Aides%20Territoires&sib_name=Aides%20Territoires&ma_referrer=&ma_path=%2F",
           "details": {
             "id": "brevo",
             "message": "Ensure your TOS notify the Brevo usage"
@@ -107145,12 +106907,12 @@
       ],
       "cookies": [
         {
-          "name": "_pk_id.67.6088",
-          "value": "06b8a8a6b8e74c4b.1794111391.",
+          "name": "_pk_ses.67.6088",
+          "value": "1",
           "domain": "aides-territoires.beta.gouv.fr",
           "path": "/",
-          "expires": 1828066591,
-          "size": 42,
+          "expires": 1795930647,
+          "size": 16,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -107160,11 +106922,40 @@
           "sameParty": false
         },
         {
-          "name": "PHPSESSID",
-          "value": "08985ff1cb398650430396faf7318737",
+          "name": "sib_cuid",
+          "value": "3617d2a7-b04f-4e29-bf89-1db90b2626ca",
+          "domain": ".aides-territoires.beta.gouv.fr",
+          "path": "/",
+          "expires": 1811635647,
+          "size": 44,
+          "httpOnly": false,
+          "secure": false,
+          "session": false,
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sameParty": false
+        },
+        {
+          "name": "homepage_redirect_bucket",
+          "value": "44",
           "domain": "aides-territoires.beta.gouv.fr",
           "path": "/",
-          "expires": 1794125789.151864,
+          "expires": -1,
+          "size": 26,
+          "httpOnly": true,
+          "secure": true,
+          "session": true,
+          "sameSite": "Lax",
+          "priority": "Medium",
+          "sourceScheme": "Secure",
+          "sameParty": false
+        },
+        {
+          "name": "PHPSESSID",
+          "value": "0545a17dc35d3613992fbf399caf586f",
+          "domain": "aides-territoires.beta.gouv.fr",
+          "path": "/",
+          "expires": 1795943246.189843,
           "size": 41,
           "httpOnly": true,
           "secure": true,
@@ -107175,26 +106966,12 @@
           "sameParty": false
         },
         {
-          "name": "sib_cuid",
-          "value": "efe72600-bc6c-4f0d-a189-b611aa1a646d",
-          "domain": ".aides-territoires.beta.gouv.fr",
-          "path": "/",
-          "expires": 1809821791,
-          "size": 44,
-          "httpOnly": false,
-          "secure": false,
-          "session": false,
-          "priority": "Medium",
-          "sourceScheme": "Secure",
-          "sameParty": false
-        },
-        {
-          "name": "_pk_ses.67.6088",
-          "value": "1",
+          "name": "_pk_id.67.6088",
+          "value": "18d1bc065a72e75e.1795928847.",
           "domain": "aides-territoires.beta.gouv.fr",
           "path": "/",
-          "expires": 1794113191,
-          "size": 16,
+          "expires": 1829884047,
+          "size": 42,
           "httpOnly": false,
           "secure": false,
           "session": false,
@@ -107207,25 +106984,25 @@
       "headers": {
         "cache-control": "max-age=0, must-revalidate, private",
         "content-encoding": "gzip",
-        "content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-5G18c0+FA7/GLkLXistq1MrZfZbkpkTmF5LdEs21QnA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
+        "content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-1wgfkYyrRVGi5mUBFboUlPc6L3CyUPkE4cr1v69CnlY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
         "content-type": "text/html; charset=UTF-8",
-        "date": "Sun, 08 Nov 2026 04:16:29 GMT",
-        "expires": "Sun, 08 Nov 2026 04:16:29 GMT",
+        "date": "Sun, 29 Nov 2026 05:07:26 GMT",
+        "expires": "Sun, 29 Nov 2026 05:07:26 GMT",
         "link": "</build/runtime.373a9098.js>; rel=\"preload\"; as=\"script\"; defer,</build/6027.32d9506c.js>; rel=\"preload\"; as=\"script\"; defer,</build/6518.acf30444.js>; rel=\"preload\"; as=\"script\"; defer,</build/6277.2eab67f4.js>; rel=\"preload\"; as=\"script\"; defer,</build/2667.783da8d4.js>; rel=\"preload\"; as=\"script\"; defer,</build/9145.bf60f0dc.js>; rel=\"preload\"; as=\"script\"; defer,</build/5608.e8a837e1.js>; rel=\"preload\"; as=\"script\"; defer,</build/9144.9f7a0c38.js>; rel=\"preload\"; as=\"script\"; defer,</build/8408.e0df969b.js>; rel=\"preload\"; as=\"script\"; defer,</build/2156.9c2df25c.js>; rel=\"preload\"; as=\"script\"; defer,</build/116.f2cbbf59.js>; rel=\"preload\"; as=\"script\"; defer,</build/7518.0e4f00ca.js>; rel=\"preload\"; as=\"script\"; defer,</build/7291.bef53cf8.js>; rel=\"preload\"; as=\"script\"; defer,</build/6874.01bcae21.js>; rel=\"preload\"; as=\"script\"; defer,</build/9434.52a93e99.js>; rel=\"preload\"; as=\"script\"; defer,</build/app.c1b866c4.js>; rel=\"preload\"; as=\"script\"; defer,</build/6675.dda8365e.js>; rel=\"preload\"; as=\"script\"; defer,</build/2368.a5cd7333.js>; rel=\"preload\"; as=\"script\"; defer,</build/front/home.2d35a18c.js>; rel=\"preload\"; as=\"script\"; defer,</build/6874.75e62e5c.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\",</build/app.743fea8a.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\",</build/import-scss/home.bd4646b7.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\"",
         "permissions-policy": "geolocation=(self), microphone=(self), sync-xhr=(self), fullscreen=(self)",
         "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
-        "set-cookie": "PHPSESSID=08985ff1cb398650430396faf7318737; expires=Sun, 08 Nov 2026 08:16:29 GMT; Max-Age=14400; path=/; secure; httponly; samesite=lax",
+        "set-cookie": "homepage_redirect_bucket=44; path=/; secure; httponly; samesite=lax\nPHPSESSID=0545a17dc35d3613992fbf399caf586f; expires=Sun, 29 Nov 2026 09:07:26 GMT; Max-Age=14400; path=/; secure; httponly; samesite=lax",
         "strict-transport-security": "max-age=31536000",
         "vary": "Accept-Encoding",
-        "x-content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-5G18c0+FA7/GLkLXistq1MrZfZbkpkTmF5LdEs21QnA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
+        "x-content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-1wgfkYyrRVGi5mUBFboUlPc6L3CyUPkE4cr1v69CnlY='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
         "x-content-type-options": "nosniff",
         "x-frame-options": "DENY\ndeny",
-        "x-request-id": "35d919ec-8c99-47c0-ac46-8b61d354fc6b"
+        "x-request-id": "f135e0a8-0283-4a36-96f2-b71e8e13df7d"
       },
       "endpoints": [
         {
           "hostname": "aides-territoires.beta.gouv.fr",
-          "ip": "80.247.12.255",
+          "ip": "148.253.96.193",
           "geoip": {
             "continent": {
               "code": "EU",
@@ -107280,8 +107057,28 @@
           }
         },
         {
+          "hostname": "cdn.brevo.com",
+          "ip": "141.101.90.106",
+          "geoip": {
+            "registered_country": {
+              "geoname_id": 6252001,
+              "iso_code": "US",
+              "names": {
+                "de": "USA",
+                "en": "United States",
+                "es": "Estados Unidos",
+                "fr": "États-Unis",
+                "ja": "アメリカ",
+                "pt-BR": "EUA",
+                "ru": "США",
+                "zh-CN": "美国"
+              }
+            }
+          }
+        },
+        {
           "hostname": "aides-territoires-prod-2.s3.fr-par.scw.cloud",
-          "ip": "51.159.43.2",
+          "ip": "51.159.43.19",
           "geoip": {
             "city": {
               "geoname_id": 2988507,
@@ -107378,26 +107175,6 @@
           }
         },
         {
-          "hostname": "cdn.brevo.com",
-          "ip": "141.101.90.106",
-          "geoip": {
-            "registered_country": {
-              "geoname_id": 6252001,
-              "iso_code": "US",
-              "names": {
-                "de": "USA",
-                "en": "United States",
-                "es": "Estados Unidos",
-                "fr": "États-Unis",
-                "ja": "アメリカ",
-                "pt-BR": "EUA",
-                "ru": "США",
-                "zh-CN": "美国"
-              }
-            }
-          }
-        },
-        {
           "hostname": "sibautomation.com",
           "ip": "141.101.90.106",
           "geoip": {
@@ -107419,7 +107196,7 @@
         },
         {
           "hostname": "in-automate.brevo.com",
-          "ip": "172.64.150.216",
+          "ip": "104.18.37.40",
           "geoip": {
             "registered_country": {
               "geoname_id": 6252001,
@@ -107446,7 +107223,7 @@
       {
         "requestedUrl": "https://aides-territoires.beta.gouv.fr/",
         "finalUrl": "https://aides-territoires.beta.gouv.fr/",
-        "fetchTime": "2026-11-08T04:18:18.683Z",
+        "fetchTime": "2026-11-29T05:08:55.121Z",
         "runWarnings": [],
         "categories": {
           "performance": {
@@ -107457,7 +107234,7 @@
               "snapshot"
             ],
             "id": "performance",
-            "score": 0.7
+            "score": 0.73
           },
           "accessibility": {
             "title": "Accessibility",
@@ -107509,53 +107286,53 @@
             "description": "Collects all available metrics.",
             "score": null,
             "scoreDisplayMode": "informative",
-            "numericValue": 5556,
+            "numericValue": 5576,
             "numericUnit": "millisecond",
             "details": {
               "type": "debugdata",
               "items": [
                 {
-                  "firstContentfulPaint": 3932,
-                  "firstMeaningfulPaint": 3932,
-                  "largestContentfulPaint": 4341,
-                  "interactive": 5556,
-                  "speedIndex": 5671,
-                  "totalBlockingTime": 49,
-                  "maxPotentialFID": 93,
+                  "firstContentfulPaint": 3512,
+                  "firstMeaningfulPaint": 3625,
+                  "largestContentfulPaint": 4076,
+                  "interactive": 5576,
+                  "speedIndex": 3876,
+                  "totalBlockingTime": 173,
+                  "maxPotentialFID": 142,
                   "cumulativeLayoutShift": 0.05279123942057291,
                   "cumulativeLayoutShiftMainFrame": 0.05279123942057291,
                   "totalCumulativeLayoutShift": 0.05279123942057291,
                   "observedTimeOrigin": 0,
-                  "observedTimeOriginTs": 231851131,
+                  "observedTimeOriginTs": 520437858,
                   "observedNavigationStart": 0,
-                  "observedNavigationStartTs": 231851131,
-                  "observedFirstPaint": 1786,
-                  "observedFirstPaintTs": 233637085,
-                  "observedFirstContentfulPaint": 1786,
-                  "observedFirstContentfulPaintTs": 233637085,
-                  "observedFirstContentfulPaintAllFrames": 1786,
-                  "observedFirstContentfulPaintAllFramesTs": 233637085,
-                  "observedFirstMeaningfulPaint": 1786,
-                  "observedFirstMeaningfulPaintTs": 233637085,
-                  "observedLargestContentfulPaint": 1786,
-                  "observedLargestContentfulPaintTs": 233637085,
-                  "observedLargestContentfulPaintAllFrames": 1786,
-                  "observedLargestContentfulPaintAllFramesTs": 233637085,
-                  "observedTraceEnd": 6643,
-                  "observedTraceEndTs": 238494195,
-                  "observedLoad": 4137,
-                  "observedLoadTs": 235988142,
-                  "observedDomContentLoaded": 0,
-                  "observedDomContentLoadedTs": 231851496,
+                  "observedNavigationStartTs": 520437858,
+                  "observedFirstPaint": 798,
+                  "observedFirstPaintTs": 521235862,
+                  "observedFirstContentfulPaint": 798,
+                  "observedFirstContentfulPaintTs": 521235862,
+                  "observedFirstContentfulPaintAllFrames": 798,
+                  "observedFirstContentfulPaintAllFramesTs": 521235862,
+                  "observedFirstMeaningfulPaint": 798,
+                  "observedFirstMeaningfulPaintTs": 521235862,
+                  "observedLargestContentfulPaint": 798,
+                  "observedLargestContentfulPaintTs": 521235862,
+                  "observedLargestContentfulPaintAllFrames": 798,
+                  "observedLargestContentfulPaintAllFramesTs": 521235862,
+                  "observedTraceEnd": 4052,
+                  "observedTraceEndTs": 524490302,
+                  "observedLoad": 1655,
+                  "observedLoadTs": 522092561,
+                  "observedDomContentLoaded": 1,
+                  "observedDomContentLoadedTs": 520438372,
                   "observedCumulativeLayoutShift": 0.05279123942057291,
                   "observedCumulativeLayoutShiftMainFrame": 0.05279123942057291,
                   "observedTotalCumulativeLayoutShift": 0.05279123942057291,
-                  "observedFirstVisualChange": 1786,
-                  "observedFirstVisualChangeTs": 233637131,
-                  "observedLastVisualChange": 2391,
-                  "observedLastVisualChangeTs": 234242131,
-                  "observedSpeedIndex": 1805,
-                  "observedSpeedIndexTs": 233656533
+                  "observedFirstVisualChange": 798,
+                  "observedFirstVisualChangeTs": 521235858,
+                  "observedLastVisualChange": 987,
+                  "observedLastVisualChangeTs": 521424858,
+                  "observedSpeedIndex": 813,
+                  "observedSpeedIndexTs": 521250823
                 },
                 {
                   "lcpInvalidated": false
@@ -107577,19 +107354,19 @@
                   "numScripts": 22,
                   "numStylesheets": 3,
                   "numFonts": 5,
-                  "numTasks": 2454,
-                  "numTasksOver10ms": 10,
-                  "numTasksOver25ms": 7,
+                  "numTasks": 2048,
+                  "numTasksOver10ms": 12,
+                  "numTasksOver25ms": 6,
                   "numTasksOver50ms": 1,
                   "numTasksOver100ms": 0,
                   "numTasksOver500ms": 0,
-                  "rtt": 8.909,
-                  "throughput": 7611768.897659002,
-                  "maxRtt": 144.04600000000005,
-                  "maxServerLatency": 179.00799999999998,
-                  "totalByteWeight": 1115695,
-                  "totalTaskTime": 630.976999999996,
-                  "mainDocumentTransferSize": 56865
+                  "rtt": 5.475,
+                  "throughput": 12861716.77759222,
+                  "maxRtt": 102.11500000000001,
+                  "maxServerLatency": 217.902,
+                  "totalByteWeight": 1125569,
+                  "totalTaskTime": 614.292999999994,
+                  "mainDocumentTransferSize": 56919
                 }
               ]
             }
@@ -107631,7 +107408,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://aides-territoires.beta.gouv.fr/",
-        "size": 2005.7,
+        "size": 2009.581,
         "nodes": 842,
         "requests": 70,
         "grade": "D",
@@ -107639,7 +107416,7 @@
         "ges": 2.16,
         "water": 3.24,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-08 04:16:10.030832",
+        "date": "2026-11-29 05:07:07.886945",
         "page_type": "website"
       }
     ],
@@ -107650,18 +107427,18 @@
     "summary": {
       "404": "A+",
       "httpGrade": "A+",
-      "apdex": 0.901,
-      "apdexGrade": "F",
-      "uptime": 99.001,
+      "apdex": 0.967,
+      "apdexGrade": "D",
+      "uptime": 99.459,
       "uptimeGrade": "A",
       "testsslExpireSoon": false,
       "testsslExpireDate": "2027-01-19T06:42:00.000Z",
       "testsslGrade": "A+",
       "cookiesGrade": "C",
-      "cookiesCount": 4,
+      "cookiesCount": 5,
       "trackersGrade": "C",
       "trackersCount": 6,
-      "lighthouse_performance": 0.7,
+      "lighthouse_performance": 0.73,
       "lighthouse_performanceGrade": "B",
       "lighthouse_accessibility": 1,
       "lighthouse_accessibilityGrade": "A",
