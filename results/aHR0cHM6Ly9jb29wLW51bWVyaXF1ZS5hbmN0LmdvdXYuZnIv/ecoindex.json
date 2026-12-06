@@ -3,15 +3,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://coop-numerique.anct.gouv.fr/",
-        "size": 1128.664,
-        "nodes": 435,
-        "requests": 66,
+        "size": 1241.055,
+        "nodes": 433,
+        "requests": 69,
         "grade": "C",
-        "score": 61.0,
-        "ges": 1.78,
-        "water": 2.67,
+        "score": 60.0,
+        "ges": 1.8,
+        "water": 2.7,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 04:24:41.482653",
+        "date": "2026-12-06 05:04:51.174867",
         "page_type": null
     }
 ]
