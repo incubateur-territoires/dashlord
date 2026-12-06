@@ -2,12 +2,12 @@
   "trackers": [],
   "cookies": [
     {
-      "name": "_pk_id.18.3071",
-      "value": "2b12606c60f30f0d.1794111006.",
+      "name": "_pk_ses.18.3071",
+      "value": "1",
       "domain": "suiteterritoriale.anct.gouv.fr",
       "path": "/",
-      "expires": 1828066206,
-      "size": 42,
+      "expires": 1796536428,
+      "size": 16,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -17,12 +17,12 @@
       "sameParty": false
     },
     {
-      "name": "_pk_ses.18.3071",
-      "value": "1",
+      "name": "_pk_id.18.3071",
+      "value": "8971618324e780a8.1796534628.",
       "domain": "suiteterritoriale.anct.gouv.fr",
       "path": "/",
-      "expires": 1794112806,
-      "size": 16,
+      "expires": 1830489828,
+      "size": 42,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -36,17 +36,17 @@
     "content-encoding": "gzip",
     "content-type": "text/html; charset=utf-8",
     "cross-origin-opener-policy": "same-origin",
-    "date": "Sun, 08 Nov 2026 04:10:04 GMT",
-    "etag": "\"8ukvsrknsx66wf\"",
+    "date": "Sun, 06 Dec 2026 05:23:46 GMT",
+    "etag": "\"16758bicj2866wf\"",
     "strict-transport-security": "max-age=31536000",
     "vary": "Accept-Encoding",
     "via": "1.1 Caddy",
-    "x-request-id": "4c5269f2-3d09-4572-b63c-314e0374eccb"
+    "x-request-id": "89ff95a2-3c16-4e40-8993-6ea10028db10"
   },
   "endpoints": [
     {
       "hostname": "suiteterritoriale.anct.gouv.fr",
-      "ip": "185.21.194.105",
+      "ip": "148.253.96.193",
       "geoip": {
         "continent": {
           "code": "EU",
