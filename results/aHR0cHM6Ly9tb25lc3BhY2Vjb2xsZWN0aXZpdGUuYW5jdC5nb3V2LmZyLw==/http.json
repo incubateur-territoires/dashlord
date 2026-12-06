@@ -9,18 +9,18 @@
     "testsPassed": 9,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 08 Nov 2026 04:14:24 GMT",
+      "date": "Sun, 06 Dec 2026 05:31:29 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "42f52d4a-c8a4-43e4-8c30-b65556ff5db9",
-      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' *.gouv.fr *.beta.gouv.fr https://tally.so https://matomo.incubateur.anct.gouv.fr; script-src-elem 'self' 'unsafe-inline' *.gouv.fr *.beta.gouv.fr https://tally.so https://matomo.incubateur.anct.gouv.fr; style-src 'self' 'unsafe-inline' *.gouv.fr; img-src 'self' data: blob: *.gouv.fr *.beta.gouv.fr https://communs.cellar-c2.services.clever-cloud.com https://abc.naturefrance.fr https://matomo.incubateur.anct.gouv.fr; font-src 'self' data: *.gouv.fr; connect-src 'self' *.gouv.fr *.beta.gouv.fr data.geopf.fr https://api.collectivites.beta.gouv.fr https://coopbiodiv-qualifieur.osc-fr1.scalingo.io https://matomo.incubateur.anct.gouv.fr; frame-src 'self' *.gouv.fr *.beta.gouv.fr https://aides-territoires.beta.gouv.fr https://tally.so; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; report-uri https://sentry.incubateur.anct.gouv.fr/api/17/security/?sentry_key=ef41e5b2b722872a06e51693d63699cf&sentry_environment=production",
+      "x-request-id": "cb0bf139-7c4b-48e4-ac75-e2ce11a5a14e",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' *.gouv.fr *.beta.gouv.fr https://tally.so https://stats.beta.gouv.fr; script-src-elem 'self' 'unsafe-inline' *.gouv.fr *.beta.gouv.fr https://tally.so https://stats.beta.gouv.fr; style-src 'self' 'unsafe-inline' *.gouv.fr; img-src 'self' data: blob: *.gouv.fr *.beta.gouv.fr https://communs.cellar-c2.services.clever-cloud.com https://abc.naturefrance.fr data.geopf.fr https://stats.beta.gouv.fr; font-src 'self' data: *.gouv.fr; connect-src 'self' *.gouv.fr *.beta.gouv.fr data.geopf.fr https://api.collectivites.beta.gouv.fr https://stats.beta.gouv.fr; frame-src 'self' *.gouv.fr *.beta.gouv.fr https://aides-territoires.beta.gouv.fr https://tally.so; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; report-uri https://sentry.incubateur.anct.gouv.fr/api/17/security/?sentry_key=ef41e5b2b722872a06e51693d63699cf&sentry_environment=production",
       "x-frame-options": "DENY",
       "x-content-type-options": "nosniff",
       "referrer-policy": "strict-origin-when-cross-origin",
       "permissions-policy": "camera=(), microphone=(), geolocation=()",
       "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
-      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/mec-logo.1vman3tdkj2c2.svg?dpl=d8fa7d5fe7a1fea74217b733dcb38397a43e5f60>; rel=preload; as=\"image\"",
+      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/at-logo.1tetkn5ihy7z6.svg?dpl=18ade58f29e4d7e92fb5a1f7830f7398978e9cdf>; rel=preload; as=\"image\", </_next/static/media/anct.1w1my2gxyt2im.svg?dpl=18ade58f29e4d7e92fb5a1f7830f7398978e9cdf>; rel=preload; as=\"image\"",
       "x-powered-by": "Next.js",
       "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
       "strict-transport-security": "max-age=31536000"
@@ -41,7 +41,7 @@
           "'unsafe-inline'",
           "*.beta.gouv.fr",
           "*.gouv.fr",
-          "https://matomo.incubateur.anct.gouv.fr",
+          "https://stats.beta.gouv.fr",
           "https://tally.so"
         ],
         "script-src-elem": [
@@ -49,7 +49,7 @@
           "'unsafe-inline'",
           "*.beta.gouv.fr",
           "*.gouv.fr",
-          "https://matomo.incubateur.anct.gouv.fr",
+          "https://stats.beta.gouv.fr",
           "https://tally.so"
         ],
         "style-src": [
@@ -62,10 +62,11 @@
           "*.beta.gouv.fr",
           "*.gouv.fr",
           "blob:",
+          "data.geopf.fr",
           "data:",
           "https://abc.naturefrance.fr",
           "https://communs.cellar-c2.services.clever-cloud.com",
-          "https://matomo.incubateur.anct.gouv.fr"
+          "https://stats.beta.gouv.fr"
         ],
         "font-src": [
           "'self'",
@@ -78,8 +79,7 @@
           "*.gouv.fr",
           "data.geopf.fr",
           "https://api.collectivites.beta.gouv.fr",
-          "https://coopbiodiv-qualifieur.osc-fr1.scalingo.io",
-          "https://matomo.incubateur.anct.gouv.fr"
+          "https://stats.beta.gouv.fr"
         ],
         "frame-src": [
           "'self'",
