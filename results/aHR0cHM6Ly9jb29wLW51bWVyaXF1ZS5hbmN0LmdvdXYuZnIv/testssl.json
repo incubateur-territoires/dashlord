@@ -184,8 +184,8 @@
               "id"           : "FS_KEMs",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
-              "severity"     : "LOW",
-              "finding"      : "No KEMs offered"
+              "severity"     : "MEDIUM",
+              "finding"      : "No KEMs offered, no PQ safe key exchange"
           }
 ,         {
               "id"           : "FS_ECDHE_curves",
@@ -206,7 +206,7 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "valid for 7199 seconds only (<daily)"
+              "finding"      : "valid for 7200 seconds only (<daily)"
           }
 ,         {
               "id"           : "SSL_sessionID_support",
@@ -220,14 +220,14 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "supported"
+              "finding"      : "not supported"
           }
 ,         {
               "id"           : "sessionresumption_ID",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "not supported"
+              "finding"      : "supported"
           }
 ,         {
               "id"           : "TLS_timestamp",
@@ -290,7 +290,7 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "05D13FFB9D16F86406B164224C59F5FB7E46"
+              "finding"      : "0646A3DC33F1FFE492D540E26BDF72009AC1"
           }
 ,         {
               "id"           : "cert_serialNumberLen",
@@ -304,21 +304,21 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "90FD78ED859274FA2573443E1381D523BAB583ED"
+              "finding"      : "E493EB03CFC4D4487BEBA4B3B66DCB08FA48148C"
           }
 ,         {
               "id"           : "cert_fingerprintSHA256",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "15FDEB721D9C3ABCF8E131BF740C4F969D2B46C9361E4765BF923885F97F932F"
+              "finding"      : "2674D124CD7D8DFFEC87047121356EB4790F07F012345296D03462A07236FD42"
           }
 ,         {
               "id"           : "cert",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIFEDCCA/igAwIBAgISBdE/+50W+GQGsWQiTFn1+35GMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMDA5MTkwNzA2WhcNMjcwMTA3MTkwNzA1WjAmMSQwIgYDVQQDExtjb29wLW51bWVyaXF1ZS5hbmN0LmdvdXYuZnIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCrKFZsnuWwdml0G00c0TE3Onk93ciCSZ430PJpWFi7Kaf72CZ2p35KjEn+viYCl5o6O1Wd7Zss5iH+0A3iQddoPEZNE1/Rzxo21KkeWlm0aE65mMkBJFMDjYVufI0ReUC5A723ERWFOsHR8fwq+aR0vPMe4VB0MJ4D2mDyiF51XWKyCDglzfSOUpqu4LzUfvmn9WQy469qMn5P+vCK4oOnr2Jp0X3Mf1tyQnrzs+mfR2bUCqS2cyFx9DCbIMifYMvW6gKUzpo+GmbPTzCCc003Yz6VBrR1auAAs9Q49wvv3pc2V4rQcO/j7RaejT63PoqGmiSL4bCbJePVKEPZfgK3AgMBAAGjggIpMIICJTAOBgNVHQ8BAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUwlZxk5RS+LTAxQBKeLOi+a4XZWMwHwYDVR0jBBgwFoAUHy81vkYUgs1Asa55LFV4+vfUaPswMwYIKwYBBQUHAQEEJzAlMCMGCCsGAQUFBzAChhdodHRwOi8veXIxLmkubGVuY3Iub3JnLzAmBgNVHREEHzAdghtjb29wLW51bWVyaXF1ZS5hbmN0LmdvdXYuZnIwEwYDVR0gBAwwCjAIBgZngQwBAgEwLgYDVR0fBCcwJTAjoCGgH4YdaHR0cDovL3lyMS5jLmxlbmNyLm9yZy83MS5jcmwwggEMBgorBgEEAdZ5AgQCBIH9BIH6APgAdgDW1Y2p0BdT82pKoMdXSQKv68fcLNOM2fdkyAyJGR6fAgAAAaEiRWlCAAAEAwBHMEUCIQDw2A1cOhDatOpTHRGKQxwFwu12gKv7E9MGjQBmVIIMRQIgOZHbmjcHvDXryAatm74oaqWp29g6KxDpM9gKlx9aOOsAfgCigQAYc04Xbh1H4JVA84G6VGaXzWOoQ1BxbrgJTtrxDQAAAaEiRWz1AAgAAAUAIBbF4gQDAEcwRQIgI4nnYcGR1Aqw2tbXUNP/3G0wRnhj1wqhe58vnju+LuYCIQCg9O1dqc6nMMoKaDiJDN95bfMs6lUKOfxVZ8JKn2uJEzANBgkqhkiG9w0BAQsFAAOCAQEAfPaPoqzMegnz4UlHDm0xv5SrIjFEowxiYsJfVHIEvY5KeioXaN+5gidwe6DgQ74oJUewQVw2zIuGIzVaDjaK6VktJTbKXopcNHQpoljY+l1a4UQYqbyHipEKe012YC6gKRjZy9zLT4Faa0CYrc2tvttljPtIrsRMx+0o0dgqFosv+HBTO6XooA1J0RU/FtHIJ+VROfFAsBjvVcJIcFG+vyYB9MM5qXJynsy5XYFxZ4kMMF36TJrUWwf6FKcoxfR9mnEiOfqSv9fVzkhONkb1u9RHT71LVjS8yiq2CSomzCTe/zIiPG935cUYcsq8Lfd3A5yHuxsuGeL1FkcBBQJNuQ==\n-----END CERTIFICATE-----"
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIFETCCA/mgAwIBAgISBkaj3DPx/+SS1UDia99yAJrBMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMjA4MTgwOTEzWhcNMjcwMzA4MTgwOTEyWjAmMSQwIgYDVQQDExtjb29wLW51bWVyaXF1ZS5hbmN0LmdvdXYuZnIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDCaih3fD7E5DQfnplADvwXjJ6NwMPAHgiWKCI3UWL+WvNH6PMs89XWAVO2JcQigCz8It4ieWeu5KN7uAVjcIxSrN3vbV5K05gHBAQL2xEU/W/cpSKHWoQpw9aJWteXSZABin+C3XJ42uzlURpw1E0Ou2nQhF5gwELks05dAK6ik4pwiRtvGFIteB4N9szmu5H5gELOhdxfaWPO34ZEjXsq3zZ8wER/GJkZbTyqf4D7Bg7h5KsHbSexPyGmBtw7WgsH3JiEc4eITg7DSFOntHVIUnKv0lpvVIx4m114N6GY1Rj7pqDT9uX3ArrE7GzS9eLLW1NocwT02NNGmW5DAtU9AgMBAAGjggIqMIICJjAOBgNVHQ8BAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUZCeMZrBk8irrPwYEn5AzAUuR/6IwHwYDVR0jBBgwFoAUHy81vkYUgs1Asa55LFV4+vfUaPswMwYIKwYBBQUHAQEEJzAlMCMGCCsGAQUFBzAChhdodHRwOi8veXIxLmkubGVuY3Iub3JnLzAmBgNVHREEHzAdghtjb29wLW51bWVyaXF1ZS5hbmN0LmdvdXYuZnIwEwYDVR0gBAwwCjAIBgZngQwBAgEwLgYDVR0fBCcwJTAjoCGgH4YdaHR0cDovL3lyMS5jLmxlbmNyLm9yZy82Ni5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdgAAGl0aHC2TdbZIVXj4L3Ghrm7vOX0pfIrjFXvK3uGgHgAAAaJXDfmcAAAEAwBHMEUCIBD/L9O5UMNjONZLKsW2yK4NI3Zw9K2f3Qg7jv+m8HrjAiEAu2LjeNogETZlpmsog828PzhrNB8lfpvINXjP8k3rpTQAfwBE6CL8K6sOku7Q6frWlmRgJ3bQF2DgiQUJySOhsD/DfwAAAaJXDfnjAAgAAAUANzqtkQQDAEgwRgIhALbnmGdEaT56IDj2GiCCKgJ5Aw0XZsDKIca6jgH27h+wAiEA/YDMTroJw/HLflgCRUrzhcwuCeGBlZ5ZEMYmyZBSO4EwDQYJKoZIhvcNAQELBQADggEBAIPHyazIX2BtVb69j9nm6DIRUaZFmvEFRZUaii7OXah6vvDtpHP6YkTf0uPF+4ZQUFxctzJnSgE+KMAYfKYxo2v9fFLsZfkVkO8WL9wplnrz1q2aktkdTtKkr/c7ZJFju/Ap3pdTO587oouQMBWC+/uywh6xU3cgzHhkOzeIdFNGPp6htIVvhaFGLqPFU5hEHXZMOyLX6AlXQDGxMJSQHU4eM1Z7T1w/q1E1ZkVL8LfxZrFsatr3bDbGqX28nD1oI/WSWocmcCmPib7sct0muGaaaCSC7KnCzRE4OTxokDs7rczDflEKCQSzBDZ+6IgygpaOKAbN2PzKOuypo4h9RH0=\n-----END CERTIFICATE-----"
           }
 ,         {
               "id"           : "cert_commonName",
@@ -374,21 +374,21 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "46 >= 30 days"
+              "finding"      : "76 >= 30 days"
           }
 ,         {
               "id"           : "cert_notBefore",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "2026-10-09 19:07"
+              "finding"      : "2026-12-08 18:09"
           }
 ,         {
               "id"           : "cert_notAfter",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "2027-01-07 19:07"
+              "finding"      : "2027-03-08 18:09"
           }
 ,         {
               "id"           : "cert_extlifeSpan",
@@ -409,7 +409,7 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "http://yr1.c.lencr.org/71.crl"
+              "finding"      : "http://yr1.c.lencr.org/66.crl"
           }
 ,         {
               "id"           : "cert_ocspURL",
@@ -570,14 +570,14 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "-3 seconds from localtime"
+              "finding"      : "0 seconds from localtime"
           }
 ,         {
               "id"           : "HTTP_headerTime",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1795321706"
+              "finding"      : "1797952286"
           }
 ,         {
               "id"           : "HSTS_time",
@@ -619,7 +619,7 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "x-powered-by: Next.js"
+              "finding"      : "No application banner found"
           }
 ,         {
               "id"           : "cookie_count",
@@ -627,13 +627,6 @@
               "port"         : "443",
               "severity"     : "INFO",
               "finding"      : "0 at '/'"
-          }
-,         {
-              "id"           : "X-Frame-Options",
-              "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
-              "port"         : "443",
-              "severity"     : "OK",
-              "finding"      : "DENY"
           }
 ,         {
               "id"           : "X-Content-Type-Options",
@@ -647,14 +640,28 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "default-src 'self' https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr; script-src 'self' https://matomo.incubateur.anct.gouv.fr 'unsafe-inline' 'unsafe-eval'; script-src-attr 'none'; style-src 'self' https: 'unsafe-inline'; img-src 'self' data: *; frame-src https://www.youtube-nocookie.com/; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://openmaptiles.geo.data.gouv.fr https://openmaptiles.github.io https://aides-territoires.beta.gouv.fr https://recherche-entreprises.api.gouv.fr https://data.geopf.fr https://dev.coop-mediation-numerique.incubateur.anct.gouv.fr https://coop-numerique.anct.gouv.fr; worker-src 'self' blob:; font-src 'self' https: data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; upgrade-insecure-requests;"
+              "finding"      : "default-src 'self' https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr; script-src 'self' https://matomo.incubateur.anct.gouv.fr 'unsafe-inline' 'unsafe-eval'; script-src-attr 'none'; style-src 'self' https: 'unsafe-inline'; img-src 'self' data: *; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' https: data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; upgrade-insecure-requests; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp"
           }
 ,         {
-              "id"           : "X-XSS-Protection",
+              "id"           : "Content-Security-Policy-Report-Only",
+              "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
+              "port"         : "443",
+              "severity"     : "OK",
+              "finding"      : "default-src 'self'; script-src 'self' 'nonce-ODkwZjY3MGItZWUxNi00N2ExLWJlNjUtYWZlYzg5MTUzYmFj' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp"
+          }
+,         {
+              "id"           : "Permissions-Policy",
+              "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
+              "port"         : "443",
+              "severity"     : "OK",
+              "finding"      : "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)"
+          }
+,         {
+              "id"           : "Referrer-Policy",
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1; mode=block"
+              "finding"      : "strict-origin-when-cross-origin"
           }
 ,         {
               "id"           : "Cache-Control",
@@ -792,7 +799,7 @@
               "severity"     : "INFO",
               "cve"          : "CVE-2016-0800 CVE-2016-0703",
               "cwe"          : "CWE-310",
-              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=15FDEB721D9C3ABCF8E131BF740C4F969D2B46C9361E4765BF923885F97F932F"
+              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=2674D124CD7D8DFFEC87047121356EB4790F07F012345296D03462A07236FD42"
           }
 ,         {
               "id"           : "LOGJAM",
@@ -1168,6 +1175,6 @@
               "ip"           : "coop-numerique.anct.gouv.fr/51.158.118.98",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "62"
+              "finding"      : "116"
           }
 ]

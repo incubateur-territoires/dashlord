@@ -4,19 +4,21 @@
   "headers": {
     "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
     "content-encoding": "gzip",
-    "content-security-policy": "default-src 'self' https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr; script-src 'self' https://matomo.incubateur.anct.gouv.fr 'unsafe-inline' 'unsafe-eval'; script-src-attr 'none'; style-src 'self' https: 'unsafe-inline'; img-src 'self' data: *; frame-src https://www.youtube-nocookie.com/; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://openmaptiles.geo.data.gouv.fr https://openmaptiles.github.io https://aides-territoires.beta.gouv.fr https://recherche-entreprises.api.gouv.fr https://data.geopf.fr https://dev.coop-mediation-numerique.incubateur.anct.gouv.fr https://coop-numerique.anct.gouv.fr; worker-src 'self' blob:; font-src 'self' https: data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; upgrade-insecure-requests;",
+    "content-security-policy": "default-src 'self' https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr; script-src 'self' https://matomo.incubateur.anct.gouv.fr 'unsafe-inline' 'unsafe-eval'; script-src-attr 'none'; style-src 'self' https: 'unsafe-inline'; img-src 'self' data: *; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' https: data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; upgrade-insecure-requests; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'nonce-YTlmYjgyMTktOTQyYy00N2MxLTllNzktZWU3YzQzM2QyZmI1' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
     "content-type": "text/html; charset=utf-8",
-    "date": "Sun, 06 Dec 2026 05:05:03 GMT",
-    "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/Marianne-Regular.1f77_3g02sf42.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Medium.03c8d_fq3c1s5.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Bold.1-xnhmbmwq9d7.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\"",
+    "date": "Tue, 22 Dec 2026 15:08:18 GMT",
+    "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/Marianne-Regular.1f77_3g02sf42.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Medium.03c8d_fq3c1s5.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Bold.1-xnhmbmwq9d7.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\"",
     "permissions-policy": "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)",
     "referrer-policy": "strict-origin-when-cross-origin",
+    "reporting-endpoints": "csp=\"https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main\"",
     "server": "envoy",
+    "server-timing": "sentry-trace;desc=\"a153981fccc54d15a3c9d173d9d9e781-bfb2cca25caf5233-0\", baggage;desc=\"sentry-environment=main,sentry-release=v1.4.10,sentry-public_key=0154dd69588b89504cc6709173166566,sentry-trace_id=a153981fccc54d15a3c9d173d9d9e781,sentry-transaction=GET,sentry-sampled=false,sentry-sample_rand=0.936849909689226,sentry-sample_rate=0.01\"",
     "strict-transport-security": "max-age=63072000",
     "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
     "x-content-type-options": "nosniff",
-    "x-envoy-upstream-service-time": "38",
-    "x-frame-options": "DENY",
-    "x-xss-protection": "1; mode=block"
+    "x-envoy-upstream-service-time": "66",
+    "x-request-id": "7ef38c93-5d67-410a-9749-7c75a41ccecc"
   },
   "endpoints": [
     {
