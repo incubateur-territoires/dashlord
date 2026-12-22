@@ -31,7 +31,6 @@ tools:
   betagouv: true
   budget_page: false
 urls:
-  - url: https://incubateur.anct.gouv.fr/
   - url: https://espacesurdemande.anct.gouv.fr/
     betaId: espace.sur.demande
     repositories:
@@ -56,16 +55,9 @@ urls:
       - https://gitlab.com/incubateur-territoires/startups/deveco/deveco-app
       - https://gitlab.com/incubateur-territoires/startups/deveco/deveco-api
   - url: https://donnees.incubateur.anct.gouv.fr/
-  - url: https://dotations.incubateur.anct.gouv.fr/
-    repositories:
-      - https://gitlab.com/incubateur-territoires/startups/dotations-locales/dotations-locales-app
-      - https://gitlab.com/incubateur-territoires/startups/dotations-locales/dotations-locales-back
   - url: https://monespacecollectivite.incubateur.anct.gouv.fr/
     repositories:
       - https://github.com/inclusion-numerique/mon-espace-collectivite
-  - url: https://solutionsdelus.gouv.fr/projets
-    repositories:
-      - https://github.com/inclusion-numerique/solutions-elus
   - url: https://umap.incubateur.anct.gouv.fr/fr/
     repositories:
       - https://github.com/umap-project/umap
@@ -100,9 +92,6 @@ urls:
   - url: https://tous-connectes.anct.gouv.fr/
     repositories:
       - https://gitlab.com/incubateur-territoires/startups/infrastructures-numeriques/infra-num
-  - url: https://www.monstagedetroisieme.fr/
-    repositories:
-      - https://github.com/betagouv/monstage
   - url: https://grist.incubateur.anct.gouv.fr/o/docs/
     repositories:
       - https://github.com/gristlabs/grist-core
