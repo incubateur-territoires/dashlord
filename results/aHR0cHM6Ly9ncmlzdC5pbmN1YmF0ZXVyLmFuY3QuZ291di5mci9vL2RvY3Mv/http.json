@@ -12,12 +12,12 @@
       "x-powered-by": "Express",
       "content-language": "en",
       "content-type": "text/html; charset=utf-8",
-      "content-length": "7392",
-      "etag": "W/\"1ce0-XoOVDQDVXPokD4k5WfH/hs1DZ+E\"",
+      "content-length": "7397",
+      "etag": "W/\"1ce5-7gsZxaKp7NenBa74frUQAFAg32U\"",
       "set-cookie": [
-        "grist_core=s%3Ag-86869e8ceccd8de7575b97b077bd978aff45f2c99468b06e8b7b083f4bd8018d.B0JjAhIwZGQXu33rJ%2BSz8xOSETZC1dhitl95JjYzrMc; Path=/; HttpOnly; SameSite=Lax"
+        "grist_core=s%3Ag-827868fe82e0c871d35ce2c3d370b2689c4e4fce021361290466847d0e5b46b9.S69Xck%2FrlFunNaMgQ7wM4%2BqFQokRwa58eyWvYzpaeuE; Path=/; HttpOnly; SameSite=Lax"
       ],
-      "date": "Sun, 08 Nov 2026 03:57:54 GMT",
+      "date": "Tue, 22 Dec 2026 10:26:52 GMT",
       "connection": "close"
     }
   },

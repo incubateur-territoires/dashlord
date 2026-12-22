@@ -1,13 +1,18 @@
 {
-  "trackers": [],
+  "trackers": [
+    {
+      "type": "unknown",
+      "url": "https://gristgouv.github.io/next-maintenance/maintenance-anct.json"
+    }
+  ],
   "cookies": [
     {
-      "name": "_pk_id.109.b3ed",
-      "value": "a2aecee37841c020.1794110168.",
+      "name": "_pk_ses.109.b3ed",
+      "value": "1",
       "domain": "grist.incubateur.anct.gouv.fr",
       "path": "/",
-      "expires": 1828065368,
-      "size": 43,
+      "expires": 1797936849,
+      "size": 17,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -18,11 +23,11 @@
     },
     {
       "name": "grist_core",
-      "value": "s%3Ag-c9ec59cbbb9d31545aaf7091b8073cd7c4e0c705199437187f088d29777a4f18.Cc5xo6HBbss0cWvbSgyLNnwZbQ2cjoHxHvsSsql2yg0",
+      "value": "s%3Ag-d654010803a8363a0a86b587af66df4c099785778f8585d40a09dc0ea8d93aa3.6QmsDhlTzV2iqNnmemgh56RlwNuqcjWR%2FYPKReAxhR0",
       "domain": "grist.incubateur.anct.gouv.fr",
       "path": "/",
       "expires": -1,
-      "size": 124,
+      "size": 126,
       "httpOnly": true,
       "secure": false,
       "session": true,
@@ -32,12 +37,12 @@
       "sameParty": false
     },
     {
-      "name": "_pk_ses.109.b3ed",
-      "value": "1",
+      "name": "_pk_id.109.b3ed",
+      "value": "b21cb9c4a256376c.1797935049.",
       "domain": "grist.incubateur.anct.gouv.fr",
       "path": "/",
-      "expires": 1794111968,
-      "size": 17,
+      "expires": 1831890249,
+      "size": 43,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -49,17 +54,17 @@
   ],
   "headers": {
     "content-language": "en-US",
-    "content-length": "7392",
+    "content-length": "7397",
     "content-type": "text/html; charset=utf-8",
-    "date": "Sun, 08 Nov 2026 03:56:06 GMT",
-    "etag": "W/\"1ce0-FCF+jHFpEe8kNbJ9mWbHT4Ug9YI\"",
-    "set-cookie": "grist_core=s%3Ag-c9ec59cbbb9d31545aaf7091b8073cd7c4e0c705199437187f088d29777a4f18.Cc5xo6HBbss0cWvbSgyLNnwZbQ2cjoHxHvsSsql2yg0; Path=/; HttpOnly; SameSite=Lax",
+    "date": "Tue, 22 Dec 2026 10:24:07 GMT",
+    "etag": "W/\"1ce5-VTN0sMVPS3GhrnpJ85lu1kIHLfs\"",
+    "set-cookie": "grist_core=s%3Ag-d654010803a8363a0a86b587af66df4c099785778f8585d40a09dc0ea8d93aa3.6QmsDhlTzV2iqNnmemgh56RlwNuqcjWR%2FYPKReAxhR0; Path=/; HttpOnly; SameSite=Lax",
     "x-powered-by": "Express"
   },
   "endpoints": [
     {
       "hostname": "grist.incubateur.anct.gouv.fr",
-      "ip": "80.247.15.130",
+      "ip": "146.183.1.230",
       "geoip": {
         "continent": {
           "code": "EU",
@@ -109,6 +114,60 @@
             "pt-BR": "França",
             "ru": "Франция",
             "zh-CN": "法国"
+          }
+        }
+      }
+    },
+    {
+      "hostname": "gristgouv.github.io",
+      "ip": "185.199.111.153",
+      "geoip": {
+        "continent": {
+          "code": "NA",
+          "geoname_id": 6255149,
+          "names": {
+            "de": "Nordamerika",
+            "en": "North America",
+            "es": "Norteamérica",
+            "fr": "Amérique du Nord",
+            "ja": "北アメリカ",
+            "pt-BR": "América do Norte",
+            "ru": "Северная Америка",
+            "zh-CN": "北美洲"
+          }
+        },
+        "country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
+          }
+        },
+        "location": {
+          "accuracy_radius": 1000,
+          "latitude": 37.751,
+          "longitude": -97.822,
+          "time_zone": "America/Chicago"
+        },
+        "registered_country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
           }
         }
       }
