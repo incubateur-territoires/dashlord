@@ -246,6 +246,8 @@ jobs:
           output: scans
           grade: "F"
           options: "--fast"
+          # drwetter/testssl.sh (default) is no longer available on Docker Hub
+          image: ghcr.io/testssl/testssl.sh:3.2
 
       - name: Updown.io checks
         if: ${{ matrix.sites.tools.updownio }}
@@ -281,35 +283,23 @@ jobs:
           # and keep the previous lighthouse report when lighthouse failed
           cleanup: ${{ github.event.inputs.tool == 'all' && steps.lighthouse.outcome != 'failure' }}
 
+      # scans run in parallel and push to the same branch, so retry on conflict
       - name: "Commit"
-        id: commit1
-        continue-on-error: true
         run: |
           git config --global user.email 41898282+github-actions[bot]@users.noreply.github.com
           git config --global user.name GitHub
           git add "results"
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
           git commit -m "update: ${{ matrix.sites.url }}"
-          git pull --rebase --no-ff origin ${{ github.ref }}
-          git push
-
-      - name: "Commit retry"
-        if: steps.commit1.outcome=='failure'
-        id: commit2
-        continue-on-error: true
-        run: |
-          git config --global user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git config --global user.name GitHub
-          git add "results"
-          git commit -m "update: ${{ matrix.sites.url }}"
-          git pull --rebase --no-ff origin ${{ github.ref }}
-          git push
-
-      - name: "Commit retry 2"
-        if: steps.commit2.outcome=='failure'
-        run: |
-          git config --global user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git config --global user.name GitHub
-          git add "results"
-          git commit -m "update: ${{ matrix.sites.url }}"
-          git pull --rebase --no-ff origin ${{ github.ref }}
-          git push
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase origin ${{ github.ref }} && git push origin HEAD:${{ github.ref }}; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "Push failed (attempt $attempt), retrying"
+            sleep $((RANDOM % 10 + 5))
+          done
+          exit 1
