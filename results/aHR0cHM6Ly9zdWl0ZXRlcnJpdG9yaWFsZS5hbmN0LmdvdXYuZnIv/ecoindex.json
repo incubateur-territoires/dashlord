@@ -3,15 +3,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://suiteterritoriale.anct.gouv.fr/",
-        "size": 1545.781,
-        "nodes": 774,
-        "requests": 78,
+        "size": 1564.909,
+        "nodes": 775,
+        "requests": 80,
         "grade": "D",
-        "score": 44.0,
-        "ges": 2.12,
-        "water": 3.18,
+        "score": 43.0,
+        "ges": 2.14,
+        "water": 3.21,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-06 05:23:29.195190",
+        "date": "2026-12-22 10:28:17.079523",
         "page_type": null
     }
 ]
