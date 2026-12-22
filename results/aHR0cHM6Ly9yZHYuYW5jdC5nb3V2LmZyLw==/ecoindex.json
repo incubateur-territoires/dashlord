@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://rdv.anct.gouv.fr/",
-        "size": 1493.309,
+        "size": 1493.06,
         "nodes": 493,
         "requests": 44,
         "grade": "C",
@@ -11,7 +11,7 @@
         "ges": 1.76,
         "water": 2.64,
         "ecoindex_version": "5.4.2",
-        "date": "2026-11-22 04:30:15.311467",
+        "date": "2026-12-22 10:20:37.132998",
         "page_type": null
     }
 ]
