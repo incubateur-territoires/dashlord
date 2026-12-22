@@ -48,14 +48,14 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - id: init
-        uses: "SocialGouv/dashlord-actions/init@v1"
+        uses: "betagouv/dashlord-actions/init@main"
         with:
           url: ${{ github.event.inputs.url }}
           tool: ${{ github.event.inputs.tool }}
         # to create missing entries in updown.io
       - id: updown-init
         if: ${{ matrix.sites.tools.updownio }}
-        uses: "SocialGouv/dashlord-actions/updown-init@v1"
+        uses: "betagouv/dashlord-actions/updown-init@main"
         env:
           UPDOWNIO_API_KEY: ${{ secrets.UPDOWNIO_API_KEY }}
   scans:
@@ -86,7 +86,7 @@ jobs:
       - name: dsfr
         continue-on-error: true
         timeout-minutes: 10
-        uses: "socialgouv/dashlord-actions/dsfr@v1"
+        uses: "betagouv/dashlord-actions/dsfr@main"
         if: ${{ matrix.sites.tools.dsfr }}
         with:
           url: ${{ matrix.sites.url }}
@@ -95,7 +95,7 @@ jobs:
       - name: eco-index
         continue-on-error: true
         timeout-minutes: 10
-        uses: "socialgouv/dashlord-actions/ecoindex@v1"
+        uses: "betagouv/dashlord-actions/ecoindex@main"
         if: ${{ matrix.sites.tools.ecoindex }}
         with:
           url: ${{ matrix.sites.url }}
@@ -106,7 +106,7 @@ jobs:
         id: sonarcloud
         continue-on-error: true
         timeout-minutes: 10
-        uses: SocialGouv/dashlord-actions/sonarcloud@v1
+        uses: betagouv/dashlord-actions/sonarcloud@main
         with:
           repos: ${{ join(matrix.sites.repositories) }}
           output: "scans/sonarcloud.json"
@@ -116,14 +116,14 @@ jobs:
         id: thirdparties
         continue-on-error: true
         timeout-minutes: 10
-        uses: SocialGouv/thirdparties-action@master
+        uses: betagouv/thirdparties-action@master
         with:
           url: "${{ matrix.sites.url }}"
           output: "scans/thirdparties.json"
 
       - name: Déclaration a11y
         timeout-minutes: 10
-        uses: "socialgouv/dashlord-actions/declaration-a11y@v1"
+        uses: "betagouv/dashlord-actions/declaration-a11y@main"
         if: ${{ matrix.sites.tools['declaration-a11y'] }}
         with:
           url: ${{ matrix.sites.url }}
@@ -131,7 +131,7 @@ jobs:
 
       - name: Déclaration RGPD
         timeout-minutes: 10
-        uses: SocialGouv/dashlord-actions/declaration-rgpd@v1
+        uses: betagouv/dashlord-actions/declaration-rgpd@main
         if: ${{ matrix.sites.tools['declaration-rgpd'] }}
         with:
           thirdparties: ${{ steps.thirdparties.outputs.json }}
@@ -142,19 +142,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 20
         if: ${{ matrix.sites.tools.trivy && matrix.sites.docker }}
-        uses: "socialgouv/dashlord-actions/trivy@v1"
+        uses: "betagouv/dashlord-actions/trivy@main"
         with:
           images: ${{ join(matrix.sites.docker) }}
           output: scans/trivy.json
-
-      - name: Detect 404s
-        continue-on-error: true
-        timeout-minutes: 10
-        uses: "socialgouv/detect-404-action@master"
-        if: ${{ matrix.sites.tools['404'] }}
-        with:
-          url: ${{ matrix.sites.url }}
-          output: scans/404.json
 
       - name: Betagouv API scan
         if: ${{ matrix.sites.tools.betagouv }}
@@ -190,7 +181,7 @@ jobs:
 
       - name: Wappalyzer scan
         if: ${{ matrix.sites.tools.wappalyzer }}
-        uses: "socialgouv/wappalyzer-action@master"
+        uses: "betagouv/wappalyzer-action@master"
         timeout-minutes: 10
         continue-on-error: true
         with:
@@ -213,7 +204,7 @@ jobs:
       - name: Lighthouse scan
         if: ${{ matrix.sites.tools.lighthouse }}
         timeout-minutes: 10
-        uses: socialgouv/dashlord-actions/lhci@v1
+        uses: betagouv/dashlord-actions/lhci@main
         with:
           url: "${{ join(matrix.sites.subpages, ',') }}"
 
@@ -222,7 +213,7 @@ jobs:
         timeout-minutes: 10
         id: http
         continue-on-error: true
-        uses: SocialGouv/httpobs-action@master
+        uses: betagouv/httpobs-action@master
         with:
           url: "${{ matrix.sites.url }}"
           output: "scans/http.json"
@@ -231,7 +222,7 @@ jobs:
         if: steps.http.outcome=='failure'
         continue-on-error: true
         timeout-minutes: 10
-        uses: SocialGouv/httpobs-action@master
+        uses: betagouv/httpobs-action@master
         with:
           url: "${{ matrix.sites.url }}"
           output: "scans/http.json"
@@ -253,15 +244,6 @@ jobs:
           output: scans
           grade: "F"
           options: "--fast"
-
-      - name: Nuclei scan
-        if: ${{ matrix.sites.tools.nuclei }}
-        timeout-minutes: 10
-        continue-on-error: true
-        uses: "SocialGouv/dashlord-nuclei-action@master"
-        with:
-          url: ${{ matrix.sites.url }}
-          output: "scans/nuclei.log"
 
       - name: Updown.io checks
         if: ${{ matrix.sites.tools.updownio }}
@@ -290,7 +272,7 @@ jobs:
           repositories: ${{ join(matrix.sites.repositories) }}
           output: scans/codescanalerts.json
 
-      - uses: SocialGouv/dashlord-actions/save@v1
+      - uses: betagouv/dashlord-actions/save@main
         with:
           url: ${{ matrix.sites.url }}
           # only clean up previous stats when all tools runned

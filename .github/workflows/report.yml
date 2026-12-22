@@ -29,7 +29,7 @@ jobs:
 
       # build the report
       - id: dashlord-report
-        uses: SocialGouv/dashlord-actions/report@v1
+        uses: betagouv/dashlord-actions/report@main
 
       # save full report for history
       - uses: EndBug/add-and-commit@v7
