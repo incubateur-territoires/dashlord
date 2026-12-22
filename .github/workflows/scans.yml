@@ -203,6 +203,8 @@ jobs:
         # https://github.com/treosh/lighthouse-ci-action#inputs
       - name: Lighthouse scan
         if: ${{ matrix.sites.tools.lighthouse }}
+        id: lighthouse
+        continue-on-error: true
         timeout-minutes: 10
         uses: betagouv/dashlord-actions/lhci@main
         with:
@@ -276,7 +278,8 @@ jobs:
         with:
           url: ${{ matrix.sites.url }}
           # only clean up previous stats when all tools runned
-          cleanup: ${{ github.event.inputs.tool == 'all' && true || false }}
+          # and keep the previous lighthouse report when lighthouse failed
+          cleanup: ${{ github.event.inputs.tool == 'all' && steps.lighthouse.outcome != 'failure' }}
 
       - name: "Commit"
         id: commit1
