@@ -44555,19 +44555,19 @@
         "responseHeaders": {
           "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
           "content-security-policy": "default-src 'self' https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr; script-src 'self' https://matomo.incubateur.anct.gouv.fr 'unsafe-inline' 'unsafe-eval'; script-src-attr 'none'; style-src 'self' https: 'unsafe-inline'; img-src 'self' data: *; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' https: data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; upgrade-insecure-requests; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
-          "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'nonce-MTI2ZGZjOWYtZmNjZi00ZDhjLTgyMDQtMzM5NTI2OWFlNDhl' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
+          "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'nonce-ZTdhOTdiMjQtNzk5ZS00Zjc1LWFjYjEtYTZhMWYxMGVhZDM0' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
           "content-type": "text/html; charset=utf-8",
-          "date": "Tue, 22 Dec 2026 15:10:29 GMT",
+          "date": "Tue, 22 Dec 2026 15:59:13 GMT",
           "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/Marianne-Regular.1f77_3g02sf42.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Medium.03c8d_fq3c1s5.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Bold.1-xnhmbmwq9d7.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\"",
           "permissions-policy": "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)",
           "referrer-policy": "strict-origin-when-cross-origin",
           "reporting-endpoints": "csp=\"https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main\"",
-          "server-timing": "sentry-trace;desc=\"e0e06d50c2f9466d9fecd7ccff413957-a5635b1dac9b1b1e-0\", baggage;desc=\"sentry-environment=main,sentry-release=v1.4.10,sentry-public_key=0154dd69588b89504cc6709173166566,sentry-trace_id=e0e06d50c2f9466d9fecd7ccff413957,sentry-transaction=GET,sentry-sampled=false,sentry-sample_rand=0.759028848016519,sentry-sample_rate=0.01\"",
+          "server-timing": "sentry-trace;desc=\"88a690ccac694cf8ae19f3e2c9740478-80c0bbe862a4d2ca-0\", baggage;desc=\"sentry-environment=main,sentry-release=v1.4.10,sentry-public_key=0154dd69588b89504cc6709173166566,sentry-trace_id=88a690ccac694cf8ae19f3e2c9740478,sentry-transaction=GET,sentry-sampled=false,sentry-sample_rand=0.493047049292732,sentry-sample_rate=0.01\"",
           "strict-transport-security": "max-age=63072000",
           "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
           "x-content-type-options": "nosniff",
-          "x-request-id": "68a910b1-abde-4dde-94ee-d8241133ac10",
-          "x-envoy-upstream-service-time": "55",
+          "x-request-id": "d4b46167-cd35-4139-b5ca-82fea2d11fe7",
+          "x-envoy-upstream-service-time": "31",
           "server": "envoy",
           "connection": "close",
           "transfer-encoding": "chunked"
@@ -44761,8 +44761,8 @@
         "slack_compatible:3210900430",
         "slack_compatible:3673151256"
       ],
-      "last_check_at": "2026-12-22T15:11:51Z",
-      "next_check_at": "2026-12-22T15:12:51Z",
+      "last_check_at": "2026-12-22T16:01:36Z",
+      "next_check_at": "2026-12-22T16:02:35Z",
       "created_at": "2025-04-28T12:37:16Z",
       "mute_until": null,
       "last_status": 200,
@@ -44781,7 +44781,7 @@
       "http_verb": "GET/HEAD",
       "http_body": "",
       "ssl": {
-        "tested_at": "2026-12-22T15:06:53Z",
+        "tested_at": "2026-12-22T15:56:38Z",
         "expires_at": "2027-03-08T18:09:12Z",
         "valid": true,
         "error": null,
@@ -44803,18 +44803,18 @@
         "source": "RDAP"
       },
       "metrics": {
-        "apdex": 0.985,
+        "apdex": 0.992,
         "timings": {
           "redirect": 0,
-          "namelookup": 30,
+          "namelookup": 22,
           "connection": 19,
-          "handshake": 26,
-          "response": 110,
-          "total": 184
+          "handshake": 25,
+          "response": 104,
+          "total": 170
         }
       },
       "uptimeGrade": "A",
-      "apdexGrade": "B"
+      "apdexGrade": "A"
     },
     "nmap": null,
     "dependabot": null,
@@ -45048,7 +45048,7 @@
         "ip": "coop-numerique.anct.gouv.fr/51.158.118.98",
         "port": "443",
         "severity": "INFO",
-        "finding": "supported"
+        "finding": "not supported"
       },
       {
         "id": "TLS_timestamp",
@@ -45391,14 +45391,14 @@
         "ip": "coop-numerique.anct.gouv.fr/51.158.118.98",
         "port": "443",
         "severity": "INFO",
-        "finding": "0 seconds from localtime"
+        "finding": "-1 seconds from localtime"
       },
       {
         "id": "HTTP_headerTime",
         "ip": "coop-numerique.anct.gouv.fr/51.158.118.98",
         "port": "443",
         "severity": "INFO",
-        "finding": "1797952286"
+        "finding": "1797955221"
       },
       {
         "id": "HSTS_time",
@@ -45468,7 +45468,7 @@
         "ip": "coop-numerique.anct.gouv.fr/51.158.118.98",
         "port": "443",
         "severity": "OK",
-        "finding": "default-src 'self'; script-src 'self' 'nonce-ODkwZjY3MGItZWUxNi00N2ExLWJlNjUtYWZlYzg5MTUzYmFj' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp"
+        "finding": "default-src 'self'; script-src 'self' 'nonce-N2UyYWY3MjEtNzBmZS00MzA0LTkzZWUtZTIwODJkZDdjYWZh' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp"
       },
       {
         "id": "Permissions-Policy",
@@ -45996,7 +45996,7 @@
         "ip": "coop-numerique.anct.gouv.fr/51.158.118.98",
         "port": "443",
         "severity": "INFO",
-        "finding": "116"
+        "finding": "144"
       }
     ],
     "thirdparties": {
@@ -46006,20 +46006,20 @@
         "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
         "content-encoding": "gzip",
         "content-security-policy": "default-src 'self' https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr; script-src 'self' https://matomo.incubateur.anct.gouv.fr 'unsafe-inline' 'unsafe-eval'; script-src-attr 'none'; style-src 'self' https: 'unsafe-inline'; img-src 'self' data: *; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' https: data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; upgrade-insecure-requests; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
-        "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'nonce-YTlmYjgyMTktOTQyYy00N2MxLTllNzktZWU3YzQzM2QyZmI1' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
+        "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'nonce-MTkzMzkwZDgtN2NlNi00Zjk5LWI0N2YtYzA2YmFiZmUzMTEw' 'strict-dynamic' https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://matomo.incubateur.anct.gouv.fr; frame-src https://matomo.incubateur.anct.gouv.fr; object-src 'none'; connect-src 'self' https://auth.agentconnect.gouv.fr https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://data.geopf.fr; worker-src 'self' blob:; font-src 'self' data:; frame-ancestors 'self' https://matomo.incubateur.anct.gouv.fr; form-action 'self'; base-uri 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main; report-to csp",
         "content-type": "text/html; charset=utf-8",
-        "date": "Tue, 22 Dec 2026 15:08:18 GMT",
+        "date": "Tue, 22 Dec 2026 15:55:53 GMT",
         "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/Marianne-Regular.1f77_3g02sf42.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Medium.03c8d_fq3c1s5.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Bold.1-xnhmbmwq9d7.woff2?dpl=34ea2a9d039cae41d1a37838d84abf55780e555f>; rel=preload; as=\"font\"; crossorigin=\"anonymous\"",
         "permissions-policy": "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)",
         "referrer-policy": "strict-origin-when-cross-origin",
         "reporting-endpoints": "csp=\"https://sentry.incubateur.anct.gouv.fr/api/31/security/?sentry_key=0154dd69588b89504cc6709173166566&sentry_environment=main\"",
         "server": "envoy",
-        "server-timing": "sentry-trace;desc=\"a153981fccc54d15a3c9d173d9d9e781-bfb2cca25caf5233-0\", baggage;desc=\"sentry-environment=main,sentry-release=v1.4.10,sentry-public_key=0154dd69588b89504cc6709173166566,sentry-trace_id=a153981fccc54d15a3c9d173d9d9e781,sentry-transaction=GET,sentry-sampled=false,sentry-sample_rand=0.936849909689226,sentry-sample_rate=0.01\"",
+        "server-timing": "sentry-trace;desc=\"bb206b1cce774cdb89c5f854ddb4c7ed-95acce09923d21c3-0\", baggage;desc=\"sentry-environment=main,sentry-release=v1.4.10,sentry-public_key=0154dd69588b89504cc6709173166566,sentry-trace_id=bb206b1cce774cdb89c5f854ddb4c7ed,sentry-transaction=GET,sentry-sampled=false,sentry-sample_rand=0.9997625782460384,sentry-sample_rate=0.01\"",
         "strict-transport-security": "max-age=63072000",
         "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
         "x-content-type-options": "nosniff",
-        "x-envoy-upstream-service-time": "66",
-        "x-request-id": "7ef38c93-5d67-410a-9749-7c75a41ccecc"
+        "x-envoy-upstream-service-time": "96",
+        "x-request-id": "ff7efe43-a2db-4f66-8fd7-7e5c83ea0d63"
       },
       "endpoints": [
         {
@@ -46122,7 +46122,243 @@
         }
       ]
     },
-    "wappalyzer": null,
+    "wappalyzer": {
+      "urls": {
+        "https://coop-numerique.anct.gouv.fr/": {
+          "status": 200
+        }
+      },
+      "technologies": [
+        {
+          "slug": "cart-functionality",
+          "name": "Cart Functionality",
+          "description": "Websites that have a shopping cart or checkout page, either using a known ecommerce platform or a custom solution.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Cart-generic.svg",
+          "website": "https://www.wappalyzer.com/technologies/ecommerce/cart-functionality",
+          "cpe": null,
+          "categories": [
+            {
+              "id": 6,
+              "slug": "ecommerce",
+              "name": "Ecommerce"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "sentry",
+          "name": "Sentry",
+          "description": "Sentry is an open-source platform for workflow productivity, aggregating errors from across the stack in real time.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Sentry.svg",
+          "website": "https://sentry.io/",
+          "cpe": null,
+          "categories": [
+            {
+              "id": 13,
+              "slug": "issue-trackers",
+              "name": "Issue trackers"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "node-js",
+          "name": "Node.js",
+          "description": "Node.js is an open-source, cross-platform, JavaScript runtime environment that executes JavaScript code outside a web browser.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Node.js.svg",
+          "website": "https://nodejs.org",
+          "cpe": "cpe:2.3:a:nodejs:node.js:*:*:*:*:*:*:*:*",
+          "categories": [
+            {
+              "id": 27,
+              "slug": "programming-languages",
+              "name": "Programming languages"
+            }
+          ]
+        },
+        {
+          "slug": "envoy",
+          "name": "Envoy",
+          "description": "Envoy is an open-source edge and service proxy, designed for cloud-native applications.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Envoy.png",
+          "website": "https://www.envoyproxy.io/",
+          "cpe": "cpe:2.3:a:envoyproxy:envoy:*:*:*:*:*:*:*:*",
+          "categories": [
+            {
+              "id": 64,
+              "slug": "reverse-proxies",
+              "name": "Reverse proxies"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "react",
+          "name": "React",
+          "description": "React is an open-source JavaScript library for building user interfaces or UI components.",
+          "confidence": 100,
+          "version": null,
+          "icon": "React.svg",
+          "website": "https://reactjs.org",
+          "cpe": "cpe:2.3:a:facebook:react:*:*:*:*:*:*:*:*",
+          "categories": [
+            {
+              "id": 12,
+              "slug": "javascript-frameworks",
+              "name": "JavaScript frameworks"
+            }
+          ]
+        },
+        {
+          "slug": "next-js",
+          "name": "Next.js",
+          "description": "Next.js is a React framework for developing single page Javascript applications.",
+          "confidence": 100,
+          "version": "16.5.0",
+          "icon": "Next.js.svg",
+          "website": "https://nextjs.org",
+          "cpe": "cpe:2.3:a:zeit:next.js:*:*:*:*:*:*:*:*",
+          "categories": [
+            {
+              "id": 12,
+              "slug": "javascript-frameworks",
+              "name": "JavaScript frameworks"
+            },
+            {
+              "id": 18,
+              "slug": "web-frameworks",
+              "name": "Web frameworks"
+            },
+            {
+              "id": 22,
+              "slug": "web-servers",
+              "name": "Web servers"
+            },
+            {
+              "id": 57,
+              "slug": "static-site-generator",
+              "name": "Static site generator"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "matomo-analytics",
+          "name": "Matomo Analytics",
+          "description": "Matomo Analytics is a free and open-source web analytics application, that runs on a PHP/MySQL web-server.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Matomo.svg",
+          "website": "https://matomo.org",
+          "cpe": "cpe:2.3:a:matomo:matomo:*:*:*:*:*:*:*:*",
+          "categories": [
+            {
+              "id": 10,
+              "slug": "analytics",
+              "name": "Analytics"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "tally",
+          "name": "Tally",
+          "description": "Tally is the simplest way to create free forms & surveys. Create any type of form in seconds, without knowing how to code, and for free.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Tally.svg",
+          "website": "https://tally.so/",
+          "cpe": null,
+          "categories": [
+            {
+              "id": 73,
+              "slug": "surveys",
+              "name": "Surveys"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "priority-hints",
+          "name": "Priority Hints",
+          "description": "Priority Hints exposes a mechanism for developers to signal a relative priority for browsers to consider when fetching resources.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Priority Hints.svg",
+          "website": "https://wicg.github.io/priority-hints/",
+          "cpe": null,
+          "categories": [
+            {
+              "id": 92,
+              "slug": "performance",
+              "name": "Performance"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "hsts",
+          "name": "HSTS",
+          "description": "HTTP Strict Transport Security (HSTS) informs browsers that the site should only be accessed using HTTPS.",
+          "confidence": 100,
+          "version": null,
+          "icon": "default.svg",
+          "website": "https://www.rfc-editor.org/rfc/rfc6797#section-6.1",
+          "cpe": null,
+          "categories": [
+            {
+              "id": 16,
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "rootPath": true
+        },
+        {
+          "slug": "webpack",
+          "name": "Webpack",
+          "description": "Webpack is an open-source JavaScript module bundler.",
+          "confidence": 100,
+          "version": null,
+          "icon": "Webpack.svg",
+          "website": "https://webpack.js.org/",
+          "cpe": null,
+          "categories": [
+            {
+              "id": 19,
+              "slug": "miscellaneous",
+              "name": "Miscellaneous"
+            }
+          ]
+        },
+        {
+          "slug": "pwa",
+          "name": "PWA",
+          "description": "Progressive Web Apps (PWAs) are web apps built and enhanced with modern APIs to deliver enhanced capabilities, reliability, and installability while reaching anyone, anywhere, on any device, all with a single codebase.",
+          "confidence": 100,
+          "version": null,
+          "icon": "PWA.svg",
+          "website": "https://web.dev/progressive-web-apps/",
+          "cpe": null,
+          "categories": [
+            {
+              "id": 19,
+              "slug": "miscellaneous",
+              "name": "Miscellaneous"
+            }
+          ],
+          "rootPath": true
+        }
+      ]
+    },
     "zap": null,
     "nuclei": [],
     "lhr": [
@@ -46375,15 +46611,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://coop-numerique.anct.gouv.fr/",
-        "size": 1393.322,
+        "size": 1405.919,
         "nodes": 446,
-        "requests": 64,
+        "requests": 70,
         "grade": "C",
-        "score": 60,
-        "ges": 1.8,
-        "water": 2.7,
+        "score": 58,
+        "ges": 1.84,
+        "water": 2.76,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-22 15:08:06.157797",
+        "date": "2026-12-22 15:55:40.648770",
         "page_type": null
       }
     ],
@@ -46393,8 +46629,8 @@
     },
     "summary": {
       "httpGrade": "B+",
-      "apdex": 0.985,
-      "apdexGrade": "B",
+      "apdex": 0.992,
+      "apdexGrade": "A",
       "uptime": 99.891,
       "uptimeGrade": "A",
       "testsslExpireSoon": false,
