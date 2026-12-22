@@ -9,11 +9,11 @@
     "testsPassed": 9,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Sun, 08 Nov 2026 04:05:58 GMT",
+      "date": "Tue, 22 Dec 2026 10:29:26 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "67b638b3-9396-4db1-a9c3-d828a0830fd4",
+      "x-request-id": "9922a8c3-3bfa-4794-8a70-8c74445433f0",
       "x-dns-prefetch-control": "on",
       "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
       "x-frame-options": "SAMEORIGIN",
@@ -22,11 +22,11 @@
       "permissions-policy": "camera=(), microphone=(), geolocation=(), interest-cohort=()",
       "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://code.jquery.com https://administration-plus-zammad.anct.cloud-ed.fr https://stats.beta.gouv.fr; style-src 'self' 'unsafe-inline' https://administration-plus-zammad.anct.cloud-ed.fr data:; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://sentry.incubateur.anct.gouv.fr https://administration-plus-zammad.anct.cloud-ed.fr wss://administration-plus-zammad.anct.cloud-ed.fr https://stats.beta.gouv.fr; worker-src 'self' blob:; frame-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
       "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
-      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/07o1-7g1yu_pq.css>; rel=preload; as=\"style\", </_next/static/chunks/0q_waad7ggq0k.css>; rel=preload; as=\"style\", </_next/static/chunks/0-a1f2rr0vbf8.css>; rel=preload; as=\"style\"",
+      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/07o1-7g1yu_pq.css>; rel=preload; as=\"style\", </_next/static/chunks/001evfs75dpoc.css>; rel=preload; as=\"style\", </_next/static/chunks/3ofq1q6lqn-od.css>; rel=preload; as=\"style\"",
       "x-powered-by": "Next.js",
       "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
       "set-cookie": [
-        "sc-sticky-session=X932wlUdy2MDX8MMe+F7PLiQoC+/bPQI4FIxSh6IE/fVlh/98Xeyu2hNZFmCLtvGZHwK0aBrgU8lrRXx8EdCMg==; Expires=Mon, 09-Nov-26 04:05:58 GMT; Max-Age=86400; Path=/; Secure; HttpOnly; SameSite=None"
+        "sc-sticky-session=nSgHcGy+Cc94Qm0cAM+fld9HNJ/1Xnw1z70kv4ECQEyWMuGOlxqKR++G1tRsItTS2leZEXk4j+wOgSC2c0wOKg==; Expires=Wed, 23-Dec-26 10:29:26 GMT; Max-Age=86400; Path=/; Secure; HttpOnly; SameSite=None"
       ]
     }
   },
@@ -116,7 +116,7 @@
       "data": {
         "sc-sticky-session": {
           "domain": "aplus.beta.gouv.fr",
-          "expires": "2026-11-09T04:05:58.000Z",
+          "expires": "2026-12-23T10:29:26.000Z",
           "httponly": true,
           "max-age": 86400,
           "path": "/",
