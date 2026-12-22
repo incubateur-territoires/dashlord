@@ -2,7 +2,7 @@
   "trackers": [
     {
       "type": "unknown",
-      "url": "https://sentry.anct.cloud-ed.fr/api/12/envelope/?sentry_version=7&sentry_key=92d1bf2800a14b2609b79ec491f0e041&sentry_client=sentry.javascript.browser%2F10.69.0"
+      "url": "https://sentry.anct.cloud-ed.fr/api/12/envelope/?sentry_version=7&sentry_key=92d1bf2800a14b2609b79ec491f0e041&sentry_client=sentry.javascript.browser%2F10.78.0"
     }
   ],
   "cookies": [
@@ -11,7 +11,7 @@
       "value": "1",
       "domain": "anct.gouv.fr",
       "path": "/",
-      "expires": 1794113543,
+      "expires": 1797937411,
       "size": 16,
       "httpOnly": false,
       "secure": false,
@@ -23,10 +23,10 @@
     },
     {
       "name": "_pk_id.22.6a82",
-      "value": "f362950e7e07a2ba.1794111744.",
+      "value": "5460a29d72619cb5.1797935612.",
       "domain": "anct.gouv.fr",
       "path": "/",
-      "expires": 1828066944,
+      "expires": 1831890812,
       "size": 42,
       "httpOnly": false,
       "secure": false,
@@ -41,11 +41,11 @@
     "cache-control": "max-age=1728000, public",
     "content-encoding": "gzip",
     "content-language": "fr",
-    "content-type": "text/html; charset=UTF-8",
-    "date": "Sun, 08 Nov 2026 04:22:22 GMT",
-    "etag": "W/\"1794055883\"",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Tue, 22 Dec 2026 10:33:31 GMT",
+    "etag": "W/\"1797613413\"",
     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-    "last-modified": "Sat, 07 Nov 2026 12:51:23 GMT",
+    "last-modified": "Fri, 18 Dec 2026 17:03:33 GMT",
     "strict-transport-security": "max-age=31536000",
     "vary": "Accept-Encoding\nCookie",
     "x-content-type-options": "nosniff",
@@ -53,7 +53,7 @@
     "x-drupal-dynamic-cache": "MISS",
     "x-frame-options": "SAMEORIGIN",
     "x-generator": "Drupal 11 (https://www.drupal.org)",
-    "x-request-id": "dba0c85b-7b53-4137-af46-1d757220488d"
+    "x-request-id": "d40b2006-274c-4ed5-8a9a-f0776211ec79"
   },
   "endpoints": [
     {
