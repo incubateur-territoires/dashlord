@@ -14,12 +14,12 @@
     "cache-control": "public, max-age=0",
     "content-encoding": "gzip",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Sun, 06 Dec 2026 04:39:33 GMT",
+    "date": "Tue, 22 Dec 2026 10:02:18 GMT",
     "etag": "W/\"5ce-1a1eef01590\"",
     "last-modified": "Wed, 18 Nov 2026 13:54:34 GMT",
     "strict-transport-security": "max-age=31536000",
     "x-powered-by": "Express",
-    "x-request-id": "53973bc5-0713-4b68-b293-dbd6415acbe9"
+    "x-request-id": "8c99de99-cb44-4ab7-a730-b8a57a539cb0"
   },
   "endpoints": [
     {
@@ -136,7 +136,7 @@
     },
     {
       "hostname": "api.mapbox.com",
-      "ip": "52.85.193.5",
+      "ip": "13.226.38.112",
       "geoip": {
         "continent": {
           "code": "NA",
