@@ -1,24 +1,29 @@
 {
   "scan": {
     "algorithmVersion": 4,
-    "grade": "F",
+    "grade": "C",
     "error": null,
-    "score": 5,
+    "score": 55,
     "statusCode": 200,
-    "testsFailed": 6,
-    "testsPassed": 4,
+    "testsFailed": 3,
+    "testsPassed": 7,
     "testsQuantity": 10,
     "responseHeaders": {
       "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud https://matomo.incubateur.anct.gouv.fr; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud; img-src 'self' data: blob: https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud https://matomo.incubateur.anct.gouv.fr; font-src 'self' https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud; connect-src 'self' https://data.geopf.fr https://openmaptiles.data.gouv.fr https://openmaptiles.geo.data.gouv.fr https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr; worker-src 'self' blob: https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; report-uri https://sentry.incubateur.anct.gouv.fr/api/45/security/?sentry_key=2d5aa29bccba5d8e98c6b5870a94fb46&sentry_environment=production",
       "content-type": "text/html; charset=utf-8",
-      "date": "Sun, 29 Nov 2026 04:40:42 GMT",
-      "link": "<https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud>; rel=preconnect, </images/app-logo.svg>; rel=preload; as=\"image\"",
+      "date": "Tue, 22 Dec 2026 10:14:04 GMT",
+      "link": "<https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud>; rel=preconnect, <https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud>; rel=preconnect; crossorigin=\"\", </images/app-logo.svg>; rel=preload; as=\"image\"",
+      "permissions-policy": "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)",
+      "referrer-policy": "strict-origin-when-cross-origin",
       "server": "envoy",
+      "server-timing": "sentry-trace;desc=\"3aa43194f8804e70a98e827928ed0490-960d7eabd37e67b8\", baggage;desc=\"sentry-environment=production,sentry-release=a861b76bb0a65a8d735954481e44c77baca78da9,sentry-public_key=2d5aa29bccba5d8e98c6b5870a94fb46,sentry-trace_id=3aa43194f8804e70a98e827928ed0490\"",
+      "strict-transport-security": "max-age=63072000",
       "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
-      "x-cache-status": "HIT",
-      "x-powered-by": "Next.js",
+      "x-cache-status": "STALE",
+      "x-content-type-options": "nosniff",
       "x-url": "http://0.0.0.0:3000/",
-      "x-envoy-upstream-service-time": "10",
+      "x-envoy-upstream-service-time": "8",
       "connection": "close",
       "transfer-encoding": "chunked"
     }
@@ -27,13 +32,83 @@
     "content-security-policy": {
       "expectation": "csp-implemented-with-no-unsafe",
       "pass": false,
-      "result": "csp-not-implemented",
-      "scoreModifier": -25,
-      "data": null,
-      "http": false,
+      "result": "csp-implemented-with-unsafe-inline",
+      "scoreModifier": -20,
+      "data": {
+        "default-src": [
+          "'self'"
+        ],
+        "script-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud",
+          "https://matomo.incubateur.anct.gouv.fr"
+        ],
+        "script-src-attr": [
+          "'none'"
+        ],
+        "style-src": [
+          "'self'",
+          "'unsafe-inline'",
+          "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud"
+        ],
+        "img-src": [
+          "'self'",
+          "blob:",
+          "data:",
+          "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud",
+          "https://matomo.incubateur.anct.gouv.fr"
+        ],
+        "font-src": [
+          "'self'",
+          "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud"
+        ],
+        "connect-src": [
+          "'self'",
+          "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud",
+          "https://data.geopf.fr",
+          "https://matomo.incubateur.anct.gouv.fr",
+          "https://openmaptiles.data.gouv.fr",
+          "https://openmaptiles.geo.data.gouv.fr",
+          "https://sentry.incubateur.anct.gouv.fr"
+        ],
+        "worker-src": [
+          "'self'",
+          "blob:",
+          "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud"
+        ],
+        "frame-src": [
+          "'none'"
+        ],
+        "object-src": [
+          "'none'"
+        ],
+        "base-uri": [
+          "'self'"
+        ],
+        "form-action": [
+          "'self'"
+        ],
+        "report-uri": [
+          "https://sentry.incubateur.anct.gouv.fr/api/45/security/?sentry_key=2d5aa29bccba5d8e98c6b5870a94fb46&sentry_environment=production"
+        ]
+      },
+      "http": true,
       "meta": false,
-      "policy": null,
-      "numPolicies": 0
+      "policy": {
+        "antiClickjacking": false,
+        "defaultNone": false,
+        "insecureBaseUri": false,
+        "insecureFormAction": false,
+        "insecureSchemeActive": false,
+        "insecureSchemePassive": false,
+        "strictDynamic": false,
+        "unsafeEval": false,
+        "unsafeInline": true,
+        "unsafeInlineStyle": true,
+        "unsafeObjects": false
+      },
+      "numPolicies": 1
     },
     "cookies": {
       "expectation": "cookies-secure-with-httponly-sessions",
@@ -52,34 +127,35 @@
     },
     "redirection": {
       "expectation": "redirection-to-https",
-      "pass": false,
-      "result": "redirection-not-to-https",
-      "scoreModifier": -20,
-      "destination": "http://cartographie.societenumerique.gouv.fr/",
+      "pass": true,
+      "result": "redirection-to-https",
+      "scoreModifier": 0,
+      "destination": "https://cartographie.societenumerique.gouv.fr/",
       "redirects": true,
       "route": [
         "http://cartographie.societenumerique.gouv.fr/orientation",
-        "http://cartographie.societenumerique.gouv.fr/"
+        "https://cartographie.societenumerique.gouv.fr/orientation",
+        "https://cartographie.societenumerique.gouv.fr/"
       ],
       "statusCode": 200
     },
     "referrer-policy": {
       "expectation": "referrer-policy-private",
       "pass": true,
-      "result": "referrer-policy-not-implemented",
-      "scoreModifier": 0,
-      "data": null,
-      "http": false,
+      "result": "referrer-policy-private",
+      "scoreModifier": 5,
+      "data": "strict-origin-when-cross-origin",
+      "http": true,
       "meta": false
     },
     "strict-transport-security": {
       "expectation": "hsts-implemented-max-age-at-least-six-months",
-      "pass": false,
-      "result": "hsts-not-implemented",
-      "scoreModifier": -20,
-      "data": null,
+      "pass": true,
+      "result": "hsts-implemented-max-age-at-least-six-months",
+      "scoreModifier": 0,
+      "data": "max-age=63072000",
       "includeSubDomains": false,
-      "maxAge": null,
+      "maxAge": 63072000,
       "preload": false,
       "preloaded": false
     },
@@ -89,95 +165,83 @@
       "result": "sri-not-implemented-but-external-scripts-loaded-securely",
       "scoreModifier": -5,
       "data": {
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/20_owmqb36lez.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3qtb9yv7iqbx3.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/2wb7djy512d8-.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1tn_lb8m3xs6-.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/11g3we11ev-lk.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3bkb4h22ccgu-.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/06f_l1k_3_3ok.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/28q-gexm1a8z-.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/2ia3huh-7xsxj.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3plpy-5tr0kwd.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/turbopack-1md0j3f9yg5o_.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3zkc-432-u3hh.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/0bd3up005f8gs.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/turbopack-2ojn43j3tnbgu.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1olprohplduqo.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/2bx3imjsgy3fv.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/131cq68oq79qc.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1dpbpcqewv9r9.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/18_ocf7xu1dhr.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1snjceeewbw8t.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3w0duudcx9rhz.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/10lfcadwtk5jl.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1snid4iogvj_6.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/16m-m6w3s6m32.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/2x6lg--dprl4y.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/39y3j_0b7dwrt.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/2m5a4b7tqrnjm.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3muqlgvw67x83.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/08-5c3w6kz_i7.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/24g18vg81d3xv.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1h2lgfw9pj2km.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1cij18oz0qq4d.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/27b4ziwo-lusx.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1qd1z5odhzllo.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3kt1ovnbu8whp.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/0rax0q12krrhx.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1a1k4g046g1g2.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/2kbd70j6ngnx_.js": {
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/33x37b8dpogkb.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/19v_4qp6mfetj.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/1e9odhrrusgjj.js": {
-          "crossorigin": null,
-          "integrity": null
-        },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/28v25k6gyus4a.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3xf7ygkpe_2fs.js": {
           "crossorigin": null,
           "integrity": null
         },
@@ -185,7 +249,7 @@
           "crossorigin": null,
           "integrity": null
         },
-        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3rfumblf8nroj.js": {
+        "https://cartographie-prod-app-static-assets.s3.fr-par.scw.cloud/_next/static/chunks/3dphp-jtsmf24.js": {
           "crossorigin": null,
           "integrity": null
         }
@@ -193,10 +257,10 @@
     },
     "x-content-type-options": {
       "expectation": "x-content-type-options-nosniff",
-      "pass": false,
-      "result": "x-content-type-options-not-implemented",
-      "scoreModifier": -5,
-      "data": null
+      "pass": true,
+      "result": "x-content-type-options-nosniff",
+      "scoreModifier": 0,
+      "data": "nosniff"
     },
     "x-frame-options": {
       "expectation": "x-frame-options-sameorigin-or-deny",
