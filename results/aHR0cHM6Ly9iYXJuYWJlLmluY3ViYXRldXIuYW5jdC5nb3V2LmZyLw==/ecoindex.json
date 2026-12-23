@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://barnabe.incubateur.anct.gouv.fr/",
-        "size": 369.584,
+        "size": 369.587,
         "nodes": 175,
         "requests": 14,
         "grade": "A",
@@ -11,7 +11,7 @@
         "ges": 1.28,
         "water": 1.92,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-22 10:34:42.270537",
+        "date": "2026-12-23 09:03:59.444232",
         "page_type": null
     }
 ]

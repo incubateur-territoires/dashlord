@@ -3,10 +3,10 @@
   "cookies": [
     {
       "name": "session",
-      "value": "eyJjc3JmX3Rva2VuIjogIjk0NDA1OTU3ZDMyZDhmNGZhY2Q5YTJmZTJhOGM4ZGRmNzA0MDNlYmMxZjRjNGJkOWViODA1YmQ3YjY2NTcwMjEifQ==.aypSVA._FJ2gnzPCDoXRLj4pQ0r9oqWc6I",
+      "value": "eyJjc3JmX3Rva2VuIjogImJkMWE5NjQ1NWMyNzZkMzlmMjEyNjdjYWVjMWNiOTYzNjRlYzc3YmQ0OTQxNzIwYTljYmM4NTIxOWZhOTYwY2QifQ==.ayuOjw.7X9vmrwLaPz80Y5zEHt2ZgMV0MM",
       "domain": "barnabe.incubateur.anct.gouv.fr",
       "path": "/",
-      "expires": 1799145300.49522,
+      "expires": 1799226255.614076,
       "size": 154,
       "httpOnly": true,
       "secure": false,
@@ -21,12 +21,12 @@
     "cache-control": "no-store, no-cache, must-revalidate, proxy-revalidate",
     "content-encoding": "gzip",
     "content-type": "text/html; charset=utf-8",
-    "date": "Tue, 22 Dec 2026 10:34:59 GMT",
+    "date": "Wed, 23 Dec 2026 09:04:14 GMT",
     "expires": "0",
     "pragma": "no-cache",
-    "set-cookie": "session=eyJjc3JmX3Rva2VuIjogIjk0NDA1OTU3ZDMyZDhmNGZhY2Q5YTJmZTJhOGM4ZGRmNzA0MDNlYmMxZjRjNGJkOWViODA1YmQ3YjY2NTcwMjEifQ==.aypSUw.2jzFIJfnUOCkWAx0Ng-mQAuZ9dQ; path=/; Max-Age=1209600; httponly; samesite=lax",
+    "set-cookie": "session=eyJjc3JmX3Rva2VuIjogImJkMWE5NjQ1NWMyNzZkMzlmMjEyNjdjYWVjMWNiOTYzNjRlYzc3YmQ0OTQxNzIwYTljYmM4NTIxOWZhOTYwY2QifQ==.ayuOjg.AZhmojmqwDHvKB6KvCsFkcP3MkI; path=/; Max-Age=1209600; httponly; samesite=lax",
     "strict-transport-security": "max-age=31536000",
-    "x-request-id": "8b6f5b1d-b2a7-4f9f-b7e7-36f9fbe6d4b6"
+    "x-request-id": "34ea7b48-835d-48c8-8457-d7990dc77903"
   },
   "endpoints": [
     {
