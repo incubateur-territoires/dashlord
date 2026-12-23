@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://anct.gouv.fr/",
-        "size": 1531.872,
+        "size": 1531.932,
         "nodes": 849,
         "requests": 64,
         "grade": "D",
@@ -11,7 +11,7 @@
         "ges": 2.1,
         "water": 3.15,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-22 10:33:12.598577",
+        "date": "2026-12-23 09:01:42.481690",
         "page_type": null
     }
 ]

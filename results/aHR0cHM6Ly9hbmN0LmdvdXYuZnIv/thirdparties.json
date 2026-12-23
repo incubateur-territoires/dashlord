@@ -11,7 +11,7 @@
       "value": "1",
       "domain": "anct.gouv.fr",
       "path": "/",
-      "expires": 1797937411,
+      "expires": 1798018319,
       "size": 16,
       "httpOnly": false,
       "secure": false,
@@ -23,10 +23,10 @@
     },
     {
       "name": "_pk_id.22.6a82",
-      "value": "5460a29d72619cb5.1797935612.",
+      "value": "ac8bc2ed3361de5d.1798016519.",
       "domain": "anct.gouv.fr",
       "path": "/",
-      "expires": 1831890812,
+      "expires": 1831971719,
       "size": 42,
       "httpOnly": false,
       "secure": false,
@@ -42,7 +42,7 @@
     "content-encoding": "gzip",
     "content-language": "fr",
     "content-type": "text/html; charset=utf-8",
-    "date": "Tue, 22 Dec 2026 10:33:31 GMT",
+    "date": "Wed, 23 Dec 2026 09:01:58 GMT",
     "etag": "W/\"1797613413\"",
     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
     "last-modified": "Fri, 18 Dec 2026 17:03:33 GMT",
@@ -53,7 +53,7 @@
     "x-drupal-dynamic-cache": "MISS",
     "x-frame-options": "SAMEORIGIN",
     "x-generator": "Drupal 11 (https://www.drupal.org)",
-    "x-request-id": "d40b2006-274c-4ed5-8a9a-f0776211ec79"
+    "x-request-id": "272bd208-23d2-438e-88a1-d06054a764e9"
   },
   "endpoints": [
     {
