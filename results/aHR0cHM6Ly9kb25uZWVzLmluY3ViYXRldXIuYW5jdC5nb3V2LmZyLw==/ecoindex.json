@@ -3,15 +3,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://donnees.incubateur.anct.gouv.fr/",
-        "size": 3179.526,
-        "nodes": 241,
+        "size": 3179.417,
+        "nodes": 239,
         "requests": 48,
         "grade": "C",
         "score": 67.0,
         "ges": 1.66,
         "water": 2.49,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-22 10:05:41.962798",
+        "date": "2026-12-23 08:03:30.584314",
         "page_type": null
     }
 ]
