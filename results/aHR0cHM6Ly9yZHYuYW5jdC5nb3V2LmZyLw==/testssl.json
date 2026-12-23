@@ -184,8 +184,8 @@
               "id"           : "FS_KEMs",
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
-              "severity"     : "LOW",
-              "finding"      : "No KEMs offered"
+              "severity"     : "MEDIUM",
+              "finding"      : "No KEMs offered, no PQ safe key exchange"
           }
 ,         {
               "id"           : "FS_ECDHE_curves",
@@ -290,7 +290,7 @@
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "05ADB0ECC4A10D32CE0100DADD420921C06C"
+              "finding"      : "068FE45EB37F85561450E791D0F977697B01"
           }
 ,         {
               "id"           : "cert_serialNumberLen",
@@ -304,21 +304,21 @@
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "8B5836AF52D33652468EC50F1D8C2F2AEBABCAD7"
+              "finding"      : "E13CE14D8D7341C2D5019FD32389A54366793040"
           }
 ,         {
               "id"           : "cert_fingerprintSHA256",
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "cert",
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE/DCCA+SgAwIBAgISBa2w7MShDTLOAQDa3UIJIcBsMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMTE4MTcwODQwWhcNMjcwMjE2MTcwODM5WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz6MG1oWpjH/ZoLg5ExBJoVxyY15BKppidYU4SNqL8p7mCC9/eq3r5I4NiJodjyP3X6yhyHUYMn1xapDRzwM8ixh1bjvKPlFJmYkoeHbNT0xYVqiF95KqiK4TtIjUZ2Mk4giR5BcVygM46T5uVhI/7nzusqb1MoEBQbc4jCz+f747HQsxlwWxVPMjQpHGqC8PWXh8FLqkRk6MIFaMyg9fNtZb2+retKwaPWn90McwNyN7nM7+cC7uqQkrp/FtQpPsmGjaIYewMoNHHE6mOWtWeQFBV3gGCtq2HuTtDw5qebzYGWeBEKXkS166X/SVjdOJOWPGJtCn2u3BqZ1LvLkjtwIDAQABo4ICIDCCAhwwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFJJNNmTkVGzMdsk6oYklgvG5tDKSMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAvBgNVHR8EKDAmMCSgIqAghh5odHRwOi8veXIxLmMubGVuY3Iub3JnLzEwOS5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdgBMY9yY5Zwdq4j2Hoo93q6Pq0SjN3tfm5TD+6Gc/MG+JgAAAaHv11tsAAAEAwBHMEUCIDO2h51arGFWQMjadMQkDPb+bJSKgiStyypMoPDwEVLPAiEA2+8hDsl71pNHqLEKkvhbfgMA+94OuyBcyxgrqy213sYAfwCigQAYc04Xbh1H4JVA84G6VGaXzWOoQ1BxbrgJTtrxDQAAAaHv116rAAgAAAUASmPp5wQDAEgwRgIhALETxh66H+vSeapSeiCi15JdoWXsqm+jaCRzdu4ZsDsGAiEAyPkxPnv8P7RuhR+qmcwOilcDzRpWk0vhXB0k4TuhwNEwDQYJKoZIhvcNAQELBQADggEBADaSN/sv9yZIhw+DY2iBe6wAOKZwdKVrOaTjVueOmmXzl8Xd/+bCybhG9pfp5Nx0NO8ZGwKFOOS8VBCWDMRASNC5zQ6C/UKTGg7B61KdM09YuVpWxYKSkAeP1NaTWsBMuXZqqOcTKYqj3yfKz/e1fTdB78+GcaGSyq7AM2U7MrFI4wYxl9jXarPTuzVvvAulayVpvXqyk2e85C6tgafMo+R23ntGao47uQHhUCJqGvuyYQ+W3/9dS9c4f6GwU9872vni1YGj6R573Ly0M0Zyp7dhwzQl+/pwMLgoMbOvQYyfAMW6/yBd4v/cLN4TwGK+omPqQwttRjmpqunOVfGplcc=\n-----END CERTIFICATE-----"
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE+jCCA+KgAwIBAgISBo/kXrN/hVYUUOeR0Pl3aXsBMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMjE4MTcwOTM5WhcNMjcwMzE4MTcwOTM4WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxhD7NvLTmgUZ4JKA8Hsz+sIff+sO1jRLsTF0ne8fSyjOru/iLHQ9LzM3wS6HEP1q3pDtWRuwUFwCa4L5L3XMUuXxZDaT0bLebsa3C/PTg6RbTvTii1f8y44sBzGG/Kp7nmNylm1nnx58Rwj5s/icvnIDLhutbCFcgCtjmA6Eq1TBamlB+fy9QBtJm7l/w0hT0vxYipmOaXpo1XwdI3rLZXcXegGv5z3mvBT2QMQtiB09y8m3+jqxJWK1/QGOuNkCPM8zrla6WlSTN+jVRcg90mg/6ZZU4oM4diaMyc3CxX+oyqd1C/ZHT5Z/qx8rFupM5XOR4J6MmBah1nFJxXYr3wIDAQABo4ICHjCCAhowDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFAUqnp5P1YVkTg/bj0o6QrBYmILWMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8veXIxLmMubGVuY3Iub3JnLzIuY3JsMIIBDQYKKwYBBAHWeQIEAgSB/gSB+wD5AHcAABpdGhwtk3W2SFV4+C9xoa5u7zl9KXyK4xV7yt7hoB4AAAGiilcIXQAABAMASDBGAiEAoreyX2eGtu6ymyVRtXB4s+jWNZRdZnmn7jeF9XGl1A0CIQCc4Vjcc/REuVAJeB+6ETZ46BO6WTCzBWcu2O79LgWjaQB+ABqLnWuN15HRzQVJ7bYDVdYGtk+tMNtx/niPD8fI+8SxAAABoopXCkEACAAABQAza6TnBAMARzBFAiEA+42eSQnekOdRVQoyWem4TJWIdn8OLj5X07DMSVDAxW4CIE2nlA8kS8ATlPNevbk1JI9L4qa5KZaAGgXwbxnlpc1tMA0GCSqGSIb3DQEBCwUAA4IBAQCCB6M+w8MkfisovkD6l4tx+T/ZUjF70W3fpIFkJmssaHmjpuR4k9pPZ6l+dyFJ0LpK03ckaseX0nQvgt0RjMmGV0MDv/2OR6xinEZmvo++AfkpopHsXlNoBBFcdT7HZ5Nyw4E8CgpV8lu3YenODSOZwfihk+K6KmAs613sdwF0+IVNREg7d8wuAfyOVgG3TrmIp0e+to/lB+www/5OATNGDGdaLDN2Z7fzS22JkcIX0GTcRSI+wSj17QXcAPS//Mrp68A1DlF3x2y87Mk7Wpu/IPxabx0FbiFZndZQqnwWtZZ8NMegIJwqeVkjAB4Qlf1FIjlRvoivLhnGPDsnobGn\n-----END CERTIFICATE-----"
           }
 ,         {
               "id"           : "cert_commonName",
@@ -374,21 +374,21 @@
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "86 >= 30 days"
+              "finding"      : "85 >= 30 days"
           }
 ,         {
               "id"           : "cert_notBefore",
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "2026-11-18 17:08"
+              "finding"      : "2026-12-18 17:09"
           }
 ,         {
               "id"           : "cert_notAfter",
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "2027-02-16 17:08"
+              "finding"      : "2027-03-18 17:09"
           }
 ,         {
               "id"           : "cert_extlifeSpan",
@@ -409,7 +409,7 @@
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "http://yr1.c.lencr.org/109.crl"
+              "finding"      : "http://yr1.c.lencr.org/2.crl"
           }
 ,         {
               "id"           : "cert_ocspURL",
@@ -577,7 +577,7 @@
               "ip"           : "rdv.anct.gouv.fr/148.253.96.193",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1795322063"
+              "finding"      : "1798014638"
           }
 ,         {
               "id"           : "HSTS_time",
@@ -813,7 +813,7 @@
               "severity"     : "INFO",
               "cve"          : "CVE-2016-0800 CVE-2016-0703",
               "cwe"          : "CWE-310",
-              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "LOGJAM",
@@ -1355,8 +1355,8 @@
               "id"           : "FS_KEMs",
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
-              "severity"     : "LOW",
-              "finding"      : "No KEMs offered"
+              "severity"     : "MEDIUM",
+              "finding"      : "No KEMs offered, no PQ safe key exchange"
           }
 ,         {
               "id"           : "FS_ECDHE_curves",
@@ -1461,7 +1461,7 @@
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "05ADB0ECC4A10D32CE0100DADD420921C06C"
+              "finding"      : "068FE45EB37F85561450E791D0F977697B01"
           }
 ,         {
               "id"           : "cert_serialNumberLen",
@@ -1475,21 +1475,21 @@
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "8B5836AF52D33652468EC50F1D8C2F2AEBABCAD7"
+              "finding"      : "E13CE14D8D7341C2D5019FD32389A54366793040"
           }
 ,         {
               "id"           : "cert_fingerprintSHA256",
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "cert",
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE/DCCA+SgAwIBAgISBa2w7MShDTLOAQDa3UIJIcBsMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMTE4MTcwODQwWhcNMjcwMjE2MTcwODM5WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz6MG1oWpjH/ZoLg5ExBJoVxyY15BKppidYU4SNqL8p7mCC9/eq3r5I4NiJodjyP3X6yhyHUYMn1xapDRzwM8ixh1bjvKPlFJmYkoeHbNT0xYVqiF95KqiK4TtIjUZ2Mk4giR5BcVygM46T5uVhI/7nzusqb1MoEBQbc4jCz+f747HQsxlwWxVPMjQpHGqC8PWXh8FLqkRk6MIFaMyg9fNtZb2+retKwaPWn90McwNyN7nM7+cC7uqQkrp/FtQpPsmGjaIYewMoNHHE6mOWtWeQFBV3gGCtq2HuTtDw5qebzYGWeBEKXkS166X/SVjdOJOWPGJtCn2u3BqZ1LvLkjtwIDAQABo4ICIDCCAhwwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFJJNNmTkVGzMdsk6oYklgvG5tDKSMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAvBgNVHR8EKDAmMCSgIqAghh5odHRwOi8veXIxLmMubGVuY3Iub3JnLzEwOS5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdgBMY9yY5Zwdq4j2Hoo93q6Pq0SjN3tfm5TD+6Gc/MG+JgAAAaHv11tsAAAEAwBHMEUCIDO2h51arGFWQMjadMQkDPb+bJSKgiStyypMoPDwEVLPAiEA2+8hDsl71pNHqLEKkvhbfgMA+94OuyBcyxgrqy213sYAfwCigQAYc04Xbh1H4JVA84G6VGaXzWOoQ1BxbrgJTtrxDQAAAaHv116rAAgAAAUASmPp5wQDAEgwRgIhALETxh66H+vSeapSeiCi15JdoWXsqm+jaCRzdu4ZsDsGAiEAyPkxPnv8P7RuhR+qmcwOilcDzRpWk0vhXB0k4TuhwNEwDQYJKoZIhvcNAQELBQADggEBADaSN/sv9yZIhw+DY2iBe6wAOKZwdKVrOaTjVueOmmXzl8Xd/+bCybhG9pfp5Nx0NO8ZGwKFOOS8VBCWDMRASNC5zQ6C/UKTGg7B61KdM09YuVpWxYKSkAeP1NaTWsBMuXZqqOcTKYqj3yfKz/e1fTdB78+GcaGSyq7AM2U7MrFI4wYxl9jXarPTuzVvvAulayVpvXqyk2e85C6tgafMo+R23ntGao47uQHhUCJqGvuyYQ+W3/9dS9c4f6GwU9872vni1YGj6R573Ly0M0Zyp7dhwzQl+/pwMLgoMbOvQYyfAMW6/yBd4v/cLN4TwGK+omPqQwttRjmpqunOVfGplcc=\n-----END CERTIFICATE-----"
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE+jCCA+KgAwIBAgISBo/kXrN/hVYUUOeR0Pl3aXsBMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMjE4MTcwOTM5WhcNMjcwMzE4MTcwOTM4WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxhD7NvLTmgUZ4JKA8Hsz+sIff+sO1jRLsTF0ne8fSyjOru/iLHQ9LzM3wS6HEP1q3pDtWRuwUFwCa4L5L3XMUuXxZDaT0bLebsa3C/PTg6RbTvTii1f8y44sBzGG/Kp7nmNylm1nnx58Rwj5s/icvnIDLhutbCFcgCtjmA6Eq1TBamlB+fy9QBtJm7l/w0hT0vxYipmOaXpo1XwdI3rLZXcXegGv5z3mvBT2QMQtiB09y8m3+jqxJWK1/QGOuNkCPM8zrla6WlSTN+jVRcg90mg/6ZZU4oM4diaMyc3CxX+oyqd1C/ZHT5Z/qx8rFupM5XOR4J6MmBah1nFJxXYr3wIDAQABo4ICHjCCAhowDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFAUqnp5P1YVkTg/bj0o6QrBYmILWMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8veXIxLmMubGVuY3Iub3JnLzIuY3JsMIIBDQYKKwYBBAHWeQIEAgSB/gSB+wD5AHcAABpdGhwtk3W2SFV4+C9xoa5u7zl9KXyK4xV7yt7hoB4AAAGiilcIXQAABAMASDBGAiEAoreyX2eGtu6ymyVRtXB4s+jWNZRdZnmn7jeF9XGl1A0CIQCc4Vjcc/REuVAJeB+6ETZ46BO6WTCzBWcu2O79LgWjaQB+ABqLnWuN15HRzQVJ7bYDVdYGtk+tMNtx/niPD8fI+8SxAAABoopXCkEACAAABQAza6TnBAMARzBFAiEA+42eSQnekOdRVQoyWem4TJWIdn8OLj5X07DMSVDAxW4CIE2nlA8kS8ATlPNevbk1JI9L4qa5KZaAGgXwbxnlpc1tMA0GCSqGSIb3DQEBCwUAA4IBAQCCB6M+w8MkfisovkD6l4tx+T/ZUjF70W3fpIFkJmssaHmjpuR4k9pPZ6l+dyFJ0LpK03ckaseX0nQvgt0RjMmGV0MDv/2OR6xinEZmvo++AfkpopHsXlNoBBFcdT7HZ5Nyw4E8CgpV8lu3YenODSOZwfihk+K6KmAs613sdwF0+IVNREg7d8wuAfyOVgG3TrmIp0e+to/lB+www/5OATNGDGdaLDN2Z7fzS22JkcIX0GTcRSI+wSj17QXcAPS//Mrp68A1DlF3x2y87Mk7Wpu/IPxabx0FbiFZndZQqnwWtZZ8NMegIJwqeVkjAB4Qlf1FIjlRvoivLhnGPDsnobGn\n-----END CERTIFICATE-----"
           }
 ,         {
               "id"           : "cert_commonName",
@@ -1545,21 +1545,21 @@
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "86 >= 30 days"
+              "finding"      : "85 >= 30 days"
           }
 ,         {
               "id"           : "cert_notBefore",
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "2026-11-18 17:08"
+              "finding"      : "2026-12-18 17:09"
           }
 ,         {
               "id"           : "cert_notAfter",
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "2027-02-16 17:08"
+              "finding"      : "2027-03-18 17:09"
           }
 ,         {
               "id"           : "cert_extlifeSpan",
@@ -1580,7 +1580,7 @@
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "http://yr1.c.lencr.org/109.crl"
+              "finding"      : "http://yr1.c.lencr.org/2.crl"
           }
 ,         {
               "id"           : "cert_ocspURL",
@@ -1748,7 +1748,7 @@
               "ip"           : "rdv.anct.gouv.fr/185.21.194.105",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1795322155"
+              "finding"      : "1798014736"
           }
 ,         {
               "id"           : "HSTS_time",
@@ -1984,7 +1984,7 @@
               "severity"     : "INFO",
               "cve"          : "CVE-2016-0800 CVE-2016-0703",
               "cwe"          : "CWE-310",
-              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "LOGJAM",
@@ -2526,8 +2526,8 @@
               "id"           : "FS_KEMs",
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
-              "severity"     : "LOW",
-              "finding"      : "No KEMs offered"
+              "severity"     : "MEDIUM",
+              "finding"      : "No KEMs offered, no PQ safe key exchange"
           }
 ,         {
               "id"           : "FS_ECDHE_curves",
@@ -2632,7 +2632,7 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "05ADB0ECC4A10D32CE0100DADD420921C06C"
+              "finding"      : "068FE45EB37F85561450E791D0F977697B01"
           }
 ,         {
               "id"           : "cert_serialNumberLen",
@@ -2646,21 +2646,21 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "8B5836AF52D33652468EC50F1D8C2F2AEBABCAD7"
+              "finding"      : "E13CE14D8D7341C2D5019FD32389A54366793040"
           }
 ,         {
               "id"           : "cert_fingerprintSHA256",
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "cert",
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE/DCCA+SgAwIBAgISBa2w7MShDTLOAQDa3UIJIcBsMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMTE4MTcwODQwWhcNMjcwMjE2MTcwODM5WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz6MG1oWpjH/ZoLg5ExBJoVxyY15BKppidYU4SNqL8p7mCC9/eq3r5I4NiJodjyP3X6yhyHUYMn1xapDRzwM8ixh1bjvKPlFJmYkoeHbNT0xYVqiF95KqiK4TtIjUZ2Mk4giR5BcVygM46T5uVhI/7nzusqb1MoEBQbc4jCz+f747HQsxlwWxVPMjQpHGqC8PWXh8FLqkRk6MIFaMyg9fNtZb2+retKwaPWn90McwNyN7nM7+cC7uqQkrp/FtQpPsmGjaIYewMoNHHE6mOWtWeQFBV3gGCtq2HuTtDw5qebzYGWeBEKXkS166X/SVjdOJOWPGJtCn2u3BqZ1LvLkjtwIDAQABo4ICIDCCAhwwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFJJNNmTkVGzMdsk6oYklgvG5tDKSMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAvBgNVHR8EKDAmMCSgIqAghh5odHRwOi8veXIxLmMubGVuY3Iub3JnLzEwOS5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdgBMY9yY5Zwdq4j2Hoo93q6Pq0SjN3tfm5TD+6Gc/MG+JgAAAaHv11tsAAAEAwBHMEUCIDO2h51arGFWQMjadMQkDPb+bJSKgiStyypMoPDwEVLPAiEA2+8hDsl71pNHqLEKkvhbfgMA+94OuyBcyxgrqy213sYAfwCigQAYc04Xbh1H4JVA84G6VGaXzWOoQ1BxbrgJTtrxDQAAAaHv116rAAgAAAUASmPp5wQDAEgwRgIhALETxh66H+vSeapSeiCi15JdoWXsqm+jaCRzdu4ZsDsGAiEAyPkxPnv8P7RuhR+qmcwOilcDzRpWk0vhXB0k4TuhwNEwDQYJKoZIhvcNAQELBQADggEBADaSN/sv9yZIhw+DY2iBe6wAOKZwdKVrOaTjVueOmmXzl8Xd/+bCybhG9pfp5Nx0NO8ZGwKFOOS8VBCWDMRASNC5zQ6C/UKTGg7B61KdM09YuVpWxYKSkAeP1NaTWsBMuXZqqOcTKYqj3yfKz/e1fTdB78+GcaGSyq7AM2U7MrFI4wYxl9jXarPTuzVvvAulayVpvXqyk2e85C6tgafMo+R23ntGao47uQHhUCJqGvuyYQ+W3/9dS9c4f6GwU9872vni1YGj6R573Ly0M0Zyp7dhwzQl+/pwMLgoMbOvQYyfAMW6/yBd4v/cLN4TwGK+omPqQwttRjmpqunOVfGplcc=\n-----END CERTIFICATE-----"
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE+jCCA+KgAwIBAgISBo/kXrN/hVYUUOeR0Pl3aXsBMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMjE4MTcwOTM5WhcNMjcwMzE4MTcwOTM4WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxhD7NvLTmgUZ4JKA8Hsz+sIff+sO1jRLsTF0ne8fSyjOru/iLHQ9LzM3wS6HEP1q3pDtWRuwUFwCa4L5L3XMUuXxZDaT0bLebsa3C/PTg6RbTvTii1f8y44sBzGG/Kp7nmNylm1nnx58Rwj5s/icvnIDLhutbCFcgCtjmA6Eq1TBamlB+fy9QBtJm7l/w0hT0vxYipmOaXpo1XwdI3rLZXcXegGv5z3mvBT2QMQtiB09y8m3+jqxJWK1/QGOuNkCPM8zrla6WlSTN+jVRcg90mg/6ZZU4oM4diaMyc3CxX+oyqd1C/ZHT5Z/qx8rFupM5XOR4J6MmBah1nFJxXYr3wIDAQABo4ICHjCCAhowDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFAUqnp5P1YVkTg/bj0o6QrBYmILWMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8veXIxLmMubGVuY3Iub3JnLzIuY3JsMIIBDQYKKwYBBAHWeQIEAgSB/gSB+wD5AHcAABpdGhwtk3W2SFV4+C9xoa5u7zl9KXyK4xV7yt7hoB4AAAGiilcIXQAABAMASDBGAiEAoreyX2eGtu6ymyVRtXB4s+jWNZRdZnmn7jeF9XGl1A0CIQCc4Vjcc/REuVAJeB+6ETZ46BO6WTCzBWcu2O79LgWjaQB+ABqLnWuN15HRzQVJ7bYDVdYGtk+tMNtx/niPD8fI+8SxAAABoopXCkEACAAABQAza6TnBAMARzBFAiEA+42eSQnekOdRVQoyWem4TJWIdn8OLj5X07DMSVDAxW4CIE2nlA8kS8ATlPNevbk1JI9L4qa5KZaAGgXwbxnlpc1tMA0GCSqGSIb3DQEBCwUAA4IBAQCCB6M+w8MkfisovkD6l4tx+T/ZUjF70W3fpIFkJmssaHmjpuR4k9pPZ6l+dyFJ0LpK03ckaseX0nQvgt0RjMmGV0MDv/2OR6xinEZmvo++AfkpopHsXlNoBBFcdT7HZ5Nyw4E8CgpV8lu3YenODSOZwfihk+K6KmAs613sdwF0+IVNREg7d8wuAfyOVgG3TrmIp0e+to/lB+www/5OATNGDGdaLDN2Z7fzS22JkcIX0GTcRSI+wSj17QXcAPS//Mrp68A1DlF3x2y87Mk7Wpu/IPxabx0FbiFZndZQqnwWtZZ8NMegIJwqeVkjAB4Qlf1FIjlRvoivLhnGPDsnobGn\n-----END CERTIFICATE-----"
           }
 ,         {
               "id"           : "cert_commonName",
@@ -2716,21 +2716,21 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "86 >= 30 days"
+              "finding"      : "85 >= 30 days"
           }
 ,         {
               "id"           : "cert_notBefore",
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "2026-11-18 17:08"
+              "finding"      : "2026-12-18 17:09"
           }
 ,         {
               "id"           : "cert_notAfter",
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "2027-02-16 17:08"
+              "finding"      : "2027-03-18 17:09"
           }
 ,         {
               "id"           : "cert_extlifeSpan",
@@ -2751,7 +2751,7 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "http://yr1.c.lencr.org/109.crl"
+              "finding"      : "http://yr1.c.lencr.org/2.crl"
           }
 ,         {
               "id"           : "cert_ocspURL",
@@ -2919,7 +2919,7 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.12.255",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1795322238"
+              "finding"      : "1798014838"
           }
 ,         {
               "id"           : "HSTS_time",
@@ -3155,7 +3155,7 @@
               "severity"     : "INFO",
               "cve"          : "CVE-2016-0800 CVE-2016-0703",
               "cwe"          : "CWE-310",
-              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "LOGJAM",
@@ -3697,8 +3697,8 @@
               "id"           : "FS_KEMs",
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
-              "severity"     : "LOW",
-              "finding"      : "No KEMs offered"
+              "severity"     : "MEDIUM",
+              "finding"      : "No KEMs offered, no PQ safe key exchange"
           }
 ,         {
               "id"           : "FS_ECDHE_curves",
@@ -3733,14 +3733,14 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "supported"
+              "finding"      : "not supported"
           }
 ,         {
               "id"           : "sessionresumption_ID",
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "supported"
+              "finding"      : "not supported"
           }
 ,         {
               "id"           : "TLS_timestamp",
@@ -3803,7 +3803,7 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "05ADB0ECC4A10D32CE0100DADD420921C06C"
+              "finding"      : "068FE45EB37F85561450E791D0F977697B01"
           }
 ,         {
               "id"           : "cert_serialNumberLen",
@@ -3817,21 +3817,21 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "8B5836AF52D33652468EC50F1D8C2F2AEBABCAD7"
+              "finding"      : "E13CE14D8D7341C2D5019FD32389A54366793040"
           }
 ,         {
               "id"           : "cert_fingerprintSHA256",
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "cert",
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE/DCCA+SgAwIBAgISBa2w7MShDTLOAQDa3UIJIcBsMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMTE4MTcwODQwWhcNMjcwMjE2MTcwODM5WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz6MG1oWpjH/ZoLg5ExBJoVxyY15BKppidYU4SNqL8p7mCC9/eq3r5I4NiJodjyP3X6yhyHUYMn1xapDRzwM8ixh1bjvKPlFJmYkoeHbNT0xYVqiF95KqiK4TtIjUZ2Mk4giR5BcVygM46T5uVhI/7nzusqb1MoEBQbc4jCz+f747HQsxlwWxVPMjQpHGqC8PWXh8FLqkRk6MIFaMyg9fNtZb2+retKwaPWn90McwNyN7nM7+cC7uqQkrp/FtQpPsmGjaIYewMoNHHE6mOWtWeQFBV3gGCtq2HuTtDw5qebzYGWeBEKXkS166X/SVjdOJOWPGJtCn2u3BqZ1LvLkjtwIDAQABo4ICIDCCAhwwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFJJNNmTkVGzMdsk6oYklgvG5tDKSMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAvBgNVHR8EKDAmMCSgIqAghh5odHRwOi8veXIxLmMubGVuY3Iub3JnLzEwOS5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdgBMY9yY5Zwdq4j2Hoo93q6Pq0SjN3tfm5TD+6Gc/MG+JgAAAaHv11tsAAAEAwBHMEUCIDO2h51arGFWQMjadMQkDPb+bJSKgiStyypMoPDwEVLPAiEA2+8hDsl71pNHqLEKkvhbfgMA+94OuyBcyxgrqy213sYAfwCigQAYc04Xbh1H4JVA84G6VGaXzWOoQ1BxbrgJTtrxDQAAAaHv116rAAgAAAUASmPp5wQDAEgwRgIhALETxh66H+vSeapSeiCi15JdoWXsqm+jaCRzdu4ZsDsGAiEAyPkxPnv8P7RuhR+qmcwOilcDzRpWk0vhXB0k4TuhwNEwDQYJKoZIhvcNAQELBQADggEBADaSN/sv9yZIhw+DY2iBe6wAOKZwdKVrOaTjVueOmmXzl8Xd/+bCybhG9pfp5Nx0NO8ZGwKFOOS8VBCWDMRASNC5zQ6C/UKTGg7B61KdM09YuVpWxYKSkAeP1NaTWsBMuXZqqOcTKYqj3yfKz/e1fTdB78+GcaGSyq7AM2U7MrFI4wYxl9jXarPTuzVvvAulayVpvXqyk2e85C6tgafMo+R23ntGao47uQHhUCJqGvuyYQ+W3/9dS9c4f6GwU9872vni1YGj6R573Ly0M0Zyp7dhwzQl+/pwMLgoMbOvQYyfAMW6/yBd4v/cLN4TwGK+omPqQwttRjmpqunOVfGplcc=\n-----END CERTIFICATE-----"
+              "finding"      : "-----BEGIN CERTIFICATE-----\nMIIE+jCCA+KgAwIBAgISBo/kXrN/hVYUUOeR0Pl3aXsBMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjEwHhcNMjYxMjE4MTcwOTM5WhcNMjcwMzE4MTcwOTM4WjAbMRkwFwYDVQQDExByZHYuYW5jdC5nb3V2LmZyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxhD7NvLTmgUZ4JKA8Hsz+sIff+sO1jRLsTF0ne8fSyjOru/iLHQ9LzM3wS6HEP1q3pDtWRuwUFwCa4L5L3XMUuXxZDaT0bLebsa3C/PTg6RbTvTii1f8y44sBzGG/Kp7nmNylm1nnx58Rwj5s/icvnIDLhutbCFcgCtjmA6Eq1TBamlB+fy9QBtJm7l/w0hT0vxYipmOaXpo1XwdI3rLZXcXegGv5z3mvBT2QMQtiB09y8m3+jqxJWK1/QGOuNkCPM8zrla6WlSTN+jVRcg90mg/6ZZU4oM4diaMyc3CxX+oyqd1C/ZHT5Z/qx8rFupM5XOR4J6MmBah1nFJxXYr3wIDAQABo4ICHjCCAhowDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFAUqnp5P1YVkTg/bj0o6QrBYmILWMB8GA1UdIwQYMBaAFB8vNb5GFILNQLGueSxVePr31Gj7MDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3lyMS5pLmxlbmNyLm9yZy8wGwYDVR0RBBQwEoIQcmR2LmFuY3QuZ291di5mcjATBgNVHSAEDDAKMAgGBmeBDAECATAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8veXIxLmMubGVuY3Iub3JnLzIuY3JsMIIBDQYKKwYBBAHWeQIEAgSB/gSB+wD5AHcAABpdGhwtk3W2SFV4+C9xoa5u7zl9KXyK4xV7yt7hoB4AAAGiilcIXQAABAMASDBGAiEAoreyX2eGtu6ymyVRtXB4s+jWNZRdZnmn7jeF9XGl1A0CIQCc4Vjcc/REuVAJeB+6ETZ46BO6WTCzBWcu2O79LgWjaQB+ABqLnWuN15HRzQVJ7bYDVdYGtk+tMNtx/niPD8fI+8SxAAABoopXCkEACAAABQAza6TnBAMARzBFAiEA+42eSQnekOdRVQoyWem4TJWIdn8OLj5X07DMSVDAxW4CIE2nlA8kS8ATlPNevbk1JI9L4qa5KZaAGgXwbxnlpc1tMA0GCSqGSIb3DQEBCwUAA4IBAQCCB6M+w8MkfisovkD6l4tx+T/ZUjF70W3fpIFkJmssaHmjpuR4k9pPZ6l+dyFJ0LpK03ckaseX0nQvgt0RjMmGV0MDv/2OR6xinEZmvo++AfkpopHsXlNoBBFcdT7HZ5Nyw4E8CgpV8lu3YenODSOZwfihk+K6KmAs613sdwF0+IVNREg7d8wuAfyOVgG3TrmIp0e+to/lB+www/5OATNGDGdaLDN2Z7fzS22JkcIX0GTcRSI+wSj17QXcAPS//Mrp68A1DlF3x2y87Mk7Wpu/IPxabx0FbiFZndZQqnwWtZZ8NMegIJwqeVkjAB4Qlf1FIjlRvoivLhnGPDsnobGn\n-----END CERTIFICATE-----"
           }
 ,         {
               "id"           : "cert_commonName",
@@ -3887,21 +3887,21 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "86 >= 30 days"
+              "finding"      : "85 >= 30 days"
           }
 ,         {
               "id"           : "cert_notBefore",
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "2026-11-18 17:08"
+              "finding"      : "2026-12-18 17:09"
           }
 ,         {
               "id"           : "cert_notAfter",
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "2027-02-16 17:08"
+              "finding"      : "2027-03-18 17:09"
           }
 ,         {
               "id"           : "cert_extlifeSpan",
@@ -3922,7 +3922,7 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "http://yr1.c.lencr.org/109.crl"
+              "finding"      : "http://yr1.c.lencr.org/2.crl"
           }
 ,         {
               "id"           : "cert_ocspURL",
@@ -4090,7 +4090,7 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1795322324"
+              "finding"      : "1798014936"
           }
 ,         {
               "id"           : "HSTS_time",
@@ -4326,7 +4326,7 @@
               "severity"     : "INFO",
               "cve"          : "CVE-2016-0800 CVE-2016-0703",
               "cwe"          : "CWE-310",
-              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=7891DBE5A8D00298593C58E3AB9F8FA2E599AACD76C51C41BBC033BEC27E9B15"
+              "finding"      : "Make sure you don't use this certificate elsewhere with SSLv2 enabled services, see https://search.censys.io/search?resource=hosts&virtual_hosts=INCLUDE&q=F43EB9666728FFF2A1003D0ABC8004AB2EDF024EF4C8F372F3C1CA0AD9F0B819"
           }
 ,         {
               "id"           : "LOGJAM",
@@ -4702,6 +4702,6 @@
               "ip"           : "rdv.anct.gouv.fr/80.247.13.145",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "354"
+              "finding"      : "398"
           }
 ]
