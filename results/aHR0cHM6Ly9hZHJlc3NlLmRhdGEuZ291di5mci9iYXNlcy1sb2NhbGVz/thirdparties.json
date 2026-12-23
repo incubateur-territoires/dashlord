@@ -71,12 +71,12 @@
   ],
   "cookies": [
     {
-      "name": "_pk_ses.13.592e",
-      "value": "1",
+      "name": "_pk_id.13.592e",
+      "value": "7a837e2f361dbb09.1798011959.",
       "domain": "adresse.data.gouv.fr",
       "path": "/",
-      "expires": 1797935249,
-      "size": 16,
+      "expires": 1831967159,
+      "size": 42,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -86,12 +86,12 @@
       "sameParty": false
     },
     {
-      "name": "_pk_id.13.592e",
-      "value": "724fac4c46f8651b.1797933449.",
+      "name": "_pk_ses.13.592e",
+      "value": "1",
       "domain": "adresse.data.gouv.fr",
       "path": "/",
-      "expires": 1831888649,
-      "size": 42,
+      "expires": 1798013758,
+      "size": 16,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -106,7 +106,7 @@
     "connection": "keep-alive",
     "content-encoding": "gzip",
     "content-type": "text/html; charset=utf-8",
-    "date": "Tue, 22 Dec 2026 09:57:27 GMT",
+    "date": "Wed, 23 Dec 2026 07:45:56 GMT",
     "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/media/Marianne-Regular.1f77_3g02sf42.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Medium.03c8d_fq3c1s5.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </_next/static/media/Marianne-Bold.1-xnhmbmwq9d7.woff2>; rel=preload; as=\"font\"; crossorigin=\"anonymous\", </logo-ban-site.svg>; rel=preload; as=\"image\", </logos/LOGO-MINISTERE-ECOLOGIE.jpg>; rel=preload; as=\"image\", </logos/LOGO-IGN.png>; rel=preload; as=\"image\", </logos/LOGO-ANCT.png>; rel=preload; as=\"image\"",
     "strict-transport-security": "max-age=31536000; includeSubDomains",
     "transfer-encoding": "chunked",
@@ -172,7 +172,7 @@
     },
     {
       "hostname": "baseadressenationale.github.io",
-      "ip": "185.199.109.153",
+      "ip": "185.199.111.153",
       "geoip": {
         "continent": {
           "code": "NA",
