@@ -184,8 +184,8 @@
               "id"           : "FS_KEMs",
               "ip"           : "lesbases.anct.gouv.fr/51.159.115.116",
               "port"         : "443",
-              "severity"     : "LOW",
-              "finding"      : "No KEMs offered"
+              "severity"     : "MEDIUM",
+              "finding"      : "No KEMs offered, no PQ safe key exchange"
           }
 ,         {
               "id"           : "FS_ECDHE_curves",
@@ -227,7 +227,7 @@
               "ip"           : "lesbases.anct.gouv.fr/51.159.115.116",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "supported"
+              "finding"      : "not supported"
           }
 ,         {
               "id"           : "TLS_timestamp",
@@ -374,7 +374,7 @@
               "ip"           : "lesbases.anct.gouv.fr/51.159.115.116",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "73 >= 30 days"
+              "finding"      : "35 >= 30 days"
           }
 ,         {
               "id"           : "cert_notBefore",
@@ -570,14 +570,14 @@
               "ip"           : "lesbases.anct.gouv.fr/51.159.115.116",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "-2 seconds from localtime"
+              "finding"      : "+2 seconds from localtime"
           }
 ,         {
               "id"           : "HTTP_headerTime",
               "ip"           : "lesbases.anct.gouv.fr/51.159.115.116",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1794716088"
+              "finding"      : "1798014010"
           }
 ,         {
               "id"           : "HSTS_time",
@@ -1168,6 +1168,6 @@
               "ip"           : "lesbases.anct.gouv.fr/51.159.115.116",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "108"
+              "finding"      : "149"
           }
 ]
