@@ -11,7 +11,7 @@
       "value": "1",
       "domain": "grist.incubateur.anct.gouv.fr",
       "path": "/",
-      "expires": 1797936849,
+      "expires": 1798016874,
       "size": 17,
       "httpOnly": false,
       "secure": false,
@@ -23,11 +23,11 @@
     },
     {
       "name": "grist_core",
-      "value": "s%3Ag-d654010803a8363a0a86b587af66df4c099785778f8585d40a09dc0ea8d93aa3.6QmsDhlTzV2iqNnmemgh56RlwNuqcjWR%2FYPKReAxhR0",
+      "value": "s%3Ag-6456181f5f197cbcb74267eca55a21ccb90846b4cd0ec6ad29d35184a54bdc31.wUtlYJsT9%2FNZLhNsXHG0VQvfcuUL52lAaKxbnGc%2Fu54",
       "domain": "grist.incubateur.anct.gouv.fr",
       "path": "/",
       "expires": -1,
-      "size": 126,
+      "size": 128,
       "httpOnly": true,
       "secure": false,
       "session": true,
@@ -38,10 +38,10 @@
     },
     {
       "name": "_pk_id.109.b3ed",
-      "value": "b21cb9c4a256376c.1797935049.",
+      "value": "e09c7d73e6539d19.1798015075.",
       "domain": "grist.incubateur.anct.gouv.fr",
       "path": "/",
-      "expires": 1831890249,
+      "expires": 1831970275,
       "size": 43,
       "httpOnly": false,
       "secure": false,
@@ -56,15 +56,15 @@
     "content-language": "en-US",
     "content-length": "7397",
     "content-type": "text/html; charset=utf-8",
-    "date": "Tue, 22 Dec 2026 10:24:07 GMT",
-    "etag": "W/\"1ce5-VTN0sMVPS3GhrnpJ85lu1kIHLfs\"",
-    "set-cookie": "grist_core=s%3Ag-d654010803a8363a0a86b587af66df4c099785778f8585d40a09dc0ea8d93aa3.6QmsDhlTzV2iqNnmemgh56RlwNuqcjWR%2FYPKReAxhR0; Path=/; HttpOnly; SameSite=Lax",
+    "date": "Wed, 23 Dec 2026 08:37:52 GMT",
+    "etag": "W/\"1ce5-Qo6YEpjguMYxWI04jEw9GoOGqUg\"",
+    "set-cookie": "grist_core=s%3Ag-6456181f5f197cbcb74267eca55a21ccb90846b4cd0ec6ad29d35184a54bdc31.wUtlYJsT9%2FNZLhNsXHG0VQvfcuUL52lAaKxbnGc%2Fu54; Path=/; HttpOnly; SameSite=Lax",
     "x-powered-by": "Express"
   },
   "endpoints": [
     {
       "hostname": "grist.incubateur.anct.gouv.fr",
-      "ip": "146.183.1.230",
+      "ip": "80.247.15.130",
       "geoip": {
         "continent": {
           "code": "EU",
@@ -120,7 +120,7 @@
     },
     {
       "hostname": "gristgouv.github.io",
-      "ip": "185.199.111.153",
+      "ip": "185.199.110.153",
       "geoip": {
         "continent": {
           "code": "NA",
