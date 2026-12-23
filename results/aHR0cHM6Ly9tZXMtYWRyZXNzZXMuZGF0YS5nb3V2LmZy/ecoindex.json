@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://mes-adresses.data.gouv.fr",
-        "size": 907.45,
+        "size": 907.369,
         "nodes": 354,
         "requests": 41,
         "grade": "B",
@@ -11,7 +11,7 @@
         "ges": 1.58,
         "water": 2.37,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-22 10:01:10.977224",
+        "date": "2026-12-23 07:50:40.724383",
         "page_type": null
     }
 ]
