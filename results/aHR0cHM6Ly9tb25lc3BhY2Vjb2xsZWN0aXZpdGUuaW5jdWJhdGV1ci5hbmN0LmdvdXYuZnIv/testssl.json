@@ -184,8 +184,8 @@
               "id"           : "FS_KEMs",
               "ip"           : "monespacecollectivite.incubateur.anct.gouv.fr/185.31.40.26",
               "port"         : "443",
-              "severity"     : "LOW",
-              "finding"      : "No KEMs offered"
+              "severity"     : "MEDIUM",
+              "finding"      : "No KEMs offered, no PQ safe key exchange"
           }
 ,         {
               "id"           : "FS_ECDHE_curves",
@@ -220,7 +220,7 @@
               "ip"           : "monespacecollectivite.incubateur.anct.gouv.fr/185.31.40.26",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "not supported"
+              "finding"      : "supported"
           }
 ,         {
               "id"           : "sessionresumption_ID",
@@ -373,8 +373,8 @@
               "id"           : "cert_expirationStatus",
               "ip"           : "monespacecollectivite.incubateur.anct.gouv.fr/185.31.40.26",
               "port"         : "443",
-              "severity"     : "OK",
-              "finding"      : "75 >= 30 days"
+              "severity"     : "MEDIUM",
+              "finding"      : "expires < 30 days (29)"
           }
 ,         {
               "id"           : "cert_notBefore",
@@ -387,7 +387,7 @@
               "id"           : "cert_notAfter",
               "ip"           : "monespacecollectivite.incubateur.anct.gouv.fr/185.31.40.26",
               "port"         : "443",
-              "severity"     : "OK",
+              "severity"     : "MEDIUM",
               "finding"      : "2027-01-22 06:50"
           }
 ,         {
@@ -577,7 +577,7 @@
               "ip"           : "monespacecollectivite.incubateur.anct.gouv.fr/185.31.40.26",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "1794108464"
+              "finding"      : "1798013234"
           }
 ,         {
               "id"           : "HSTS_time",
@@ -647,7 +647,7 @@
               "ip"           : "monespacecollectivite.incubateur.anct.gouv.fr/185.31.40.26",
               "port"         : "443",
               "severity"     : "OK",
-              "finding"      : "script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat; font-src 'self' https://client.crisp.chat/; frame-src 'self' https://www.google.com https://*.crisp.help; frame-ancestors 'self'; worker-src 'self' blob: https://*.crisp.chat; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; form-action 'self' https://auth.agentconnect.gouv.fr; default-src 'none'; style-src 'self' https://client.crisp.chat 'unsafe-inline'"
+              "finding"      : "font-src 'self' https://client.crisp.chat/; style-src 'self' https://client.crisp.chat 'unsafe-inline'; frame-src 'self' https://www.google.com https://*.crisp.help; connect-src 'self' https://client.crisp.chat/ wss://client.relay.crisp.chat/ https://geo.api.gouv.fr/ https://api-adresse.data.gouv.fr/ https://www.google.com https://stats.beta.gouv.fr https://sentry.incubateur.net https://storage.crisp.chat wss://client.relay.rescue.crisp.chat; form-action 'self' https://auth.agentconnect.gouv.fr; default-src 'none'; img-src 'self' data: https://client.crisp.chat https://image.crisp.chat https://www.gravatar.com https://secure.gravatar.com https://data.geopf.fr https://*.tile.openstreetmap.fr https://storage.crisp.chat; script-src 'self' https://stats.beta.gouv.fr/ https://client.crisp.chat https://www.google.com https://www.gstatic.com/ 'unsafe-eval' 'unsafe-inline'; worker-src 'self' blob: https://*.crisp.chat; frame-ancestors 'self'"
           }
 ,         {
               "id"           : "Cross-Origin-Opener-Policy",
@@ -1168,6 +1168,6 @@
               "ip"           : "monespacecollectivite.incubateur.anct.gouv.fr/185.31.40.26",
               "port"         : "443",
               "severity"     : "INFO",
-              "finding"      : "56"
+              "finding"      : "134"
           }
 ]
