@@ -6,7 +6,7 @@
       "value": "1",
       "domain": "pcrs.beta.gouv.fr",
       "path": "/",
-      "expires": 1797936655,
+      "expires": 1798016347,
       "size": 17,
       "httpOnly": false,
       "secure": false,
@@ -18,10 +18,10 @@
     },
     {
       "name": "_pk_id.119.cb50",
-      "value": "f15769b13cc2ccd8.1797934855.",
+      "value": "9edc00570b298e31.1798014548.",
       "domain": "pcrs.beta.gouv.fr",
       "path": "/",
-      "expires": 1831890055,
+      "expires": 1831969748,
       "size": 43,
       "httpOnly": false,
       "secure": false,
@@ -35,17 +35,17 @@
   "headers": {
     "content-encoding": "gzip",
     "content-type": "text/html; charset=utf-8",
-    "date": "Tue, 22 Dec 2026 10:20:53 GMT",
+    "date": "Wed, 23 Dec 2026 08:29:06 GMT",
     "etag": "\"izj1sxj731svz\"",
     "strict-transport-security": "max-age=31536000",
     "vary": "Accept-Encoding",
     "x-powered-by": "Next.js",
-    "x-request-id": "961a1f7f-51f1-4fa9-9138-3a86bd00abe4"
+    "x-request-id": "947f6b39-e1c1-448f-821b-af0897e92e59"
   },
   "endpoints": [
     {
       "hostname": "pcrs.beta.gouv.fr",
-      "ip": "5.104.101.30",
+      "ip": "109.232.233.130",
       "geoip": {
         "continent": {
           "code": "EU",
