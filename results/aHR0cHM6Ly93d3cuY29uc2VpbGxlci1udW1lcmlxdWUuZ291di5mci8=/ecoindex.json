@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://www.conseiller-numerique.gouv.fr/",
-        "size": 32705.947,
+        "size": 32707.07,
         "nodes": 487,
         "requests": 82,
         "grade": "D",
@@ -11,7 +11,7 @@
         "ges": 2.08,
         "water": 3.12,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-22 10:13:07.732600",
+        "date": "2026-12-23 08:14:41.263412",
         "page_type": "website"
     }
 ]
