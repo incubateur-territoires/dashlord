@@ -1,6 +1,10 @@
 {
   "trackers": [
     {
+      "type": "unknown",
+      "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/program_thumb_desktop/programs/fonds-vert_logo.png.webp"
+    },
+    {
       "type": "brevo",
       "url": "https://cdn.brevo.com/js/sdk-loader.js",
       "details": {
@@ -10,23 +14,19 @@
     },
     {
       "type": "unknown",
-      "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/program_thumb_desktop/programs/fonds-vert_logo.png.webp"
-    },
-    {
-      "type": "unknown",
       "url": "https://sibautomation.com/sa.js?key=bplip3bpikf8s8hgqk0h5u8z"
-    },
-    {
-      "type": "unknown",
-      "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/blog_thumb_desktop/blog/plan-urgence-canicule-at-1787143089.jpg.webp"
     },
     {
       "type": "unknown",
       "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/blog_thumb_desktop/blog/logo-collectif-habitat-1782743227.png.webp"
     },
     {
+      "type": "unknown",
+      "url": "https://aides-territoires-prod-2.s3.fr-par.scw.cloud/aides-territoires-prod/imagine/blog_thumb_desktop/blog/plan-urgence-canicule-at-1787143089.jpg.webp"
+    },
+    {
       "type": "brevo",
-      "url": "https://in-automate.brevo.com/p?key=bplip3bpikf8s8hgqk0h5u8z&cuid=1bff60ff-9197-41aa-bd33-c475d0ab8fe5&ma_url=https%3A%2F%2Faides-territoires.beta.gouv.fr%2F&sib_type=page&ma_title=Aides%20Territoires&sib_name=Aides%20Territoires&ma_referrer=&ma_path=%2F",
+      "url": "https://in-automate.brevo.com/p?key=bplip3bpikf8s8hgqk0h5u8z&cuid=5ab8774e-6687-4451-a095-26c8a6e2d858&ma_url=https%3A%2F%2Faides-territoires.beta.gouv.fr%2F&sib_type=page&ma_title=Aides%20Territoires&sib_name=Aides%20Territoires&ma_referrer=&ma_path=%2F",
       "details": {
         "id": "brevo",
         "message": "Ensure your TOS notify the Brevo usage"
@@ -36,10 +36,10 @@
   "cookies": [
     {
       "name": "_pk_id.67.6088",
-      "value": "b8627109922b39cb.1797935553.",
+      "value": "bb6e8a58664a02c0.1798016067.",
       "domain": "aides-territoires.beta.gouv.fr",
       "path": "/",
-      "expires": 1831890753,
+      "expires": 1831971267,
       "size": 42,
       "httpOnly": false,
       "secure": false,
@@ -50,40 +50,11 @@
       "sameParty": false
     },
     {
-      "name": "sib_cuid",
-      "value": "1bff60ff-9197-41aa-bd33-c475d0ab8fe5",
-      "domain": ".aides-territoires.beta.gouv.fr",
-      "path": "/",
-      "expires": 1813624353,
-      "size": 44,
-      "httpOnly": false,
-      "secure": false,
-      "session": false,
-      "priority": "Medium",
-      "sourceScheme": "Secure",
-      "sameParty": false
-    },
-    {
-      "name": "homepage_redirect_bucket",
-      "value": "3",
-      "domain": "aides-territoires.beta.gouv.fr",
-      "path": "/",
-      "expires": -1,
-      "size": 25,
-      "httpOnly": true,
-      "secure": true,
-      "session": true,
-      "sameSite": "Lax",
-      "priority": "Medium",
-      "sourceScheme": "Secure",
-      "sameParty": false
-    },
-    {
       "name": "PHPSESSID",
-      "value": "8ba29910ce59011df3c7cc91cb50711c",
+      "value": "79bdfc666889cb4bd8834d41844bc5c4",
       "domain": "aides-territoires.beta.gouv.fr",
       "path": "/",
-      "expires": 1797949952.032676,
+      "expires": 1798030465.417402,
       "size": 41,
       "httpOnly": true,
       "secure": true,
@@ -94,11 +65,40 @@
       "sameParty": false
     },
     {
+      "name": "homepage_redirect_bucket",
+      "value": "38",
+      "domain": "aides-territoires.beta.gouv.fr",
+      "path": "/",
+      "expires": -1,
+      "size": 26,
+      "httpOnly": true,
+      "secure": true,
+      "session": true,
+      "sameSite": "Lax",
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sameParty": false
+    },
+    {
+      "name": "sib_cuid",
+      "value": "5ab8774e-6687-4451-a095-26c8a6e2d858",
+      "domain": ".aides-territoires.beta.gouv.fr",
+      "path": "/",
+      "expires": 1813712066,
+      "size": 44,
+      "httpOnly": false,
+      "secure": false,
+      "session": false,
+      "priority": "Medium",
+      "sourceScheme": "Secure",
+      "sameParty": false
+    },
+    {
       "name": "_pk_ses.67.6088",
       "value": "1",
       "domain": "aides-territoires.beta.gouv.fr",
       "path": "/",
-      "expires": 1797937353,
+      "expires": 1798017866,
       "size": 16,
       "httpOnly": false,
       "secure": false,
@@ -114,18 +114,18 @@
     "content-encoding": "gzip",
     "content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-YN+V7YA+iQkuNz0lgaVlWD/pj07SqtZiA0vLLGTRhO8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
     "content-type": "text/html; charset=UTF-8",
-    "date": "Tue, 22 Dec 2026 10:32:31 GMT",
-    "expires": "Tue, 22 Dec 2026 10:32:31 GMT",
+    "date": "Wed, 23 Dec 2026 08:54:25 GMT",
+    "expires": "Wed, 23 Dec 2026 08:54:25 GMT",
     "link": "</build/runtime.373a9098.js>; rel=\"preload\"; as=\"script\"; defer,</build/6027.32d9506c.js>; rel=\"preload\"; as=\"script\"; defer,</build/6518.acf30444.js>; rel=\"preload\"; as=\"script\"; defer,</build/6277.2eab67f4.js>; rel=\"preload\"; as=\"script\"; defer,</build/2667.783da8d4.js>; rel=\"preload\"; as=\"script\"; defer,</build/9145.bf60f0dc.js>; rel=\"preload\"; as=\"script\"; defer,</build/5608.e8a837e1.js>; rel=\"preload\"; as=\"script\"; defer,</build/9144.9f7a0c38.js>; rel=\"preload\"; as=\"script\"; defer,</build/8408.e0df969b.js>; rel=\"preload\"; as=\"script\"; defer,</build/2156.9c2df25c.js>; rel=\"preload\"; as=\"script\"; defer,</build/116.f2cbbf59.js>; rel=\"preload\"; as=\"script\"; defer,</build/7518.0e4f00ca.js>; rel=\"preload\"; as=\"script\"; defer,</build/7291.bef53cf8.js>; rel=\"preload\"; as=\"script\"; defer,</build/6874.01bcae21.js>; rel=\"preload\"; as=\"script\"; defer,</build/9434.52a93e99.js>; rel=\"preload\"; as=\"script\"; defer,</build/app.c1b866c4.js>; rel=\"preload\"; as=\"script\"; defer,</build/6675.dda8365e.js>; rel=\"preload\"; as=\"script\"; defer,</build/2368.a5cd7333.js>; rel=\"preload\"; as=\"script\"; defer,</build/front/home.2d35a18c.js>; rel=\"preload\"; as=\"script\"; defer,</build/6874.75e62e5c.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\",</build/app.743fea8a.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\",</build/import-scss/home.bd4646b7.css>; rel=\"preload\"; as=\"style\"; rel=\"stylesheet\"",
     "permissions-policy": "geolocation=(self), microphone=(self), sync-xhr=(self), fullscreen=(self)",
     "referrer-policy": "no-referrer, strict-origin-when-cross-origin",
-    "set-cookie": "homepage_redirect_bucket=3; path=/; secure; httponly; samesite=lax\nPHPSESSID=8ba29910ce59011df3c7cc91cb50711c; expires=Tue, 22 Dec 2026 14:32:31 GMT; Max-Age=14400; path=/; secure; httponly; samesite=lax",
+    "set-cookie": "homepage_redirect_bucket=38; path=/; secure; httponly; samesite=lax\nPHPSESSID=79bdfc666889cb4bd8834d41844bc5c4; expires=Wed, 23 Dec 2026 12:54:25 GMT; Max-Age=14400; path=/; secure; httponly; samesite=lax",
     "strict-transport-security": "max-age=31536000",
     "vary": "Accept-Encoding",
     "x-content-security-policy": "default-src 'self' https://in-automate.brevo.com https://stats.beta.gouv.fr https://aides-territoires.beta.gouv.fr; base-uri 'self'; block-all-mixed-content; connect-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://in-automate.brevo.com https://stats.beta.gouv.fr; font-src 'self' https://fonts.gstatic.com/; frame-ancestors 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://monespacecollectivite.anct.gouv.fr https://app.territoiresentransitions.fr; frame-src https://stats.beta.gouv.fr https://tally.so/; img-src 'self' data: https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud https://a.forte.tiles.quaidorsay.fr https://b.forte.tiles.quaidorsay.fr https://c.forte.tiles.quaidorsay.fr https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://stats.beta.gouv.fr; media-src 'self' https://aides-territoires-prod.s3.fr-par.scw.cloud https://aides-territoires-prod-2.s3.fr-par.scw.cloud; object-src 'none'; script-src 'self' https://sibautomation.com https://stats.beta.gouv.fr/ https://cdn.brevo.com/js/sdk-loader.js https://tally.so/widgets/embed.js 'sha256-LGq+8wK5S+uNOC5tf2iVU2P+d10HNCw6e1aGKOU9NKk=' 'sha256-mzCfKtjtKqQ7MIc84zRZ99WZXcdUOI9IhVQNdr2emaI=' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' 'sha256-t0exHt6czA31ZVcPqDiJ6W1J9PY7p3JAtg5otOv7Yzc=' 'sha256-YN+V7YA+iQkuNz0lgaVlWD/pj07SqtZiA0vLLGTRhO8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://stats.beta.gouv.fr",
     "x-content-type-options": "nosniff",
     "x-frame-options": "DENY\ndeny",
-    "x-request-id": "f41f7b41-2dcd-404b-8936-bbcbf40eb311"
+    "x-request-id": "2048146f-feef-45cb-ba17-61f54f20300e"
   },
   "endpoints": [
     {
@@ -185,28 +185,8 @@
       }
     },
     {
-      "hostname": "cdn.brevo.com",
-      "ip": "141.101.90.106",
-      "geoip": {
-        "registered_country": {
-          "geoname_id": 6252001,
-          "iso_code": "US",
-          "names": {
-            "de": "USA",
-            "en": "United States",
-            "es": "Estados Unidos",
-            "fr": "États-Unis",
-            "ja": "アメリカ",
-            "pt-BR": "EUA",
-            "ru": "США",
-            "zh-CN": "美国"
-          }
-        }
-      }
-    },
-    {
       "hostname": "aides-territoires-prod-2.s3.fr-par.scw.cloud",
-      "ip": "51.159.44.246",
+      "ip": "51.159.43.3",
       "geoip": {
         "city": {
           "geoname_id": 2988507,
@@ -303,8 +283,28 @@
       }
     },
     {
+      "hostname": "cdn.brevo.com",
+      "ip": "141.101.90.105",
+      "geoip": {
+        "registered_country": {
+          "geoname_id": 6252001,
+          "iso_code": "US",
+          "names": {
+            "de": "USA",
+            "en": "United States",
+            "es": "Estados Unidos",
+            "fr": "États-Unis",
+            "ja": "アメリカ",
+            "pt-BR": "EUA",
+            "ru": "США",
+            "zh-CN": "美国"
+          }
+        }
+      }
+    },
+    {
       "hostname": "sibautomation.com",
-      "ip": "141.101.90.104",
+      "ip": "141.101.90.107",
       "geoip": {
         "registered_country": {
           "geoname_id": 6252001,
@@ -324,7 +324,7 @@
     },
     {
       "hostname": "in-automate.brevo.com",
-      "ip": "172.64.150.216",
+      "ip": "104.18.37.40",
       "geoip": {
         "registered_country": {
           "geoname_id": 6252001,
