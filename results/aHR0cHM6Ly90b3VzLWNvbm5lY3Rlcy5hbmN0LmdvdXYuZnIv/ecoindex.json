@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://tous-connectes.anct.gouv.fr/",
-        "size": 1268.015,
+        "size": 1268.13,
         "nodes": 268,
         "requests": 91,
         "grade": "C",
@@ -11,7 +11,7 @@
         "ges": 1.76,
         "water": 2.64,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-22 10:22:46.929740",
+        "date": "2026-12-23 08:36:27.573355",
         "page_type": null
     }
 ]

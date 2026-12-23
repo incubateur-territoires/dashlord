@@ -2,12 +2,12 @@
   "trackers": [],
   "cookies": [
     {
-      "name": "__Secure-authjs.callback-url",
-      "value": "https%3A%2F%2Ftous-connectes.anct.gouv.fr",
+      "name": "__Host-authjs.csrf-token",
+      "value": "6668fd65d32058d11dbc0b9d0cc44f494ee494cb1f0c98a19221980750c92372%7C81abf7c4f9c716774c06555d5c5f48a92810fd3fb91949ae6b354fffb9620f4c",
       "domain": "tous-connectes.anct.gouv.fr",
       "path": "/",
       "expires": -1,
-      "size": 69,
+      "size": 155,
       "httpOnly": true,
       "secure": true,
       "session": true,
@@ -17,12 +17,12 @@
       "sameParty": false
     },
     {
-      "name": "__Host-authjs.csrf-token",
-      "value": "c9a5bf678cd16932b70a5d3241a2788437179d76a9509960e26f3f180f519f0b%7Ca8abbf52733d858668bf8c9f61f9144998639cd20df7365478fe03f195185ee5",
+      "name": "__Secure-authjs.callback-url",
+      "value": "https%3A%2F%2Ftous-connectes.anct.gouv.fr",
       "domain": "tous-connectes.anct.gouv.fr",
       "path": "/",
       "expires": -1,
-      "size": 155,
+      "size": 69,
       "httpOnly": true,
       "secure": true,
       "session": true,
@@ -37,7 +37,7 @@
     "content-encoding": "gzip",
     "content-security-policy": "default-src 'self'; frame-src 'self' https://tube.numerique.gouv.fr https://toutes-tous-connectes-metabase.osc-secnum-fr1.scalingo.io; frame-ancestors 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline' blob: https://matomo.incubateur.anct.gouv.fr; script-src-attr 'unsafe-inline'; worker-src 'self' blob:; connect-src 'self' https://matomo.incubateur.anct.gouv.fr https://sentry.incubateur.anct.gouv.fr https://api-adresse.data.gouv.fr https://geo.api.gouv.fr https://data.geopf.fr https://openmaptiles.geo.data.gouv.fr https://openmaptiles.github.io https://lannuaire.service-public.fr https://api-lannuaire.service-public.fr https://fcp.integ01.dev-agentconnect.fr https://auth.agentconnect.gouv.fr; img-src 'self' data: blob: https://data.geopf.fr https://openmaptiles.geo.data.gouv.fr https://openmaptiles.github.io https://images.unsplash.com https://matomo.incubateur.anct.gouv.fr; style-src 'self' 'unsafe-inline'; font-src 'self' data:; form-action 'self'; base-uri 'self'; object-src 'none'",
     "content-type": "text/html; charset=utf-8",
-    "date": "Tue, 22 Dec 2026 10:23:04 GMT",
+    "date": "Wed, 23 Dec 2026 08:36:44 GMT",
     "etag": "\"x19euc1dfn11ku\"",
     "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()",
     "referrer-policy": "strict-origin-when-cross-origin",
@@ -49,7 +49,7 @@
     "x-nextjs-prerender": "1\n1",
     "x-nextjs-stale-time": "300",
     "x-powered-by": "Next.js",
-    "x-request-id": "3126fbea-2e37-4607-88be-bf36a1cf6e18"
+    "x-request-id": "9a43bcf9-6d7b-4c98-aec9-990323ce8724"
   },
   "endpoints": [
     {
