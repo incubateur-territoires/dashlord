@@ -42,7 +42,7 @@
     },
     {
       "type": "contentsquare",
-      "url": "https://t.contentsquare.net/settings/266388.json?r=1997703",
+      "url": "https://t.contentsquare.net/settings/266388.json?r=1997791",
       "details": {
         "id": "contentsquare",
         "message": "Replace with privacy-first solutions"
@@ -50,7 +50,7 @@
     },
     {
       "type": "contentsquare",
-      "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=85&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fcollectivite.fr%2F&dr=&dw=800&dh=7573&ww=800&wh=600&sw=800&sh=600&uu=a4af927f-7418-af3e-a8b7-37c40e6d4f56&sn=1&hd=1797933442&v=15.292.0&pid=266388&pn=1&ct=0",
+      "url": "https://c.ba.contentsquare.net/pageview?ex=&dt=76&pvt=n&la=en-US&uc=0&url=https%3A%2F%2Fcollectivite.fr%2F&dr=&dw=800&dh=7573&ww=800&wh=600&sw=800&sh=600&uu=1cfe6ff8-7418-a88a-86b1-91fcfcce380a&sn=1&hd=1798011953&v=15.292.0&pid=266388&pn=1&ct=0",
       "details": {
         "id": "contentsquare",
         "message": "Replace with privacy-first solutions"
@@ -68,10 +68,10 @@
   "cookies": [
     {
       "name": "_pk_id.118.88ba",
-      "value": "412585953037156d.1797933444.",
+      "value": "87235c2e92948807.1798011954.",
       "domain": "collectivite.fr",
       "path": "/",
-      "expires": 1831888644,
+      "expires": 1831967154,
       "size": 43,
       "httpOnly": false,
       "secure": false,
@@ -83,10 +83,10 @@
     },
     {
       "name": "_cs_s",
-      "value": "1.0.U.9.1797935242725",
+      "value": "1.0.U.9.1798013753353",
       "domain": "collectivite.fr",
       "path": "/",
-      "expires": 1797935242,
+      "expires": 1798013753,
       "size": 26,
       "httpOnly": false,
       "secure": true,
@@ -101,7 +101,7 @@
       "value": "0",
       "domain": "collectivite.fr",
       "path": "/",
-      "expires": 1832097442,
+      "expires": 1832175953,
       "size": 6,
       "httpOnly": false,
       "secure": true,
@@ -113,10 +113,10 @@
     },
     {
       "name": "_cs_id",
-      "value": "a4af927f-7418-af3e-a8b7-37c40e6d4f56.1797933442.1.1797933442.1797933442.1.1831097442711.0.x",
+      "value": "1cfe6ff8-7418-a88a-86b1-91fcfcce380a.1798011953.1.1798011953.1798011953.1.1831175953337.0.x",
       "domain": "collectivite.fr",
       "path": "/",
-      "expires": 1831097442,
+      "expires": 1831175953,
       "size": 97,
       "httpOnly": false,
       "secure": true,
@@ -131,7 +131,7 @@
       "value": "1",
       "domain": "collectivite.fr",
       "path": "/",
-      "expires": 1797935243,
+      "expires": 1798013754,
       "size": 17,
       "httpOnly": false,
       "secure": false,
@@ -146,19 +146,19 @@
     "content-encoding": "gzip",
     "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https://stats.beta.gouv.fr https://*.contentsquare.net https://sentry.anct.cloud-ed.fr; connect-src 'self' https://api.collectivite.fr https://stats.beta.gouv.fr https://*.contentsquare.net https://sentry.anct.cloud-ed.fr https://quotient-familial.numerique.gouv.fr https://data.laposte.fr https://data-api.publication-actes.fr https://data-api.megalis.bretagne.bzh; worker-src 'self' blob:;; frame-src 'self' https://data.megalis.bretagne.bzh https://publication-actes.fr https://stats.beta.gouv.fr; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://annuaire-des-collectivites-production-storage.s3.fr-par.scw.cloud https://annuaire-des-collectivites-development-storage.s3.fr-par.scw.cloud https://*.contentsquare.net https://commons.wikimedia.org https://upload.wikimedia.org; font-src 'self' https:; object-src 'none'; upgrade-insecure-requests",
     "content-type": "text/html",
-    "date": "Tue, 22 Dec 2026 09:57:21 GMT",
+    "date": "Wed, 23 Dec 2026 07:45:52 GMT",
     "permissions-policy": "geolocation=(), microphone=(), camera=()",
     "referrer-policy": "strict-origin-when-cross-origin",
     "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
     "x-content-type-options": "nosniff",
     "x-frame-options": "DENY",
-    "x-request-id": "49bf5e77-1742-44d5-aa01-41b50b21be1f",
+    "x-request-id": "8d22be13-5585-49c2-99ea-db7f42ca7abb",
     "x-xss-protection": "1; mode=block"
   },
   "endpoints": [
     {
       "hostname": "collectivite.fr",
-      "ip": "148.253.96.193",
+      "ip": "185.21.194.105",
       "geoip": {
         "continent": {
           "code": "EU",
@@ -214,7 +214,7 @@
     },
     {
       "hostname": "annuaire-des-collectivites-production-storage.s3.fr-par.scw.cloud",
-      "ip": "51.159.42.135",
+      "ip": "51.159.42.243",
       "geoip": {
         "city": {
           "geoname_id": 2988507,
@@ -312,7 +312,7 @@
     },
     {
       "hostname": "static.hj.contentsquare.net",
-      "ip": "18.172.134.93",
+      "ip": "3.163.24.123",
       "geoip": {
         "continent": {
           "code": "NA",
@@ -366,7 +366,7 @@
     },
     {
       "hostname": "t.contentsquare.net",
-      "ip": "3.167.163.90",
+      "ip": "143.204.1.63",
       "geoip": {
         "continent": {
           "code": "NA",
