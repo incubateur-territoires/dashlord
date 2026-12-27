@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://espacesurdemande.anct.gouv.fr/",
-        "size": 1600.776,
+        "size": 1600.332,
         "nodes": 665,
         "requests": 144,
         "grade": "E",
@@ -11,7 +11,7 @@
         "ges": 2.26,
         "water": 3.39,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-23 07:45:35.061705",
+        "date": "2026-12-27 02:58:20.513694",
         "page_type": "website"
     }
 ]
