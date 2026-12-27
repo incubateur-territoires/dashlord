@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://agentsenintervention.anct.gouv.fr/",
-        "size": 2807.303,
+        "size": 2807.45,
         "nodes": 207,
         "requests": 37,
         "grade": "B",
@@ -11,7 +11,7 @@
         "ges": 1.58,
         "water": 2.37,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-23 08:46:58.994974",
+        "date": "2026-12-27 03:57:51.522801",
         "page_type": null
     }
 ]
