@@ -7,12 +7,12 @@
   ],
   "cookies": [
     {
-      "name": "_pk_ses.22.6a82",
-      "value": "1",
+      "name": "_pk_id.22.6a82",
+      "value": "7f5871078839cd05.1798344908.",
       "domain": "anct.gouv.fr",
       "path": "/",
-      "expires": 1798018319,
-      "size": 16,
+      "expires": 1832300108,
+      "size": 42,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -22,12 +22,12 @@
       "sameParty": false
     },
     {
-      "name": "_pk_id.22.6a82",
-      "value": "ac8bc2ed3361de5d.1798016519.",
+      "name": "_pk_ses.22.6a82",
+      "value": "1",
       "domain": "anct.gouv.fr",
       "path": "/",
-      "expires": 1831971719,
-      "size": 42,
+      "expires": 1798346708,
+      "size": 16,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -42,18 +42,18 @@
     "content-encoding": "gzip",
     "content-language": "fr",
     "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 23 Dec 2026 09:01:58 GMT",
-    "etag": "W/\"1797613413\"",
+    "date": "Sun, 27 Dec 2026 04:15:07 GMT",
+    "etag": "W/\"1798110655\"",
     "expires": "Sun, 19 Nov 1978 05:00:00 GMT",
-    "last-modified": "Fri, 18 Dec 2026 17:03:33 GMT",
+    "last-modified": "Thu, 24 Dec 2026 11:10:55 GMT",
     "strict-transport-security": "max-age=31536000",
     "vary": "Accept-Encoding\nCookie",
     "x-content-type-options": "nosniff",
     "x-drupal-cache": "HIT",
-    "x-drupal-dynamic-cache": "MISS",
+    "x-drupal-dynamic-cache": "HIT",
     "x-frame-options": "SAMEORIGIN",
     "x-generator": "Drupal 11 (https://www.drupal.org)",
-    "x-request-id": "272bd208-23d2-438e-88a1-d06054a764e9"
+    "x-request-id": "2435d5cf-fa30-4c57-bf1d-ed9dd0c5c8df"
   },
   "endpoints": [
     {
