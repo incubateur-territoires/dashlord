@@ -9,11 +9,11 @@
     "testsPassed": 9,
     "testsQuantity": 10,
     "responseHeaders": {
-      "date": "Wed, 23 Dec 2026 08:42:54 GMT",
+      "date": "Sun, 27 Dec 2026 03:55:29 GMT",
       "content-type": "text/html; charset=utf-8",
       "transfer-encoding": "chunked",
       "connection": "close",
-      "x-request-id": "fcc652fb-b106-464c-b61f-e3e70da5ad1c",
+      "x-request-id": "a039db32-b68c-46d2-a1ae-73e6861c0b97",
       "x-dns-prefetch-control": "on",
       "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
       "x-frame-options": "SAMEORIGIN",
@@ -26,7 +26,7 @@
       "x-powered-by": "Next.js",
       "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
       "set-cookie": [
-        "sc-sticky-session=6Ynp9hu7kVijOAzOb44uUPEeZG94Aigf/E094oLuCUolwGw/D8r9hKshAT6X0047qV5oDEJKGnVllnI+wOqFAQ==; Expires=Thu, 24-Dec-26 08:42:54 GMT; Max-Age=86400; Path=/; Secure; HttpOnly; SameSite=None"
+        "sc-sticky-session=RT9uYZzbnipfG/B5C8Wz0u0G5hIc+fabbigmyxRl1CxRlhAPH4sZqWbIUi5gX/q//6uJ/uAN93RVuPFRxA6QnA==; Expires=Mon, 28-Dec-26 03:55:29 GMT; Max-Age=86400; Path=/; Secure; HttpOnly; SameSite=None"
       ]
     }
   },
@@ -116,7 +116,7 @@
       "data": {
         "sc-sticky-session": {
           "domain": "aplus.beta.gouv.fr",
-          "expires": "2026-12-24T08:42:54.000Z",
+          "expires": "2026-12-28T03:55:29.000Z",
           "httponly": true,
           "max-age": 86400,
           "path": "/",
