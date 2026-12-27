@@ -3,15 +3,15 @@
         "width": 1920,
         "height": 1080,
         "url": "https://signalement.adresse.data.gouv.fr/",
-        "size": 3700.554,
+        "size": 3545.312,
         "nodes": 137,
-        "requests": 63,
+        "requests": 60,
         "grade": "C",
-        "score": 66.0,
-        "ges": 1.68,
-        "water": 2.52,
+        "score": 67.0,
+        "ges": 1.66,
+        "water": 2.49,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-23 07:51:07.445338",
+        "date": "2026-12-27 03:04:54.381230",
         "page_type": null
     }
 ]
