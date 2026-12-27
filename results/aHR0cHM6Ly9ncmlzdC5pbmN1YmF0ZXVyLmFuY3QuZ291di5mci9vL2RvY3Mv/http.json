@@ -13,11 +13,11 @@
       "content-language": "en",
       "content-type": "text/html; charset=utf-8",
       "content-length": "7397",
-      "etag": "W/\"1ce5-yYynMl67hehnJqh41XGJEGJXmuw\"",
+      "etag": "W/\"1ce5-foLn+HwY4SmsQqDDketwcVaBPoM\"",
       "set-cookie": [
-        "grist_core=s%3Ag-574153b3f63bcb3bcee1166e6e6b472e5cc117030bf95fb5703d64897c4e475c.foCHeMimydz1ZA8%2BFSQqSqd0BgPPScRgKAe3vU3Fhq0; Path=/; HttpOnly; SameSite=Lax"
+        "grist_core=s%3Ag-dcabff6c3ac8b5292dc74dd49ebb55ea3abf4b487ea0f06664ebed5de12bb12e.Gpx25IN4yujaKamW4dUXv%2BY6E%2FoI%2BDLgWDFQjh2jEaA; Path=/; HttpOnly; SameSite=Lax"
       ],
-      "date": "Wed, 23 Dec 2026 08:39:28 GMT",
+      "date": "Sun, 27 Dec 2026 03:54:19 GMT",
       "connection": "close"
     }
   },
