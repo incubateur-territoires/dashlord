@@ -3,7 +3,7 @@
         "width": 1920,
         "height": 1080,
         "url": "https://monespacecollectivite.anct.gouv.fr/",
-        "size": 1372.445,
+        "size": 1372.775,
         "nodes": 358,
         "requests": 68,
         "grade": "C",
@@ -11,7 +11,7 @@
         "ges": 1.76,
         "water": 2.64,
         "ecoindex_version": "5.4.2",
-        "date": "2026-12-23 08:52:32.756618",
+        "date": "2026-12-27 04:03:51.027605",
         "page_type": null
     }
 ]
