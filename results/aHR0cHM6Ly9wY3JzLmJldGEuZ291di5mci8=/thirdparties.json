@@ -2,12 +2,12 @@
   "trackers": [],
   "cookies": [
     {
-      "name": "_pk_ses.119.cb50",
-      "value": "1",
+      "name": "_pk_id.119.cb50",
+      "value": "0514c0609b02ff0d.1798342878.",
       "domain": "pcrs.beta.gouv.fr",
       "path": "/",
-      "expires": 1798016347,
-      "size": 17,
+      "expires": 1832298078,
+      "size": 43,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -17,12 +17,12 @@
       "sameParty": false
     },
     {
-      "name": "_pk_id.119.cb50",
-      "value": "9edc00570b298e31.1798014548.",
+      "name": "_pk_ses.119.cb50",
+      "value": "1",
       "domain": "pcrs.beta.gouv.fr",
       "path": "/",
-      "expires": 1831969748,
-      "size": 43,
+      "expires": 1798344678,
+      "size": 17,
       "httpOnly": false,
       "secure": false,
       "session": false,
@@ -35,17 +35,17 @@
   "headers": {
     "content-encoding": "gzip",
     "content-type": "text/html; charset=utf-8",
-    "date": "Wed, 23 Dec 2026 08:29:06 GMT",
+    "date": "Sun, 27 Dec 2026 03:41:16 GMT",
     "etag": "\"izj1sxj731svz\"",
     "strict-transport-security": "max-age=31536000",
     "vary": "Accept-Encoding",
     "x-powered-by": "Next.js",
-    "x-request-id": "947f6b39-e1c1-448f-821b-af0897e92e59"
+    "x-request-id": "56d84869-b676-4492-9f80-bd52c23d98d7"
   },
   "endpoints": [
     {
       "hostname": "pcrs.beta.gouv.fr",
-      "ip": "109.232.233.130",
+      "ip": "148.253.75.120",
       "geoip": {
         "continent": {
           "code": "EU",
